@@ -4,9 +4,6 @@ Services Computing is the science and engineering of IT-focused value creation f
 
 This student research project presents [Services Computing masters programme (SCM) at the HHZ](http://www.hhz.de/master/services-computing/)  as data product.
 
-[Initial project presentation](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Projekt%20SCMalsDataProduct.pdf) (german) given by Christian Decker.
-
-
 ## Objectives
 
 Services Computing as a Data Product, aims to enhance the SCM processes with more data intelligence. 
@@ -16,10 +13,11 @@ It provides immediate and valueable information as well as new information servi
 * Support: directed and faster responses to organisational questions
 * Feedback: data-based feedback and stronger binding between users (students) and maker (professors) for continuous evolution
 
-Customer segment / target audience
+Customer segment / target audience are prospective SCM candidates, SCM students, alumni.
 
-* Prospective SCM candidates
-* SCM students
-* Alumni
+## Content 
 
-## Content
+* [Initiale Projekt Präsentation](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Projekt%20SCMalsDataProduct.pdf) (german)
+* [Meeting Notes](meeting_notes)
+* Vorgehen im Projekt
+* Tools 
