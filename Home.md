@@ -4,7 +4,7 @@ Services Computing is the science and engineering of IT-focused value creation f
 
 This student research project presents [Services Computing masters programme (SCM) at the HHZ](http://www.hhz.de/master/services-computing/)  as data product.
 
-[Initial project presentation](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Projekt%20SCMalsDataProduct.pdf) (ger) given by Christian Decker.
+[Initial project presentation](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Projekt%20SCMalsDataProduct.pdf) (german) given by Christian Decker.
 
 
 ## Objectives
