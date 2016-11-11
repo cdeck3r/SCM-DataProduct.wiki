@@ -18,6 +18,7 @@ Customer segment / target audience are prospective SCM candidates, SCM students,
 ## Content 
 
 * [Initiale Projekt Präsentation](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Projekt%20SCMalsDataProduct.pdf) (german)
+* [Projektsteckbrief](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Projektsteckbrief.pdf)
 * [Meeting Notes](meeting_notes)
 * Vorgehen im Projekt
 * Tools 
