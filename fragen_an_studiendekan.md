@@ -73,3 +73,4 @@ Diese Kontakte können verwendet werden, um auf wichtige Termine von SCM hinzuwe
 * Verschiebungen von Vorlesungen
 * Mitteilungen über neuen Vorlesungsplan
 * Mitteilungen über neuen Prüfungsplan
+* Umfragen: Wahlfachbelegung, Teilnahme an Veranstaltungen und Prüfungen 
