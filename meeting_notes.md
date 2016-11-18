@@ -6,6 +6,6 @@ Notes are in https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes
 
 * 07.11.2016, [Remote Meeting I]
 
-* 08.11.2016, [Meeting at Uni Stuttgart]
+* 08.11.2016, [Meeting at Uni Stuttgart](https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes/Protokoll_08.11.16.pdf)
 
-* 14.11.2016 [Remote Meeting II]
+* 15.11.2016 [Remote Meeting II] (https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes/Protokoll_15.11.2016.pdf)
