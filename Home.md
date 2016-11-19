@@ -20,6 +20,7 @@ Customer segment / target audience are prospective SCM candidates, SCM students,
 * [Initiale Projekt Präsentation](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Projekt%20SCMalsDataProduct.pdf) (german)
 * [Projektsteckbrief](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Projektsteckbrief.pdf)
 * [What is a data product?] (https://github.com/cdeck3r/SCM-DataProduct/wiki/What-is-a-Data-Product%3F)
+* [Customer Journey] (https://github.com/cdeck3r/SCM-DataProduct/wiki/Customer-Journey)
 * [Meeting Notes](meeting_notes)
 * [Sammlung der wiederkehrender Fragen](fragen_an_studiendekan) an den Studiendekan
 * Vorgehen im Projekt
