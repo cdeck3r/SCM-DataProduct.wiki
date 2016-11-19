@@ -8,6 +8,6 @@ So, it’s not just an analysis, or a recommendation to executives, or an insigh
 
 a faster and targeted re/search on there needs.
 
-Many universities have tons of informations at there homepages for the diffrent types of there users. For example an interested person wants to register for a study subject that matches at him, but he don't know where the form is for the subject or a student is searching for a timetable of his subject. In this cases they tries out to find the information at the homepage otherwise they send an E-Mail for the reponsible person. To avoid that kind of problems, we would like to use a data product.
+Many universities have tons of informations at there homepages for the diffrent types of there users. For example an interested person wants to register for a study subject that matches at him, but he don't know where the form is or a student is searching for a timetable of his subject. In this cases they tries out to find the information at the homepage otherwise they send an E-Mail for the reponsible person. To avoid that kind of problems, we would like to use a data product.
 
 In research, a data product is a large data set in a format that requires little or no processing or programming. 
