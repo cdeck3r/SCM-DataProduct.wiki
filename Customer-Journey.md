@@ -12,7 +12,7 @@ This includes not only the direct interaction points between customers and compa
 * Intent to Purchase: The intention of the purchase becomes concrete (inducement)
 * Conversion: The product is purchased (implementation) 
 
-## Benefit of a customer Journey
+## Purpose and Use
 
 The Customer Journey is particularly interesting in online marketing or digital channels, since the behavior of the consumers can be precisely represented using tracking technologies. The technology for the customer-journey-analysis provides the tangible benefits of all contact points to the provided informations. 
 
