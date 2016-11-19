@@ -1,0 +1,18 @@
+# Definition
+
+The term of a "Customer Journey" refers to the "Journey" of a potential customer through various contact points with a product, a brand or a company (touchpoints). Current target treatments are purchases, orders or inquiries.
+
+This includes not only the direct interaction points between customers and companies like advertisement, commercial or websites. There is also the indirect points of contact where the opinion of a third party about a brand, product or service is collected. Customers are increasingly aware of these indirect contact points, which can not be directly influenced by the companies.
+
+## The Customer Journey is subdivided into 5 phases:
+
+* Awareness: The awareness of the product is aroused (insperation)
+* Favorability: Increases the interest at the product (favoritization)
+* Consideration: The customer is considering the purchase of the product (desire)
+* Intent to Purchase: The intention of the purchase becomes concrete (inducement)
+* Conversion: The product is purchased (implementation) 
+
+## Benefit of a customer Journey
+
+The Customer Journey is particularly interesting in online marketing or digital channels, since the behavior of the consumers can be precisely represented using tracking technologies. The technology for the customer-journey-analysis provides the tangible benefits of all contact points to the provided informations. With the knowledge gained from this, it is possible to uncover the interrelationships between the channels and contact points and to derive optimization potentials from them. With the knowledge of a customer-journey-analysis it will also be clarified whether the last certain sequences of contact point was. This is possible because the consideration on all contact points at the Internet is given.
+
