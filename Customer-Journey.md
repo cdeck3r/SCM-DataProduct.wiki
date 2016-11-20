@@ -19,3 +19,7 @@ The Customer Journey is particularly interesting in online marketing or digital 
 With the knowledge gained from this, it is possible to uncover the interrelationships between the channels and contact points and to derive optimization potentials from them. With the knowledge of a customer-journey-analysis it will also be clarified whether the last certain sequences of contact point was. This is possible because the consideration on all contact points at the Internet is given.
 
 Furthermore it is also important to see the effect of channels on each other, or whether they are interdependent. Researching the Customer Journey will provide new insights into the behavior and preferences of the target group regarding the use and response to the informations on the Internet that is given. The new knowledge helps advertisers and companies to focus at the individual channels and improve the efficiency of all the activities of a company in online marketing.
+
+## Links
+
+[Customer Journey by Canvanizer](https://canvanizer.com/new/customer-journey-canvas)
