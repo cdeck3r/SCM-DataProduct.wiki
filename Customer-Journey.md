@@ -23,3 +23,7 @@ Furthermore it is also important to see the effect of channels on each other, or
 ## Links
 
 [Customer Journey by Canvanizer](https://canvanizer.com/new/customer-journey-canvas)
+
+[Customer Journey Canvas Tutorial](https://canvanizer.com/how-to-use/customer-journey-canvas-tutorial)
+
+[Canvas Example for interested person] (https://next.canvanizer.com/canvas/r4foZ6tMUsRuu)
