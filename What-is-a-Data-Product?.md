@@ -1,5 +1,7 @@
 “A data product is a product that facilitates an end goal through the use of data.” 
 
+> *Source: DJ Patil, [Data Jujitsu: The art of turning data into product](http://radar.oreilly.com/2012/07/data-jujitsu.html), July 17, 2012*
+
 So, it’s not just an analysis, or a recommendation to executives, or an insight that leads to an improvement to a business process. It’s a visible component of a system. The reason why we are creating a data product for the SCM subject, is that we want to offer the users like:
 
 - interested persons,
