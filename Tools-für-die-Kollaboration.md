@@ -2,7 +2,7 @@
 
 In diesem Wiki-Artikel werden die Tools vorgestellt, die das Projektteam ausgewählt hat um die Zusammenarbeit im Projekt zu organisieren.
 
-![SLACK](https://cloud.githubusercontent.com/assets/22994259/20608665/2216cbaa-b284-11e6-82c2-1bf67ee23f58.jpg) ![trello-logo-blue](https://cloud.githubusercontent.com/assets/22994259/20608814/699795c6-b285-11e6-9918-ce951466f68e.png) ![appear](https://cloud.githubusercontent.com/assets/22994259/20609156/5549d60c-b289-11e6-8fb9-90156b764b2b.png)
+![SLACK](https://cloud.githubusercontent.com/assets/22994259/20608665/2216cbaa-b284-11e6-82c2-1bf67ee23f58.jpg) ![trello-logo-blue](https://cloud.githubusercontent.com/assets/22994259/20608814/699795c6-b285-11e6-9918-ce951466f68e.png) ![appear](https://cloud.githubusercontent.com/assets/22994259/20609156/5549d60c-b289-11e6-8fb9-90156b764b2b.png) ![googledocs_logo](https://cloud.githubusercontent.com/assets/22994259/20609316/421e33d2-b28b-11e6-8cd1-62d41e582734.png)
 
 ## Kommunikation via [Slack](slack.com)         
 Slack ist eine webbasierte Kommunikationsplattform.
@@ -34,10 +34,11 @@ Appear.in ist eine Plattform um Video- oder Voice-Chats durchzuführen. Für die
 Es können bis zu 8 Personen chatten und auch Dateien austauschen. Eine App für Android & iOS ist ebenfalls verfügbar.
 
 Da die Funktionsweise sehr einfach und intuitiv ist, ist diesmal kein Tutorial als Link hinterlegt, sondern die [Startseite von Appear.in](appear.in)
-https://appear.in/
 
 ## Dokumentenbearbeitung via [Google Docs](https://www.google.de/intl/de/docs/about/)
-
+Für die Dokumentenbearbeitung, insbesondere für das Erstellen der Sitzungsprotokolle, nutzen wird Google Docs.
+Ausschlaggebend für die Verwendung von Google Docs war es, dass alle Teammitglieder gemeinsam und live an ein und dem selben Dokument arbeiten können. Dies vereinfacht die Zusammenarbeit bei der Erstellung und Korrektur von Texten enorm. 
+Für die Protokolle arbeiten wir mit einer [Vorlage](https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes/Vorlage_Protokoll.pdf), die manuell für das Projekt erstellt wurden ist. 
 
 Quellen:
 [Slack-Windows App](https://www.microsoft.com/en-us/store/p/slack-beta/9nblggh1jj9h)
