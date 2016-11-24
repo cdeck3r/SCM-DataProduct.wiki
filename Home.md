@@ -1,27 +1,28 @@
-# SCM as a DataProduct
+# SCM als Data Product
 
-Services Computing is the science and engineering of IT-focused value creation for the digital business. An overview is provided by the [SCM Vision Board](http://www.hhz.de/fileadmin/user_upload/Hermann_Hollerith_Zentrum/Master/Services_Computing/SCMVisionBoard.jpg).
+Services Computing ist die Wissenschaft und Technik für die IT-basierte Wertschöpfung von digitalen Geschäftsmodellen.
+Ein Überblick hierüber bietet das [SCM Vision Board](http://www.hhz.de/fileadmin/user_upload/Hermann_Hollerith_Zentrum/Master/Services_Computing/SCMVisionBoard.jpg).
 
-This student research project presents the [Services Computing masters programme (SCM) at the HHZ](http://www.hhz.de/master/services-computing/)  as data product.
+Dieses studentische Forschungsprojekt präsentiert das [Services Computing Masterprogramm (SCM) am HHZ](http://www.hhz.de/master/services-computing/) als Data Product.
 
-## Objectives
+## Ziele
 
-Services Computing as a Data Product, aims to enhance the SCM processes with more data intelligence. 
-It provides immediate and valueable information as well as new information services to master students.
+Service Computing als Data Product, hat das Ziel die Prozesse rund um das SCM mit mehr Datenintelligenz auszustatten.
+Es soll den Master Studenten sofortige und wertvolle Informationen bereitstellen, als auch neue Informationen zur Verfügung stellen.
 
-* Product details: decision support for candidates
-* Support: directed and faster responses to organisational questions
-* Feedback: data-based feedback and stronger binding between users (students) and maker (professors) for continuous evolution
+* Produktdetails: Entscheidungsunterstützung für Interessenten des Studiengangs
+* Support: Direkte und schnelle Antworten auf organisatorische Fragen
+* Feedback: Datenbasiertes Feedback und engere Bindung zwischen Nutzern (Studenten) und Hersteller (Professoren) für kontinuierliche Weiterentwicklung
 
-Customer segment / target audience are prospective SCM candidates, SCM students, alumni.
+Kundensegment / Zielgruppen des Data Products sind SCM Kandidaten, SCM Studenten & Alumni
 
-## Content 
+## Inhalt
 
 * [Initiale Projekt Präsentation](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Projekt%20SCMalsDataProduct.pdf) (german)
 * [Projektsteckbrief](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Projektsteckbrief.pdf)
-* [What is a data product?] (https://github.com/cdeck3r/SCM-DataProduct/wiki/What-is-a-Data-Product%3F)
+* [Was ist ein Data Product?] (https://github.com/cdeck3r/SCM-DataProduct/wiki/What-is-a-Data-Product%3F)
 * [Customer Journey] (https://github.com/cdeck3r/SCM-DataProduct/wiki/Customer-Journey)
-* [Meeting Notes](meeting_notes)
+* [Protokolle](meeting_notes)
 * [Sammlung der wiederkehrender Fragen](fragen_an_studiendekan) an den Studiendekan
 * Vorgehen im Projekt
 * Tools 
