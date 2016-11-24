@@ -5,7 +5,7 @@ In diesem Wiki-Artikel werden die Tools vorgestellt, die das Projektteam ausgew�
 ![SLACK](https://cloud.githubusercontent.com/assets/22994259/20608665/2216cbaa-b284-11e6-82c2-1bf67ee23f58.jpg) ![trello-logo-blue](https://cloud.githubusercontent.com/assets/22994259/20608814/699795c6-b285-11e6-9918-ce951466f68e.png) ![appear](https://cloud.githubusercontent.com/assets/22994259/20609156/5549d60c-b289-11e6-8fb9-90156b764b2b.png) 
 ![googledocs_logo](https://cloud.githubusercontent.com/assets/22994259/20609316/421e33d2-b28b-11e6-8cd1-62d41e582734.png)
 
-## Kommunikation via [Slack](slack.com)         
+## Kommunikation via [Slack](https://slack.com)         
 Slack ist eine webbasierte Kommunikationsplattform.
 
 Das Tool erlaubt es, Kommunikationen anhand von Channels (eine Art themabezogener Chat-Raum) zu strukturieren, sowie verschiedene andere Online-Dienste wie Dropbox, Google Drive oder GitHub zu integrieren. Das Tool ist sowohl desktop-bezogen nutzbar, als auch als App für Android & iOS verfügbar. Die zugehörige Windows Phone App befindet sich noch in der Beta-Phase.
