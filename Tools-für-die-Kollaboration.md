@@ -2,7 +2,7 @@
 
 In diesem Wiki-Artikel werden die Tools vorgestellt, die das Projektteam ausgewählt hat um die Zusammenarbeit im Projekt zu organisieren.
 
-![SLACK](https://cloud.githubusercontent.com/assets/22994259/20608665/2216cbaa-b284-11e6-82c2-1bf67ee23f58.jpg) ![trello-logo-blue](https://cloud.githubusercontent.com/assets/22994259/20608814/699795c6-b285-11e6-9918-ce951466f68e.png)
+![SLACK](https://cloud.githubusercontent.com/assets/22994259/20608665/2216cbaa-b284-11e6-82c2-1bf67ee23f58.jpg) ![trello-logo-blue](https://cloud.githubusercontent.com/assets/22994259/20608814/699795c6-b285-11e6-9918-ce951466f68e.png) ![appear](https://cloud.githubusercontent.com/assets/22994259/20609156/5549d60c-b289-11e6-8fb9-90156b764b2b.png)
 
 ## Kommunikation via [Slack](slack.com)         
 Slack ist eine webbasierte Kommunikationsplattform.
@@ -19,14 +19,12 @@ Trello ist eine webbasiertes Projektmanagement-Tool.
 
 Das Tool strukturiert Tätigkeiten mit Hilfe von Boards, Listen und Karten. Innerhalb eines Trello-Boards können beliebig viele Listen und Trello-Karten angelegt werden, wobei eine Karte immer eine Aufgabe oder Tätigkeit darstellen kann. Das Tool ist flexibel gehalten, so dass die genaue Verwendung immer vom jeweiligen User bzw. dem Team abhängig ist.
 
-Ein beispielhaftes Trello-Board ist über den Link anschaubar [Trello-Board](https://trello.com/b/I7TjiplA/trello-tutorial)
+Ein beispielhaftes Trello-Board ist über den Link anschaubar: [Trello-Board](https://trello.com/b/I7TjiplA/trello-tutorial)
 
 In unserem Projekt wird Trello dafür verwendet, Aufgaben zu verteilen, Termine und Zuständigkeiten zu definieren und einen Überblick über bereits erledigte Aufgaben bzw. noch offene Themen zu geben. Wie bereits im einleitenden Abschnitt von Trello erwähnt, ist das Tool sehr flexibel und bietet keine Vorgaben oder definierte Prozesse, wie mit Trello-Karten oder Listen umgegangen werden kann. Aus diesem Grund hat sich der Einsatz des Tools während der Tätigkeiten im Projekt stark verändert. Zu Beginn als reine Ablage von Aufgaben eingesetzt, wird mittlerweile das Trello-Board als eine Art Kanban-Board verwendet. Es unterstützt das Team mit definierten Prozessen und hilft allen Beteiligten den Überblick und das Ziel des Projektes nicht zu verlieren. Mehr zu der Methode Kanban und seinem Einsatz in unserem Projekt im Wiki-Artikel XXX. 
 
 Die genaue Funktionsweise des Dienstes wird im nachfolgenden Video-Tutorial erläutert: 
 [Trello-Video](http://help.trello.com/article/899-getting-started-video-demo)
-
-
 
 ## Video-Chat via [Appear](appear.in)
 
