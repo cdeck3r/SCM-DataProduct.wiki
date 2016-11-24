@@ -27,6 +27,14 @@ Die genaue Funktionsweise des Dienstes wird im nachfolgenden Video-Tutorial erl�
 [Trello-Video](http://help.trello.com/article/899-getting-started-video-demo)
 
 ## Video-Chat via [Appear](appear.in)
+Appear.in ist eine Plattform um Video- oder Voice-Chats durchzuführen. Für die Nutzung des Tools wird keine Anmeldung benötigt, sondern es muss einfach nur ein Name für den Chat-Raum eingetragen werden -fertig.
+
+> No login required — no installs
+
+Es können bis zu 8 Personen chatten und auch Dateien austauschen. Eine App für Android & iOS ist ebenfalls verfügbar.
+
+Da die Funktionsweise sehr einfach und intuitiv ist, ist diesmal kein Tutorial als Link hinterlegt, sondern die [Startseite von Appear.in](appear.in)
+https://appear.in/
 
 ## Dokumentenbearbeitung via [Google Docs](https://www.google.de/intl/de/docs/about/)
 
