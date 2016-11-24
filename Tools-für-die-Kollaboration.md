@@ -2,7 +2,7 @@
 
 In diesem Wiki-Artikel werden die Tools vorgestellt, die das Projektteam ausgewählt hat um die Zusammenarbeit und die Arbeiten im Projekt zu organisieren.
 
-## Kommunikation via [Slack](slack.com)![](https://www.seeklogo.net/wp-content/uploads/2015/09/slack-logo-vector-download.jpg)
+## Kommunikation via [Slack](slack.com)
 Slack ist eine webbasierte Kommunikationsplattform.
 Das Tool erlaubt es, Kommunikationen anhand von Channels (eine Art themabezogener Chat-Raum) zu strukturieren, sowie verschiedene andere Online-Dienste wie Dropbox, Google Drive oder GitHub zu integrieren. Das Tool ist sowohl desktop-bezogen nutzbar, als auch als App für Android & iOS verfügbar. Die zugehörige Windows Phone App befindet sich noch in der Beta-Phase.
 
