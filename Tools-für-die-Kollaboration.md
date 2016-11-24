@@ -2,7 +2,7 @@
 
 In diesem Wiki-Artikel werden die Tools vorgestellt, die das Projektteam ausgewählt hat um die Zusammenarbeit und die Arbeiten im Projekt zu organisieren.
 
-## Kommunikation via [Slack](slack.com)![](https://cloud.githubusercontent.com/assets/22994259/20608618/af858c84-b283-11e6-9c95-4b9247ec9574.jpg)
+## Kommunikation via [Slack](slack.com)![](https://cloud.githubusercontent.com/assets/22994259/20608665/2216cbaa-b284-11e6-82c2-1bf67ee23f58.jpg)
 Slack ist eine webbasierte Kommunikationsplattform.
 Das Tool erlaubt es, Kommunikationen anhand von Channels (eine Art themabezogener Chat-Raum) zu strukturieren, sowie verschiedene andere Online-Dienste wie Dropbox, Google Drive oder GitHub zu integrieren. Das Tool ist sowohl desktop-bezogen nutzbar, als auch als App für Android & iOS verfügbar. Die zugehörige Windows Phone App befindet sich noch in der Beta-Phase.
 
