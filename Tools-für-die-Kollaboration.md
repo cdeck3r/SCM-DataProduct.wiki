@@ -15,7 +15,7 @@ Slack wird im SCM-DataProduct Projekt als zentrale Kommunikationsplattform genut
 Die genaue Funktionsweise des Dienstes wird im nachfolgenden Tutorial erläutert:
 [Slack-Tutorial](https://get.slack.help/hc/en-us/articles/218080037-Getting-started-for-new-users)
 
-## Projektmanagement via [Trello](trello.com)
+## Projektmanagement via [Trello](https://www.trello.com)
 Trello ist eine webbasiertes Projektmanagement-Tool.
 
 Das Tool strukturiert Tätigkeiten mit Hilfe von Boards, Listen und Karten. Innerhalb eines Trello-Boards können beliebig viele Listen und Trello-Karten angelegt werden, wobei eine Karte immer eine Aufgabe oder Tätigkeit darstellen kann. Das Tool ist flexibel gehalten, so dass die genaue Verwendung immer vom jeweiligen User bzw. dem Team abhängig ist.
@@ -27,14 +27,14 @@ In unserem Projekt wird Trello dafür verwendet, Aufgaben zu verteilen, Termine 
 Die genaue Funktionsweise des Dienstes wird im nachfolgenden Video-Tutorial erläutert: 
 [Trello-Video](http://help.trello.com/article/899-getting-started-video-demo)
 
-## Video-Chat via [Appear](appear.in)
+## Video-Chat via [Appear](https://appear.in)
 Appear.in ist eine Plattform um Video- oder Voice-Chats durchzuführen. Für die Nutzung des Tools wird keine Anmeldung benötigt, sondern es muss einfach nur ein Name für den Chat-Raum eingetragen werden -fertig.
 
 > No login required — no installs
 
 Es können bis zu 8 Personen chatten und auch Dateien austauschen. Eine App für Android & iOS ist ebenfalls verfügbar.
 
-Da die Funktionsweise sehr einfach und intuitiv ist, ist diesmal kein Tutorial als Link hinterlegt, sondern die [Startseite von Appear.in](appear.in)
+Da die Funktionsweise sehr einfach und intuitiv ist, ist diesmal kein Tutorial als Link hinterlegt, sondern die [Startseite von Appear.in](https://appear.in)
 
 ## Dokumentenbearbeitung via [Google Docs](https://www.google.de/intl/de/docs/about/)
 Für die Dokumentenbearbeitung, insbesondere für das Erstellen der Sitzungsprotokolle, nutzen wird Google Docs.
