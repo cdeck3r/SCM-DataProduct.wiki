@@ -8,7 +8,7 @@ Dieses studentische Forschungsprojekt präsentiert das [Services Computing Maste
 ## Ziele
 
 Service Computing als Data Product, hat das Ziel die Prozesse rund um das SCM mit mehr Datenintelligenz auszustatten.
-Es soll den Master Studenten sofortige und wertvolle Informationen bereitstellen, als auch neue Informationen zur Verfügung stellen.
+Es soll den Master Studenten sofortige und wertvolle Informationen bereit, als auch neue Informationen zur Verfügung stellen.
 
 * Produktdetails: Entscheidungsunterstützung für Interessenten des Studiengangs
 * Support: Direkte und schnelle Antworten auf organisatorische Fragen
