@@ -1,24 +1,27 @@
-# Definition
+# Bedeutung
 
-The term of a "Customer Journey" refers to the "Journey" of a potential customer through various contact points with a product, a brand or a company (touchpoints). Current target treatments are purchases, orders or inquiries.
+Der Begriff Customer Journey umschreibt den Weg, den eine Person bis zur Studienwahl geht. Dieser umfasst verschiedene Kontaktpunkte mit dem Studiengang und mit der Hochschule, und kann sowohl Online- als auch Offline-Aktivitäten enthalten. Die interessierende Person durchläuft mehrere Phasen des Entscheidungsprozesses, die idealerweise mit passenden Marketingmaßnahmen begleitet werden sollten.
 
-This includes not only the direct interaction points between customers and companies like advertisement, commercial or websites. There is also the indirect points of contact where the opinion of a third party about a brand, product or service is collected. Customers are increasingly aware of these indirect contact points, which can not be directly influenced by the companies.
+# Wofür dient die Customer Journey Canvas?
 
-## The Customer Journey is subdivided into 5 phases:
+Für die Umsetzung ist es von besonderer Bedeutung, die Kontaktpunkte der Kunden (interessierende Personen, Studenten, Professoren und Mitarbeitern) mit dem Studiengang bzw. mit der Hochschule zu analysieren und zu optimieren. Bei der Customer Journey Canvas wird der Weg der Kunden bis zur Entscheidung des Studiengangs beobachtet und analysiert, um herauszufinden, welche Kriterien schließlich zur Entscheidung führen. Mit diesem Wissen können Hochschulen/ Universitäten ihr Ranking optimieren.
 
-* Awareness: The awareness of the product is aroused (insperation)
-* Favorability: Increases the interest at the product (favoritization)
-* Consideration: The customer is considering the purchase of the product (desire)
-* Intent to Purchase: The intention of the purchase becomes concrete (inducement)
-* Conversion: The product is purchased (implementation) 
+Dabei variiert die Vorgehensweise je nach Softwareanbieter. Es existieren keine allgemeinen Standards, wie die Canvas ablaufen soll.
 
-## Purpose and Use
+# Die Fünf Phasen:
 
-The Customer Journey is particularly interesting in online marketing or digital channels, since the behavior of the consumers can be precisely represented using tracking technologies. The technology for the customer-journey-analysis provides the tangible benefits of all contact points to the provided informations. 
+1. Verborgene Bedürfnisse des Kunden werden geweckt. Dies kann sowohl über Online- als auch über Offlinekanäle geschehen. Besonders bei der Kommunikation mit Freunden und Bekannten – ob real oder über soziale Netzwerke – kommen solche Bedürfnisse zustande. Das Verhalten des Konsumenten in diesem Stadium ist eher passiv
 
-With the knowledge gained from this, it is possible to uncover the interrelationships between the channels and contact points and to derive optimization potentials from them. With the knowledge of a customer-journey-analysis it will also be clarified whether the last certain sequences of contact point was. This is possible because the consideration on all contact points at the Internet is given.
+2. Eine interessierende Person informiert sich aktiv über einen Studiengang, z. B. mit Hilfe von Hochschulranking
 
-Furthermore it is also important to see the effect of channels on each other, or whether they are interdependent. Researching the Customer Journey will provide new insights into the behavior and preferences of the target group regarding the use and response to the informations on the Internet that is given. The new knowledge helps advertisers and companies to focus at the individual channels and improve the efficiency of all the activities of a company in online marketing.
+3. Der Wunsch nach einem konkreten Studiengang ist da. Der Konsument hat Interesse an einem Studiengang und informiert sich aktiv darüber, z. B. mit Hilfe von Professoren und Mitarbeitern
+
+4. Anstoß: Viele Konsumenten zögern noch vor der Studienentscheidung. An dieser Stelle werden sie z. B. mit personalisiertem E-Mail-Marketing zum Studium animiert
+
+5. Bewerbung
+
+
+(Noch in Bearbeitung)
 
 ## Links
 
