@@ -10,12 +10,12 @@ Also, es ist nicht nur eine Analyse, oder eine Empfehlung an Führungskräften, 
 
 die Informationen bereitstellen wollen, nach der Sie suchen.
 
-Viele Universitäten bieten unterschiedlichen Benutzergruppen eine Menge von Informationen auf ihren Internetseiten an. Gehen wir davon aus, dass eine interessierende Person sich über ein Studiengang informieren will, er jedoch nicht zu diesem Zeitpunkt weiß, wo sich die Informationen befinden oder er/sie sucht nach dem Modelhandbuch. In so einem Fall versuchen die interessierenden, die Informationen auf der Homepage zu finden, falls sie jedoch diese Infos nicht finden versuchen sie eine verantwortliche Person per E-Mail zu kontaktieren. Um also den verschiedenen Benutzergruppen eine schnellere, effiziente und maßgeschneiderte Antwort zu ermöglichen, möchten wir ein Data Product erstellen.
+Viele Universitäten bieten unterschiedlichen Benutzergruppen eine Menge von Informationen auf ihren Internetseiten an. Gehen wir davon aus, dass eine interessierende Person sich über ein Studiengang informieren will, er jedoch nicht zu diesem Zeitpunkt weiß, wo sich die Informationen befinden. In so einem Fall versuchen die interessierenden Personen, die Informationen auf der Homepage zu finden, falls sie jedoch diese Infos nicht finden kontaktieren Sie eine verantwortliche Person per E-Mail. Um somit den verschiedenen Benutzergruppen eine schnellere, effiziente und zielgenaue Antwort zu ermöglichen, möchten wir ein Data Product erstellen.
 
 Das Data Product soll direkte und maßgeschneiderte Dienstleistungen anbieten für:
 
-* Produktdetails: Wichtige Informationen und Prozessdetails für interessierende SCM Kandidaten/Bewerber anbieten
-* Unterstützung: Sofortige Reaktion auf konkrete organisatorische Fragen.
-* Feedback: Starke Bindung zwischen Studenten als Primärnutzer und Professoren als Professoren zur Unterstützung
+* Produktdetails: Wichtige Informationen und Prozessdetails für interessierende SCM Kandidaten/Bewerber
+* Unterstützung: Sofortige Reaktion auf konkrete organisatorische Fragen
+* Feedback: Starke Bindung zwischen Studenten als Primärnutzer und Professoren als Sekundärnutzer
 
-Im Grunde ist ein Data Product einfacher für den Anwender (Kunde) zu nutzen, ohne die gesamte Internetseite nach Informationen zu suchen.
+Im Grunde ist ein Data Product einfacher für den Anwender (Kunde) zu nutzen, ohne die gesamte Plattform nach Informationen zu durchsuchen.
