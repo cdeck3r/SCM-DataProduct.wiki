@@ -18,4 +18,6 @@ Das Data Product soll direkte und maßgeschneiderte Dienstleistungen anbieten f�
 * Unterstützung: Sofortige Reaktion auf konkrete organisatorische Fragen
 * Feedback: Starke Bindung zwischen Studenten als Primärnutzer und Professoren als Sekundärnutzer
 
-Im Grunde ist ein Data Product einfacher für den Anwender (Kunde) zu nutzen, ohne die gesamte Plattform nach Informationen zu durchforsten.
+Ein Data Product soll extrem einfach für den Anwender (Kunde) zu nutzen sein. Er muss nicht die gesamte Plattform, z.B. Webseite, durchsuchen, vielfätige Informationen aus Dokumenten verstehen und einordnen. Die Intelligenz des Data Product ermittelt die gewünschte Information und stellt sie unmittelbar und zielgerichtet dem Anwender zu Verfügung. 
+
+Für den Anwender liefert das Data Product einen höheren Servicegrad und Qualität und damit einhergehend eine höhere Zufriedenheit als das Produkt oder Dienstleistung ohne Datenintelligenz.
