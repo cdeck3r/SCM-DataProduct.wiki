@@ -2,7 +2,7 @@
 
 Eine Customer Journey veranschaulicht den Weg, den eine Person bis zur Produktauswahl trifft. Dieser umfasst verschiedene Berührungspunkte (Touchpoints) mit dem Produkt (Studiengang) und mit dem Unternehmen (Hochschule). Der Student entscheidet sich in der Regel nicht sofort für einen Studiengang, nachdem er zum ersten Mal von einem Studiengang erfahren hat. Meist kommt er mehrfach mit einem Studiengang oder einer Hochschule in Berührung, bevor er sich letzendlich für einen Studiengang entscheidet. Die Customer Journey bildet diesen Weg ab.
 
-[Customer Journey] (https://de.onpage.org/wiki/Customer_Journey)
+<https://de.onpage.org/wiki/Customer_Journey>
 
 # Wofür dient der Customer Journey Canvas?
 
