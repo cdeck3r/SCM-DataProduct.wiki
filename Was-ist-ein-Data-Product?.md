@@ -20,4 +20,4 @@ Das Data Product soll direkte und maßgeschneiderte Dienstleistungen anbieten f�
 
 Ein Data Product soll extrem einfach für den Anwender (Kunde) zu nutzen sein. Er muss nicht die gesamte Plattform, z.B. Webseite, durchsuchen, vielfätige Informationen aus Dokumenten verstehen und einordnen. Die Intelligenz des Data Product ermittelt die gewünschte Information und stellt sie unmittelbar und zielgerichtet dem Anwender zu Verfügung. 
 
-Für den Anwender liefert das Data Product einen höheren Servicegrad und Qualität und damit einhergehend eine höhere Zufriedenheit als das Produkt oder Dienstleistung ohne Datenintelligenz.
+Für den Anwender liefert das Data Product einen höheren Servicegrad und Qualität und damit eine höhere Zufriedenheit als das Produkt oder Dienstleistung ohne Datenintelligenz.
