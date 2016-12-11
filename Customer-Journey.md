@@ -6,7 +6,7 @@ Eine Customer Journey veranschaulicht den Weg, den eine Person bis zur Produktau
 
 # Wofür dient der Customer Journey Canvas?
 
-Für die Umsetzung ist es von besonderer Bedeutung, die Berührungspunkte der Kunden (interessierende Personen, Studenten, Professoren und Mitarbeitern) mit dem Produkt (Studiengang) bzw. mit dem Unternehmen (Hochschule) zu analysieren und zu optimieren. Bei der Customer Journey Canvas wird der Weg der Kunden bis zur Entscheidung des Studiengangs beobachtet und analysiert, um herauszufinden, welche Kriterien schließlich zur Entscheidung führen. Mit diesem Wissen können Hochschulen/ Universitäten ihr Ranking optimieren. Dabei variiert die Vorgehensweise je nach Softwareanbieter. Es existieren keine allgemeinen Standards, wie die Canvas Analyse verlaufen soll.
+Für die Umsetzung ist es von besonderer Bedeutung, die Berührungspunkte der interessierenden Personen, Studenten, Professoren und Mitarbeitern mit dem Studiengang (SCM) bzw. mit der Hochschule zu analysieren und zu optimieren. Bei der Customer Journey Canvas wird der Weg der Interessierenden Personen bis zur Entscheidung des Studiengangs beobachtet und analysiert, um herauszufinden, welche Kriterien schließlich zur Entscheidung führen. Mit diesem Wissen können Hochschulen/ Universitäten ihr Ranking optimieren. Dabei variiert die Vorgehensweise je nach Softwareanbieter. Es existieren keine allgemeinen Standards, wie die Canvas Analyse verlaufen soll.
 
 # Die Fünf Phasen:
 
