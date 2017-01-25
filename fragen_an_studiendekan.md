@@ -12,6 +12,7 @@ Kandidaten und SCM Studierende kontaktieren den Studiendekan mit verschiedenen F
 * Wieviel Zeit muss ich neben dem Beruf für das Studium aufwenden?
 * Muss ich bei allen Veranstaltungen anwesend sein?
 * Wie sieht der Vorlesungsplan aus?
+* Wie weise ich die Zulassungsbedingungen, z.B. Sprachkenntnisse, nach?
 
 ## Quelle: Bewerber im Zulassungs- und Immatrikulationsprozess
 
