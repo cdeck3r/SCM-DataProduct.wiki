@@ -2,7 +2,7 @@
 
 > *Source: DJ Patil, [Data Jujitsu: The art of turning data into product](http://radar.oreilly.com/2012/07/data-jujitsu.html), July 17, 2012*
 
-Also, es ist nicht nur eine Analyse, oder eine Empfehlung an Führungskräften, oder eine Einsicht, die zu einer Verbesserung für einen Geschäftsprozess führt. Es ist eine sichtbare Komponente eines Systems. Der Grund, warum wir ein Data Product für den SCM Studiengang erstellen, ist, dass wir unterschiedlichen Anwendern wie bspw.:
+Ein DataProduct ist eine wertbeitragende, datenbasierte Komponente eines Systems. Es ist mehr als nur eine Analyse oder eine Empfehlung an Führungskräfte oder eine Einsicht, die zu einer Verbesserung für einen Geschäftsprozess führt. Der Grund für ein Data Product für den SCM Studiengang ist, dass wir unterschiedlichen Anwendern wie bspw.:
 
 - interessierende Personen,
 - Studierende, 
@@ -18,6 +18,10 @@ Das Data Product soll direkte und maßgeschneiderte Dienstleistungen anbieten f�
 * Unterstützung: Sofortige Reaktion auf konkrete organisatorische Fragen
 * Feedback: Starke Bindung zwischen Studenten als Primärnutzer und Professoren als Sekundärnutzer
 
-Ein Data Product soll extrem einfach für den Anwender (Kunde) zu nutzen sein. Er muss nicht die gesamte Plattform, z.B. Webseite, durchsuchen, vielfätige Informationen aus Dokumenten verstehen und einordnen. Die Intelligenz des Data Product ermittelt die gewünschte Information und stellt sie unmittelbar und zielgerichtet dem Anwender zu Verfügung. 
+### SCM DataProduct Fact Sheet
 
-Für den Anwender liefert das Data Product einen höheren Servicegrad und Qualität und damit eine höhere Zufriedenheit als das Produkt oder Dienstleistung ohne Datenintelligenz.
+|||
+|---|---|
+| **Eigenschaften** | Ein Data Product soll extrem einfach für den Anwender (Kunde) zu nutzen sein. Er muss nicht die gesamte Plattform, z.B. Webseite, durchsuchen, vielfätige Informationen aus Dokumenten verstehen und einordnen. |
+| **Funktion**| Die Intelligenz des Data Product ermittelt die gewünschte Information und stellt sie unmittelbar und zielgerichtet dem Anwender zu Verfügung.| 
+| **Nutzen**| Für den Anwender liefert das Data Product einen höheren Servicegrad und Qualität und damit eine höhere Zufriedenheit als das Produkt oder Dienstleistung ohne Datenintelligenz. |
