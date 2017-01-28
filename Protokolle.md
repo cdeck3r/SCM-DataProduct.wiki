@@ -14,6 +14,6 @@ Die Protokolle wurden abgespeichert unter https://github.com/cdeck3r/SCM-DataPro
 
 * 24.11.2016 [Meeting Uni Stuttgart III] (https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes/Protokoll_24.11.2016.pdf)
 
-* 05.12.2016 [Remote Meeting III] ()
+* 05.12.2016 [Remote Meeting III] (https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes/Protokoll_05.12.16.pdf
 
 * 25.01.2017 [Kick-Off 2017] (https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes/Protokoll_25.01.2017.pdf)
