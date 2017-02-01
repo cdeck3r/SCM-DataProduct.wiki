@@ -17,7 +17,7 @@ Kandidaten und SCM Studierende kontaktieren den Studiendekan mit verschiedenen F
 ## Quelle: Bewerber im Zulassungs- und Immatrikulationsprozess
 
 * Ich habe alle Unterlagen eingereicht. Dennoch wird Zeugnis XYZ als fehlend angezeigt.
-* Wie erhalte ich eine Immatrikulationsbescheinigung?
+* Wann und wie erhalte ich eine Immatrikulationsbescheinigung?
 * Wann erhalte ich meinen Account?
 
 ## Quelle: SCM Studierende
