@@ -18,8 +18,13 @@ Das Data Product soll direkte und maßgeschneiderte Dienstleistungen anbieten f�
 * Unterstützung: Sofortige Reaktion auf konkrete organisatorische Fragen
 * Feedback: Starke Bindung zwischen Studenten als Primärnutzer und Professoren als Sekundärnutzer
 
-### SCM DataProduct Fact Sheet
+## SCM DataProduct Fact Sheet
 
- **Eigenschaften** Ein Data Product soll extrem einfach für den Nutzer zu nutzen sein. Er muss nicht die gesamte Plattform, z.B. Webseite, durchsuchen, vielfätige Informationen aus Dokumenten verstehen und einordnen. 
- **Funktion**  Die Intelligenz des Data Product ermittelt die gewünschte Information und stellt sie unmittelbar und zielgerichtet dem Anwender zu Verfügung. 
- **Nutzen**  Für den Anwender liefert das Data Product einen höheren Servicegrad und Qualität und damit eine höhere Zufriedenheit als das Produkt oder Dienstleistung ohne Datenintelligenz. 
+Eigenschaften
+> _Ein Data Product soll extrem einfach für den Nutzer zu nutzen sein. Er muss nicht die gesamte Plattform, z.B. Webseite, durchsuchen, vielfältige Informationen aus Dokumenten verstehen und einordnen._ 
+
+Funktion
+> _Die Intelligenz des Data Product ermittelt die gewünschte Information und stellt sie unmittelbar und zielgerichtet dem Anwender zu Verfügung._
+
+Nutzen
+> _Für den Anwender liefert das Data Product einen höheren Servicegrad und Qualität und damit eine höhere Zufriedenheit als das Produkt oder Dienstleistung ohne Datenintelligenz._
