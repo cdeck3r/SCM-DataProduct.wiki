@@ -4,8 +4,8 @@
 
 Ein DataProduct ist eine wertbeitragende, datenbasierte Komponente eines Systems. Es ist mehr als nur eine Analyse oder eine Empfehlung an Führungskräfte oder eine Einsicht, die zu einer Verbesserung für einen Geschäftsprozess führt. Der Grund für ein Data Product für den SCM Studiengang ist, dass wir unterschiedlichen Anwendern wie bspw.:
 
-- interessierende Personen,
-- Studierende, 
+- interessierten Personen,
+- Studierenden, 
 - Professoren und Mitarbeitern,
 
 die Informationen bereitstellen wollen, nach der Sie suchen.
