@@ -22,3 +22,5 @@ Die Protokolle wurden abgespeichert unter:
 * 01.02.2017, [Remote Meeting IV](https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes/Protokoll_01.02.2017.pdf)
 
 * 14.03.2017, [Meeting HHZ Böblingen](https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes/Protokoll_14.03.2017.pdf)
+
+* 09.04.2017, [Appear.in Meeting](https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes/Protokoll_09.04.17.pdf)
