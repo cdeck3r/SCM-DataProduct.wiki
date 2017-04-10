@@ -6,3 +6,5 @@
 
 Verteilung der Antworten auf die Semester:
 ![](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Umfrage%20Antworten.png?raw=true)
+
+Informationen
