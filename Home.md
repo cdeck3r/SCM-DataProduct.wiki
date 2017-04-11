@@ -1,3 +1,5 @@
+Willkommen im Wiki des Jahresprojektes "Service Computing Master als Data Product".
+
 # SCM als Data Product
 
 Services Computing ist die Wissenschaft und Technik für die IT-basierte Wertschöpfung von digitalen Geschäftsmodellen.
