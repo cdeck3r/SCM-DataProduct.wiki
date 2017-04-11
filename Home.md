@@ -25,10 +25,14 @@ Kundensegment / Zielgruppen des Data Products sind SCM Kandidaten, SCM Studenten
 * 3. [Projektsteckbrief](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Projektsteckbrief.pdf)
 * [Vorgehen](https://github.com/cdeck3r/SCM-DataProduct/wiki/Das-Team)
 * 1. [Projektorganisation](https://github.com/cdeck3r/SCM-DataProduct/wiki/Das-Team)
-* 2. [Tools für die Kollaboration](https://github.com/cdeck3r/SCM-DataProduct/wiki/Tools-f%C3%BCr-die-Kollaboration)
+* 2. [Tools für die Projekt-Kollaboration](https://github.com/cdeck3r/SCM-DataProduct/wiki/Tools-f%C3%BCr-die-Kollaboration)
 * 3. [Protokolle](meeting_notes)
 * [Theoretische Grundlagen](https://github.com/cdeck3r/SCM-DataProduct/wiki/Das-Team)
 * 1. [Definition Data Product](https://github.com/cdeck3r/SCM-DataProduct/wiki/Was-ist-ein-Data-Product%3F)
-* 2. [Customer Journey](https://github.com/cdeck3r/SCM-DataProduct/wiki/Customer-Journey)
-* 3. [Sammlung der wiederkehrender Fragen](fragen_an_studiendekan) an den Studiendekan
- 
+* 2. [Review aktueller Instrumente](https://github.com/cdeck3r/SCM-DataProduct/wiki/Das-Team)
+* 3. [Vorstellung Customer Journey](https://github.com/cdeck3r/SCM-DataProduct/wiki/Customer-Journey)
+* [Analyse SCM as a Data Product](https://github.com/cdeck3r/SCM-DataProduct/wiki/Das-Team)
+* 1. [Sammlung der wiederkehrender Fragen an den Studiendekan](fragen_an_studiendekan) 
+* 2. [Customer Journey für Interessenten](https://github.com/cdeck3r/SCM-DataProduct/wiki/Customer-Journey)
+* 3. [Customer Journey für Studierende](https://github.com/cdeck3r/SCM-DataProduct/wiki/Customer-Journey)
+* 4. [Ergebnisse der Umfrage an den HHZ-Studenten](https://github.com/cdeck3r/SCM-DataProduct/wiki/Das-Team)
