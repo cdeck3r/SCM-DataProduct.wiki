@@ -20,7 +20,7 @@ Kundensegment / Zielgruppen des Data Products sind SCM Kandidaten, SCM Studenten
 
 ## Inhalt
 
-* [Das Team] 
+* [Das Team](https://github.com/cdeck3r/SCM-DataProduct/wiki/Das-Team)
 * [Projektvorgaben](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Projekt%20SCMalsDataProduct.pdf)
 * [Projektsteckbrief](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Projektsteckbrief.pdf)
 * [Was ist ein Data Product?](https://github.com/cdeck3r/SCM-DataProduct/wiki/Was-ist-ein-Data-Product%3F)
