@@ -6,6 +6,7 @@
 
 Link: https://www.surveymonkey.de/
 
-Surveymonkey ist ein mächtiges Tool zum erstellen und analysieren von Umfragen. In der "free" Version sind die verfügbaren Einstellungsmöglichkeiten stark eingeschränkt. 
+Surveymonkey ist ein mächtiges Tool zum erstellen und analysieren von Umfragen. In der "free" Version sind die verfügbaren Einstellungsmöglichkeiten allerdings stark eingeschränkt. 
+Trotzdem eignet es sich hervorragend um schnell einfache Umfragen zu Designen und zu versenden.
  
 # Google Forms
