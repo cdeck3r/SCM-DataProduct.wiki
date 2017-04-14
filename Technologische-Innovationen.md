@@ -8,11 +8,14 @@
 ## wit.ai
 Link: https://wit.ai/
 
-Wit.ai ist eine 
+Wit.ai ist ein Startup mit der Spezialisierung auf Spracherkennungssoftware. 2015 wurde das Unternehmen von Facebook gekauft. Mit Wit.ai können einfach Text- oder Sprachbasierte Chatbots erstellt werden, welche auf den gewünschten Messaging Plattformen mit Menschen interagieren können.
 
 
 ## api.ai
 Link: https://api.ai/
+
+Api.ai ist der Pendant zu wit.ai der Firma Google. Es ist eine Spracherkennungsplattform, welche es für Entwickler (und nicht-Entwickler) ermöglicht, intelligente und anspruchsvolle Kommunikationsinterfaces für Mobile Apps, Web Applikationen verschiedene Devices und Bots zu Designen. 
+![](https://files.readme.io/a769bab-API-AI_key-concepts.png)
 
 ## chatfuel
 Link: https://chatfuel.com/
