@@ -15,7 +15,7 @@ Wit.ai ist ein Startup mit der Spezialisierung auf Spracherkennungssoftware. 201
 Link: https://api.ai/
 
 Api.ai ist der Pendant zu wit.ai der Firma Google. Es ist eine Spracherkennungsplattform, welche es für Entwickler (und nicht-Entwickler) ermöglicht, intelligente und anspruchsvolle Kommunikationsinterfaces für Mobile Apps, Web Applikationen verschiedene Devices und Bots zu Designen. 
-![](https://files.readme.io/a769bab-API-AI_key-concepts.png)
+![](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/a769bab-API-AI_key-concepts.png?raw=true)
 
 ## chatfuel
 Link: https://chatfuel.com/
