@@ -35,11 +35,11 @@
 ### Fehlende Informationen und Ideen:
 
 * Terminplanung
- * Aktuell keine Syncronisierungsmöglichkeiten
- * Kalender oft nicht akutell
- * Informationen der Uni Stuttgart fehlen
+    * Aktuell keine Syncronisierungsmöglichkeiten mit eigenen Kalendern
+    * Kalender oft nicht aktuell
+    * Informationen der Uni Stuttgart fehlen
 
 * Dynamisches FAQ Board
-* Keine Evaluierung des Semesters
+* Momentan keine Evaluierung der Kurse am Ende des Semesters
 
 
