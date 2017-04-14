@@ -37,7 +37,7 @@ Es können bis zu 8 Personen chatten und auch Dateien austauschen. Eine App für
 Da die Funktionsweise sehr einfach und intuitiv ist, ist diesmal kein Tutorial als Link hinterlegt, sondern die [Startseite von Appear.in](https://appear.in)
 
 ## Dokumentenbearbeitung via [Google Docs](https://www.google.de/intl/de/docs/about/)
-Für die Dokumentenbearbeitung, insbesondere für das Erstellen der Sitzungsprotokolle, nutzen wird Google Docs.
+Für die Dokumentenbearbeitung, insbesondere für das Erstellen der Sitzungsprotokolle, nutzen wir Google Docs.
 Ausschlaggebend für die Verwendung von Google Docs war es, dass alle Teammitglieder gemeinsam und live an ein und dem selben Dokument arbeiten können. Dies vereinfacht die Zusammenarbeit bei der Erstellung und Korrektur von Texten enorm. 
 Für die Protokolle arbeiten wir mit einer [Vorlage](https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes/Vorlage_Protokoll.pdf), die manuell für das Projekt erstellt wurden ist. 
 
