@@ -7,7 +7,7 @@
 Link: https://www.surveymonkey.de/
 
 Surveymonkey ist ein mächtiges Tool zum erstellen und analysieren von Umfragen. In der "free" Version sind die verfügbaren Einstellungsmöglichkeiten allerdings stark eingeschränkt. 
-Trotzdem eignet es sich hervorragend um schnell einfache Umfragen zu Designen und zu versenden.Daher hatten wir uns auch entschieden, dieses Tool für die Erstellung der Umfrage in unserem Porject 'SCM as a Data Product' zu nutzen.
+Trotzdem eignet es sich hervorragend um schnell einfache Umfragen zu Designen und zu versenden. Daher hatten wir uns auch entschieden, dieses Tool für die Erstellung der Umfrage in unserem Porject 'SCM as a Data Product' zu nutzen.
  
 # Google Forms
 
