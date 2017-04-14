@@ -22,8 +22,9 @@ Link: https://chatfuel.com/
 
 
 # Surveys
-![](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Company-Logo_SurveyMonkey.jpg?raw=true)
-![](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/google2bforms.jpg?raw=true)
+![](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Company-Logo_SurveyMonkey.jpg?raw=false) 
+![](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/google2bforms.jpg?raw=false)
+
 
 ## Surveymonky
 ## Google Forms
