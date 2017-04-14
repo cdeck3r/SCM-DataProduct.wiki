@@ -20,7 +20,7 @@ Api.ai ist der Pendant zu wit.ai der Firma Google. Es ist eine Spracherkennungsp
 ## chatfuel
 Link: https://chatfuel.com/
 
-
+Chatfuel stellt eine weitere mögliche Technologie zur Erstellung von Chatbots bereit. Das 2015 gegründete Startup fokussierte sich hauptsächlich auf Chatbots für den Messenger Telegram, heutzutage ist der Fokus auf der einfachen Erstellung von Chatbots für den Facebook Messenger.    
 
 
 
