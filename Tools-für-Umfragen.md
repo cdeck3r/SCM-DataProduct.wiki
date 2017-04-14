@@ -10,3 +10,7 @@ Surveymonkey ist ein mächtiges Tool zum erstellen und analysieren von Umfragen.
 Trotzdem eignet es sich hervorragend um schnell einfache Umfragen zu Designen und zu versenden.
  
 # Google Forms
+
+Link: https://docs.google.com/forms/
+
+Google Forms ist der Umfrage Baukasten der Google Tools. Im Gegensatz zu Surveymonky ist Google Forms komplett kostenlos. 
