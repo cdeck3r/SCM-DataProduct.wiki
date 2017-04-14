@@ -2,7 +2,7 @@
 Ziele der Umfrage
  * Nutzung des HHZ Online Angebots
  * Informationsqualität des Angebots
- * Verbesserungspotenziale erkennen
+ * Verbesserungspotenziale erkennen 
 
 Zielgruppe
 *Akutelle Studierende des HHZ
@@ -10,7 +10,7 @@ Zielgruppe
 
 Erstellung
 *Erstellt via Surveymonky
-*Verteilung via E-Mail und Whatsapp
+*Verteilung via E-Mail und Whatsapp  
 
 
 # Ergebnisse der Umfrage
