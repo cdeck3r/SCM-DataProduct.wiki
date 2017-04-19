@@ -15,7 +15,14 @@ Um den Einsatz der Tools möglichst effizient zu gestalten und damit eine Steuer
 Nachfolgend die Verlinkungen zu den einzelnen Protokollen, die während dem Modul "Projekt 1" erstellt wurden.
 Die Protokolle sind hier abgelegt: [Protokolle](https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes/)
 
-Für die Erstellung der Protokolle wurde eine eigens hierfür designtes Google-Docs Template erstellt. Das Template ist stark an dem Design des Online-Tools [Minutes.io](https://minutes.io) angelehnt, besitzt gegenüber diesem aber den Vorteil, dass eine Integration mit Slack durchgeführt werden konnte und das mehrere Leute parallel diese bearbeiten können. Das Template ist ebenfalls im [Wiki abgelegt.](https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes/Vorlage_Protokoll.pdf).
+Für die Erstellung der Protokolle wurde eine eigens hierfür designtes Google-Docs Template erstellt.
+Das Template ist stark an dem Design des Online-Tools [Minutes.io](https://minutes.io) angelehnt.
+Vorteile gegenüber dem Online-Tool sind:
+*  Integration mit Slack
+*  Parallele Bearbeitung
+*  Nachträgliche Bearbeitung 
+
+Das Template ist ebenfalls im [Wiki abgelegt](https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes/Vorlage_Protokoll.pdf).
 
 * 17.10.2016, [Kickoff Meeting](https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes/20161017_Meeting_Kickoff.pdf)
 
