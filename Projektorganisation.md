@@ -24,7 +24,9 @@ Der _General_-Channel ist für allgemeine Diskussionen und wichtige Anmerkungen 
 
 Im Channel _Brainstorming_ wurden neue Ideen im Bezug auf das Projekt besprochen und diskutiert.
 Wenn die jeweilige Idee für gut und wichtig gehalten wird, wird ein separater Channel eröffnet, wie es bei _CustomerJourney_ geschehen ist. 
-Im Channel _random_ wurden Diskussionen platziert die keinen direkten Mehrwert haben, als auch für das Absetzen von unwichtigen Infos. Im Channel _Wiki_ wurden die Aufgaben und Infos besprochen, rund um das GitHub-Wiki, das als zentrale Projektdokumentation gilt und daher einen hohen Stellenwert besitzt.
+
+Im Channel _random_ wurden Diskussionen platziert die keinen direkten Mehrwert haben, als auch für das Absetzen von unwichtigen Infos. 
+Im Channel _Wiki_ wurden die Aufgaben und Infos besprochen, rund um das GitHub-Wiki, das als zentrale Projektdokumentation gilt und daher einen hohen Stellenwert besitzt.
 
 **Wie sieht es also aus, wenn Bots in ein Channel schreiben?**
 
