@@ -24,12 +24,16 @@ Der _General_-Channel ist für allgemeine Diskussionen und wichtige Anmerkungen 
 
 Im Channel _Brainstorming_ wurden neue Ideen im Bezug auf das Projekt besprochen und diskutiert.
 Wenn die jeweilige Idee für gut und wichtig gehalten wird, wird ein separater Channel eröffnet, wie es bei _CustomerJourney_ geschehen ist. 
-Im Channel _random_ wurden Diskussionen platziert, die auf den ersten nicht viel mit dem Projekt zu tun haben oder keinen direkten Mehrwert bilden, sowie unwichtige Infos abgesetzt. Im Channel _Wiki_ wurden die Aufgaben und Infos besprochen, rund um das GitHub-Wiki, das als zentrale Projektdokumentation gilt und daher einen hohen Stellenwert besitzt.
+Im Channel _random_ wurden Diskussionen platziert die keinen direkten Mehrwert haben, als auch für das Absetzen von unwichtigen Infos. Im Channel _Wiki_ wurden die Aufgaben und Infos besprochen, rund um das GitHub-Wiki, das als zentrale Projektdokumentation gilt und daher einen hohen Stellenwert besitzt.
+
+**Wie sieht es also aus, wenn Bots in ein Channel schreiben?**
 
 Wenn beispielsweise Trello-Karten erledigt oder bestimmte (definierbare) Aktionen auf Karten ausgeführt wurden (bspw. Karten erstellt, verändert, archiviert, gelöscht, Checkliste erstellt...) gibt es eine automatisierte Info in einem Slack-Channel (random oder Wiki, je nach Aktion). So werden die Informationen immer zentral gehalten und die Projektmitglieder werden bei Veränderungen immer pro-aktiv informiert und müssen nicht selbst nach den aktuellen Infos suchen. 
 Im nachfolgenden Bild sind die automatisierten Notifications im Channel _Wiki_ abgebildet:
+
 ![Wiki-Bot](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Wiki_Bot.PNG)
 
+Ein Klick auf den jeweiligen Link öffnet die spezifische Trello-Karte in Trello und ermöglicht einem so, sich detaillierter Infos zu der Aktion zu beschaffen, sofern gewünscht.
 
 ## Vorstellung Kanban
 
