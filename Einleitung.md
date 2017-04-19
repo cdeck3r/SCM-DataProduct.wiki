@@ -4,13 +4,13 @@ In diesem Wiki-Kapitel finden Sie die grundlegenden Vorabinfos rund um das Proje
 
 ## Das Team
 
-Das Projektteam besteht aus 3 Studenten und Herrn Decker. Die nachfolgenden Projektteilnehmer sind im nachfolgenden abgebildet:
+Das Projektteam besteht aus 3 Studenten und Herrn Decker. Die Projektteilnehmer sind im nachfolgenden abgebildet:
 
    **HIER MUSS NOCH DAS BILD VON UNS STUDENTEN REIN**
 ![](http://www.hauptsache-bildung.de/wp-content/uploads/2013/10/wg_informatik.jpg)
 
-**Bild Hr. Decker**
-
+**HIER MUSS NOCH DAS BILD VON Hr. DECKER REIN**
+![](https://avatars1.githubusercontent.com/u/16493339?v=3&s=400)
 
 ## Projektvorgaben
 
@@ -26,5 +26,5 @@ Aus den Vorgaben des Projektes durch Hr. Decker hat das Projektteam dann einen P
 
 [Projektsteckbrief](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Projektsteckbrief.pdf)
 
-
+-----------------------------------------
 [Zurück zu Home](Home)
