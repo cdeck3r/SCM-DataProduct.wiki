@@ -6,7 +6,8 @@ In diesem Wiki-Kapitel finden Sie die grundlegenden Vorabinfos rund um das Proje
 
 Das Projektteam besteht aus 3 Studenten und Herrn Decker. Die nachfolgenden Projektteilnehmer sind im nachfolgenden abgebildet:
 
-**Bild Studenten**
+   **HIER MUSS NOCH DAS BILD VON UNS STUDENTEN REIN**
+![](http://www.hauptsache-bildung.de/wp-content/uploads/2013/10/wg_informatik.jpg)
 
 **Bild Hr. Decker**
 
