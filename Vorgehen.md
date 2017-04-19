@@ -3,9 +3,9 @@
 In diesem Wiki-Kapitel wird dargestellt, wie das Projektteam bei der Bearbeitung der Aufgabenstellung vorgegangen ist. Neben der eigentlichen Projektorganisation werden auch die Tools für die Kollaboration vorgestellt. Dies geschieht, da die Zusammenarbeit größtenteils Digital und Online erfolgte. Um die größtmöglichste Transparenz und Nachvollziehbarkeit herzustellen, wurden von den (Online-)Treffen jeweils ein Protokoll erstell und im Wiki veröffentlicht.
 
 ## Tools für die Projekt-Kollaboration
-Für die Online-Zusammenarbeit wurden, abgesehen von Github als Repository und Wiki, 4 verschiedene Tools eingesetzt.
+Für die Online-Zusammenarbeit wurden, abgesehen von Github als Repository und Wiki, vier verschiedene Tools eingesetzt.
 
-Die Tools Slack, Trello, Appear und Google-Docs werden [hier](https://github.com/cdeck3r/SCM-DataProduct/wiki/Tools-f%C3%BCr-die-Kollaboration) beschrieben.
+Die Tools Slack, Trello, Appear und Google-Docs werden [hier](https://github.com/cdeck3r/SCM-DataProduct/wiki/Tools-f%C3%BCr-die-Kollaboration) näher beschrieben.
 
 ## Projektorganisation
 
