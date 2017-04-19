@@ -13,7 +13,7 @@ Um den Einsatz der Tools möglichst effizient zu gestalten und damit eine Steuer
 ## Protokolle
 
 Nachfolgend die Verlinkungen zu den einzelnen Protokollen, die während dem Modul "Projekt 1" erstellt wurden.
-[Protokolle](https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes/)
+Die Protokolle sind hier abgelegt: [Protokolle](https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes/)
 
 * 17.10.2016, [Kickoff Meeting](https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes/20161017_Meeting_Kickoff.pdf)
 
