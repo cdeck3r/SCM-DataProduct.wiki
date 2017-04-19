@@ -22,7 +22,7 @@ Das Tool strukturiert Tätigkeiten mit Hilfe von Boards, Listen und Karten. Inne
 
 Ein beispielhaftes Trello-Board ist über den Link anschaubar: [Trello-Board](https://trello.com/b/I7TjiplA/trello-tutorial)
 
-In unserem Projekt wird Trello dafür verwendet, Aufgaben zu verteilen, Termine und Zuständigkeiten zu definieren und einen Überblick über bereits erledigte Aufgaben bzw. noch offene Themen zu geben. Wie bereits im einleitenden Abschnitt von Trello erwähnt, ist das Tool sehr flexibel und bietet keine Vorgaben oder definierte Prozesse, wie mit Trello-Karten oder Listen umgegangen werden kann. Aus diesem Grund hat sich der Einsatz des Tools während der Tätigkeiten im Projekt stark verändert. Zu Beginn als reine Ablage von Aufgaben eingesetzt, wird mittlerweile das Trello-Board als eine Art Kanban-Board verwendet. Es unterstützt das Team mit definierten Prozessen und hilft allen Beteiligten den Überblick und das Ziel des Projektes nicht zu verlieren. Mehr zu der Methode Kanban und seinem Einsatz in unserem Projekt im Wiki-Artikel XXX. 
+In unserem Projekt wird Trello dafür verwendet, Aufgaben zu verteilen, Termine und Zuständigkeiten zu definieren und einen Überblick über bereits erledigte Aufgaben bzw. noch offene Themen zu geben. Wie bereits im einleitenden Abschnitt von Trello erwähnt, ist das Tool sehr flexibel und bietet keine Vorgaben oder definierte Prozesse, wie mit Trello-Karten oder Listen umgegangen werden kann. Aus diesem Grund hat sich der Einsatz des Tools während der Tätigkeiten im Projekt stark verändert. Zu Beginn als reine Ablage von Aufgaben eingesetzt, wird mittlerweile das Trello-Board als eine Art Kanban-Board verwendet. Es unterstützt das Team mit definierten Prozessen und hilft allen Beteiligten den Überblick und das Ziel des Projektes nicht zu verlieren. Mehr zu der Methode Kanban und seinem Einsatz in unserem Projekt im Wiki-Artikel [Projektorganisation](https://github.com/cdeck3r/SCM-DataProduct/wiki/Vorgehen#projektorganisation). 
 
 Die genaue Funktionsweise des Dienstes wird im nachfolgenden Video-Tutorial erläutert: 
 [Trello-Video](http://help.trello.com/article/899-getting-started-video-demo)
@@ -44,3 +44,5 @@ Für die Protokolle arbeiten wir mit einer [Vorlage](https://github.com/cdeck3r/
 Quellen:
 [Slack-Windows App](https://www.microsoft.com/en-us/store/p/slack-beta/9nblggh1jj9h)
 
+---------------
+[Zurück zu Home](Home) oder [Zurück zum Vorgehen](Vorgehen)
