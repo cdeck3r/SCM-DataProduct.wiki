@@ -6,6 +6,10 @@ In diesem Kapitel wird nun beschrieben, wie die Integration dieser Tools durchge
 
 ## Integration der Tools
 
+Als zentrales Tool für die Kommunikation im Projekt wurde das Tool Slack benutzt. Um eine Integration der Tools zu ermöglichen wurden daher die weiteren Tools in Slack integriert. Slack bitte dafür hunderte Bots und Connected Apps an, die in einem [App Directory](https://slack.com/apps) gefunden werden können. Passend für unser Projekt konnte so die Integration der Tools Trello, Google-Docs, Appear und von GitHub erfolgen: 
+
+   ![Apps in Slack](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Slack_Apps.PNG)
+
 ## Vorstellung Kanban
 
 ## Big-Picture Projektorganisation
