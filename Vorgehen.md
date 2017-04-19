@@ -15,15 +15,6 @@ Um den Einsatz der Tools möglichst effizient zu gestalten und damit eine Steuer
 Nachfolgend die Verlinkungen zu den einzelnen Protokollen, die während dem Modul "Projekt 1" erstellt wurden.
 Die Protokolle sind hier abgelegt: [Protokolle](https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes/)
 
-Für die Erstellung der Protokolle wurde eine eigens hierfür designtes Google-Docs Template erstellt.
-Das Template ist stark an dem Design des Online-Tools [Minutes.io](https://minutes.io) angelehnt.
-Vorteile gegenüber dem Online-Tool sind:
-*  Integration mit Slack
-*  Parallele Bearbeitung
-*  Nachträgliche Bearbeitung 
-
-Das Template ist ebenfalls im [Wiki abgelegt](https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes/Vorlage_Protokoll.pdf).
-
 * 17.10.2016, [Kickoff Meeting](https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes/20161017_Meeting_Kickoff.pdf)
 
 * 07.11.2016, [Remote Meeting I](https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes/Protokoll_07.11.16.pdf)
@@ -45,5 +36,17 @@ Das Template ist ebenfalls im [Wiki abgelegt](https://github.com/cdeck3r/SCM-Dat
 * 14.03.2017, [Meeting HHZ Böblingen](https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes/Protokoll_14.03.2017.pdf)
 
 * 09.04.2017, [Appear.in Meeting](https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes/Protokoll_09.04.17.pdf)
+
+Für die Erstellung der Protokolle wurde eine eigens hierfür designtes Google-Docs Template erstellt.
+Das Template ist stark an dem Design des Online-Tools [Minutes.io](https://minutes.io) angelehnt.
+
+Vorteile gegenüber dem Online-Tool sind:
+*  Integration mit Slack
+*  Parallele Bearbeitung
+*  Nachträgliche Bearbeitung 
+
+Das Template ist ebenfalls im [Wiki abgelegt](https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes/Vorlage_Protokoll.pdf).
+
+
 ---------------
 [Zurück zu Home](Home)
