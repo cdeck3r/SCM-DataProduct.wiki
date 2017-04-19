@@ -8,7 +8,7 @@ Für die Online-Zusammenarbeit wurden, abgesehen von Github als Repository und W
 Die Tools Slack, Trello, Appear und Google-Docs werden [hier](https://github.com/cdeck3r/SCM-DataProduct/wiki/Tools-f%C3%BCr-die-Kollaboration) näher beschrieben.
 
 ## Projektorganisation
-
+Um den Einsatz der Tools möglichst effizient zu gestalten und damit eine Steuerung des Projektes zu ermöglichen, wurden die einzelnen Tools integriert und eine passende Projektorganisation hierfür aufgezogen. Die Organisation bedient sich hierbei von Kernaspekten der Methodik "Kanban" und wird [hier]() näher beschrieben.
 
 ## Protokolle
 
