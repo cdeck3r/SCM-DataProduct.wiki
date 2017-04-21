@@ -8,7 +8,9 @@ Im weiteren Schritt werden die aktuell im Einsatz befindlichen Instrumente, wie 
 
 Ein zentraler Punkt für das Projekt ist es, den Weg des Kunden (im Falle des HHZ der Studenten und Interessenten), sowie seine Berührungspunkte mit dem Service nachvollziehen zu können. Dafür haben wir die Methodik Customer Journey ausgewählt und werden ihre Kernaspekte in dem Kapitel [Vorstellung Customer Journey](Customer-Journey) erläutern.
 
-Zu guter Letzt haben wir im Projekt 1 ebenfalls aktuelle technologische Innovationen im Bezug auf [Chatbots](Chatbot-Technologien) erläutert. Dies dient als Vorgriff und Basis für das Projekt 2, dass sich um die Entwicklung und Gestaltung des Data Products SCM dreht.
+Für die erstellte Umfrage an die HHZ-Studenten werden 2 Tools für die Erstellung und Auswertung von [Online-Umfragen vorgestellt](Tools-für-Umfragen). 
+
+Zu guter Letzt haben wir im Projekt 1 aktuelle technologische Innovationen im Bezug auf [Chatbots](Chatbot-Technologien) erläutert. Dies dient als Vorgriff und Basis für das Projekt 2, dass sich um die Entwicklung und Gestaltung des Data Products SCM dreht.
 
 ------------
 [Zurück zu Home](Home)
