@@ -40,6 +40,24 @@ Ein Klick auf den jeweiligen Link öffnet die spezifische Trello-Karte in Trello
 
 ## Vorstellung Kanban
 
+Kanban ist ursprünglich ein System das in Japan zur Produktionssteuerung entwickelt wurde.
+Kanban bedeutet wörtlich "Karte" und identifiziert jede Komponente, die sich im Betrieb befindet.
+Das System beruht auf dem "Holprinzip" auch Pull-Verfahren genannt. Karten werden demnach nicht von außen gesteuert zugewiesen, sondern "geholt".
+
+Das System wurde auf die Softwareentwicklung übertragen. Karten stehen in diesem Zusammenhang, für Tätigkeiten oder Aufgabenpakete die noch erledigt werden müssen. Meist werden diese in einem Aufgaben-Pool abgelegt und jeder Teilnehmer des "Kanban-Boards" (an dem die Karten angebracht sind) holt sich seine Karten selbständig.
+
+Einige wichtige Kernaspekte und Vorteile der Methodik werden im nachfolgenden aufgelistet:
+
+* Visualisiere den Fluss der Arbeit
+* Begrenze die Menge angefangener Arbeit
+* Miss und steuere den Fluss
+* Mache die Regeln für den Prozess explizit
+
+Quellen: 
+[Kanban-System: Gabler Wirtschaftslexikon](http://wirtschaftslexikon.gabler.de/Definition/kanban-system.html)
+[Kanban (Softwareentwicklung): Wikipedia](https://de.wikipedia.org/wiki/Kanban_(Softwareentwicklung))
+
+
 ## Big-Picture Projektorganisation
 
 
