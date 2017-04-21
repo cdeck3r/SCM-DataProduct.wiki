@@ -26,3 +26,7 @@ Chatfuel stellt eine weitere mögliche Technologie zur Erstellung von Chatbots b
 Link: https://blogs.msdn.microsoft.com/shishirs/2016/12/17/convert-an-faq-to-a-chatbot/
 
 Link: https://qnamaker.ai/
+
+
+--------------
+[Zurück zu Home](Home) oder [Zurück zu theoretische Grundlagen](Theroretische-Grundlagen)
