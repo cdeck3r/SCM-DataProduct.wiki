@@ -29,4 +29,5 @@ Funktion
 Nutzen
 > _Für den Anwender liefert das Data Product einen höheren Servicegrad und Qualität und damit eine höhere Zufriedenheit als das Produkt oder Dienstleistung ohne Datenintelligenz._
 
+--------------
 [Zurück zu Home](Home) oder [Zurück zu theoretische Grundlagen](Theroretische-Grundlagen)
