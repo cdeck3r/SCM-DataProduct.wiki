@@ -1,0 +1,14 @@
+# Theoretische Grundlagen
+
+In diesem Wiki-Kapitel werden die Grundlagen geschaffen, um im weiteren Verlauf die Analysen und Umsetzung für das Projekt SCM-DataProduct zu bearbeiten und abzuschließen.
+
+Als Basis für die Analyse und Umsetzung ist es wichtig, eine gemeinsame [Definition des Data Products](Definition-Data-Product) herzustellen. Dies geschieht im verlinkten Wiki-Kapitel.
+
+Im weiteren Schritt werden die aktuell im Einsatz befindlichen Instrumente, wie der Homepage und der Hochschul-Portale vorgestellt. Die Vorstellungen finden sie [hier](Vorstellung-aktueller-Instrumente).
+
+Ein zentraler Punkt für das Projekt ist es, den Weg des Kunden (im Falle des HHZ der Studenten und Interessenten), sowie seine Berührungspunkte mit dem Service nachvollziehen zu können. Dafür haben wir die Methodik Customer Journey ausgewählt und werden ihre Kernaspekte in dem Kapitel [Vorstellung Customer Journey](Customer-Journey) erläutern.
+
+Zu guter Letzt haben wir im Projekt 1 ebenfalls aktuelle technologische Innovationen im Bezug auf [Chatbots](Chatbot-Technologien) erläutert. Dies dient als Vorgriff und Basis für das Projekt 2, dass sich um die Entwicklung und Gestaltung des Data Products SCM dreht.
+
+[Zurück zu Home](Home)
+
