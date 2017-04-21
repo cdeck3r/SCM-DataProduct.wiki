@@ -40,6 +40,6 @@ Kundensegment / Zielgruppen des Data Products sind SCM Kandidaten, SCM Studenten
      *  [Interessenten](https://github.com/cdeck3r/SCM-DataProduct/wiki/Customer-Journey)
 * 3. [Review aktueller Instrumente](Review-aktueller-Instrumente)  
      * [Homepage](Review-aktueller-Instrumente)
-     * [Portale](Review-aktueller-Instrumente)
+     * [Portale](Review-aktueller-Instrumente---Portale)
      * [Dokumente](Review-aktueller-Instrumente)
 * 4. [Ergebnisse der Umfrage an den HHZ-Studenten](Umfrage)
