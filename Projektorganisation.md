@@ -66,7 +66,7 @@ Auf diesem wird im Nachfolgenden näher eingegangen:
 Die Steuerung und Visualisierung der Arbeit und des Arbeitsflusses erfolgt in [Trello](trello.com) via Trello-Karten.
 Der Prozess, der hierfür aufgestellt wurde, lässt sich wie folgt beschreiben und veranschaulichen:
 
-![Trello-Board](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Trello-Board.png)
+![Trello-Board](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Trello_Board2.PNG)
 
 1. Neue Aufgaben (Karten) dürfen von jedem Team-Mitglied erstellt und in den Aufgaben-Pool hinzugefügt werden
 2. Die Priorisierung der Aufgaben erfolgt direkt im Aufgaben-Pool via farbigen Labels (Prio 1, Prio 2, Prio 3)
