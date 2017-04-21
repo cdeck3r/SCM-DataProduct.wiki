@@ -10,5 +10,6 @@ Ein zentraler Punkt für das Projekt ist es, den Weg des Kunden (im Falle des HH
 
 Zu guter Letzt haben wir im Projekt 1 ebenfalls aktuelle technologische Innovationen im Bezug auf [Chatbots](Chatbot-Technologien) erläutert. Dies dient als Vorgriff und Basis für das Projekt 2, dass sich um die Entwicklung und Gestaltung des Data Products SCM dreht.
 
+------------
 [Zurück zu Home](Home)
 
