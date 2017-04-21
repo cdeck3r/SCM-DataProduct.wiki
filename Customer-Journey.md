@@ -23,10 +23,14 @@ Für die Umsetzung ist es von besonderer Bedeutung, die Berührungspunkte der in
 
 ## Links
 
-[Customer Journey onpage] (https://de.onpage.org/wiki/Customer_Journey)
+[Customer Journey onpage](https://de.onpage.org/wiki/Customer_Journey)
 
 [Customer Journey by Canvanizer](https://canvanizer.com/new/customer-journey-canvas)
 
 [Customer Journey Canvas Tutorial](https://canvanizer.com/how-to-use/customer-journey-canvas-tutorial)
 
-[Canvas Example for interested person] (https://next.canvanizer.com/canvas/r4foZ6tMUsRuu)
+[Canvas Example for interested person](https://next.canvanizer.com/canvas/r4foZ6tMUsRuu)
+
+
+--------------
+[Zurück zu Home](Home) oder [Zurück zu theoretische Grundlagen](Theroretische-Grundlagen)
