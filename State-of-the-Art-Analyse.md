@@ -8,7 +8,7 @@ Im weiteren Schritt werden die im Kapitel [Vorstellung Customer Journey](Custome
 
 Die ebenfalls in den [theoretischen Grundlagen](Theroretische-Grundlagen) vorgestellten Instrumente an der Hochschule, werden in diesem Kapitel einem [Review](Review-aktueller-Instrumente) unterzogen.
 
-Zu guter Letzt haben wir im Projekt 1 ebenfalls aktuelle technologische Innovationen im Bezug auf [Chatbots](Chatbot-Technologien) erläutert. Dies dient als Vorgriff und Basis für das Projekt 2, dass sich um die Entwicklung und Gestaltung des Data Products SCM dreht.
+Zu guter Letzt befinden sich in diesem Kapitel noch die Ergebnisse der durchgeführten Umfrage, via [Surveymonkey](Tools-für-Umfragen). Das Ziel sowie die Ergebnisse der Umfrage finden Sie [hier](Umfrage)
 
 ------------
 [Zurück zu Home](Home)
