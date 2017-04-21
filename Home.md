@@ -34,7 +34,7 @@ Kundensegment / Zielgruppen des Data Products sind SCM Kandidaten, SCM Studenten
 * 4. [Vorstellung Technologische Innovationen - Chatbots](Chatbot-Technologien)
 * [State-of-the-Art Analyse](https://github.com/cdeck3r/SCM-DataProduct/wiki/State-of-the-Art-Analyse)
 * 1. [Sammlung der wiederkehrender Fragen an den Studiendekan](fragen_an_studiendekan) 
-* 2. [Customer Journey](https://github.com/cdeck3r/SCM-DataProduct/wiki/Customer-Journey)  
+* 2. [Customer Journey HHZ](https://github.com/cdeck3r/SCM-DataProduct/wiki/Customer-Journey-HHZ)  
      *  [Studierende](https://github.com/cdeck3r/SCM-DataProduct/wiki/Customer-Journey)
      *  [Interessenten](https://github.com/cdeck3r/SCM-DataProduct/wiki/Customer-Journey)
 * 3. [Review aktueller Instrumente](Review-aktueller-Instrumente)  
