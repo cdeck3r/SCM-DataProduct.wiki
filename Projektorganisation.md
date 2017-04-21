@@ -60,6 +60,32 @@ Quellen:
 
 ## Big-Picture Projektorganisation
 
+Aus den dargestellten Online-Tools, ihrer Integration und der Verwendung von Teilaspekten der Methodik Kanban, hat das Projektteam ein Big-Picture entwickelt, wie die Projektorganisation effizient und erfolgreich ablaufen kann.
+Auf diesem wird im Nachfolgenden näher eingegangen:
 
+Die Steuerung und Visualisierung der Arbeit und des Arbeitsflusses erfolgt in [Trello](trello.com) via Trello-Karten.
+Der Prozess, der hierfür aufgestellt wurde, lässt sich wie folgt beschreiben und veranschaulichen:
+
+![Trello-Board](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Trello-Board.png)
+
+1. Neue Aufgaben (Karten) dürfen von jedem Team-Mitglied erstellt und in den Aufgaben-Pool hinzugefügt werden
+2. Die Priorisierung der Aufgaben erfolgt direkt im Aufgaben-Pool via farbigen Labels (Prio 1, Prio 2, Prio 3)
+3. Karten werden aus dem Aufgaben-Pool nicht zugewiesen, sondern werden von den Projektmitglieder selbständig aus dem Aufgaben-Pool geholt
+4. Bei der Übernahme in To-Do's wird der Bearbeiter des Tickets und eine Frist für die Erledigung der Karte hinzugefügt 
+5. Nach Möglichkeit sollte jedes Team-Mitglied nur eine Karte parallel bearbeiten (Ausnahmen wie im Bild dargestellt, werden vorab besprochen)
+6. Sobald eine Karte abgeschlossen wird, wird sie in die QS-Liste (Qualitätssicherung) verschoben und die anderen Team-Mitglieder in einer Checkliste markiert.
+7. Sobald alle Projektteilnehmer ihre Qualitätssicherung abgeschlossen haben, wird die Karte in "Erledigt" verschoben.
+8. Nach ein paar Tagen erfolgt die Archivierung der Karten zur besseren Übersicht.
+8. Aufgaben, die aktuell keine hohe Prio haben oder als Merker dienen, werden in die Liste "Zurückgestellt" verschoben.
+
+Für die einzelnen Prozessschritte, werden automatisch Notifications in Slack erstellt, so dass die Information über bspw. neue Karten oder das Verschieben in die QS-Liste allen Mitgliedern zentral zur Verfügung steht.
+
+Die Vorteile dieser Prozesssteuerung und Projektorganisation liegen auf der Hand:
+
+* Transparenz über die Aufgaben, Zieltermine, Auslastung und Tätigkeiten sämtlicher Projektmitglieder
+* Visualisierung des Projektfortschritts und Abarbeitung der Tätigkeiten
+* Schlankere Kommunikation, da bspw. kein Anstoß für das Erledigen von Aufgaben mehr stattfinden muss
+* Nachweis über erbrachte Leistungen 
+* Explizite Regeln können einfach erstellt und nachvollzogen werden (wie ein QS-Prozess)
 ------------------
 [Zurück zu Home](Home) oder [Zurück zum Vorgehen](Vorgehen)
