@@ -14,3 +14,6 @@ Trotzdem eignet es sich hervorragend um schnell einfache Umfragen zu Designen un
 Link: https://docs.google.com/forms/
 
 Google Forms ist der Umfrage Baukasten der Google Tools. Im Gegensatz zu Surveymonky ist Google Forms komplett kostenlos und bietet eine mächtige, aber dennoch einfache Oberfläche zur Gestaltung von Umfragen.  
+
+--------------
+[Zurück zu Home](Home) oder [Zurück zu theoretische Grundlagen](Theroretische-Grundlagen)
