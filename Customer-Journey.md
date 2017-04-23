@@ -20,7 +20,7 @@ Für die Umsetzung ist es von besonderer Bedeutung, die Berührungspunkte der in
 
 5. Bewerbung
 
-          Hier ist ein Beispiel einer Customer Journey Canvas anhand eines Museumbesuchs:
+       Hier ist ein Beispiel einer Customer Journey Canvas anhand eines Museumbesuchs:
 
 ![](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/LCustomer-Journey-Canvas.jpg)
 
