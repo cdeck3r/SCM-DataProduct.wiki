@@ -19,6 +19,6 @@ Hier ist die Information zwar vorhanden, aber nicht in dem Umfang/Genauigkeit be
 Diese Fragen sind entweder sehr speziell und müssen pers. per Mail geklärt werden oder die Informationen sind nicht vorhanden. 
 
 
-# Warum Mails?
+# Warum E-Mail?
 Der Vorteil einer E-Mail an einen Professor oder den Studiendekan gegenüber anderen Informationsquellen, ist die Gewissheit das die Aussage richtig ist, sowie die Verfügbarkeit (Es müssen nicht erst FAQ PDFs durchgelesen werden ohne zu Wissen ob die Antwort darin enthalten ist).
-Ein weiterer Vorteil von Mails ist, dass man bei kritischen Themen im Gegensatz zum z.B. mündlichen Gespräch Nachweise für die besprochenen Themen hat.   
+Ein weiterer Vorteil von Mails ist, dass man bei kritischen Themen im Gegensatz zu z.B. mündlichen Gespräch Nachweise für die besprochenen Themen hat.   
