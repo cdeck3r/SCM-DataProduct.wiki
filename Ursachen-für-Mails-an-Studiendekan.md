@@ -6,7 +6,7 @@ Betrachtet man die Aufgeführten Fragen, kann man diese in 3 Verschiedene Katego
 * Info Online nur allgemein/nicht genau genug
 * Info Online nicht vorhanden
 
-# Ursachen für Mails:
+# Ursachen:
 Hier werden mögliche Ursachen für das enstehen der E-Mail Anfragen dargestellt. 
 ### Info Online vorhanden
 Bei allgemeinen Fragen zum Studium, welche eigentlich auch Online beantwortet werden können, kann es trotzdem sein, dass es schneller ist eine Mail zu schreiben anstatt die verfügbaren Informationen durchzusehen.
@@ -17,3 +17,5 @@ Hier ist die Information zwar vorhanden, aber nicht in dem Umfang/Genauigkeit be
 ### Info Online nicht vorhanden 
 Diese Fragen sind entweder sehr speziell und müssen pers. per Mail geklärt werden oder die Informationen sind nicht vorhanden. 
 
+# Warum Mails?
+Der Vorteil einer E-Mail an einen Professor oder den Studiendekan gegenüber anderen Informationsquellen, ist die Erreichbarkeit und 
