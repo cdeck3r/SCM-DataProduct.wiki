@@ -6,7 +6,7 @@ In diesem Kapitel wird beschrieben, wie die Integration dieser Tools durchgefüh
 
 ## Integration der Tools
 
-Als zentrales Tool für die Kommunikation im Projekt wurde das Tool [Slack](https://slack.com/) benutzt. Um eine Integration der verschiedenen Tools zu ermöglichen wurden daher die weiteren Tools in Slack integriert. Slack bitte dafür hunderte Bots und Connected Apps an, die in einem [App Directory](https://slack.com/apps) gefunden werden können. Passend für unser Projekt konnte so die Integration der Tools Trello, Google-Docs, Appear und GitHub erfolgen: 
+Als zentrales Tool für die Kommunikation im Projekt wurde das Tool [Slack](https://slack.com/) benutzt. Um eine Integration der verschiedenen Tools zu ermöglichen wurden daher die weiteren Tools in Slack integriert. Slack bietet dafür hunderte Bots und Connected Apps an, die in einem [App Directory](https://slack.com/apps) gefunden werden können. Passend für unser Projekt konnte so die Integration der Tools Trello, Google-Docs, Appear und GitHub erfolgen: 
 
    ![Apps in Slack](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Slack_Apps.PNG)
 
@@ -14,12 +14,12 @@ Auch wurden weitere Bots hinzugefügt, wie beispielsweise ein Umfrage-Bot, mit d
 
 ![Umfrage-Bot](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Poll.PNG)
 
-Durch personalisierte Konfigurationsmöglichkeiten der jeweiligen Apps können die Funktionen weiter auf die Bedürfnisse zugschnitten werden. So kann beispielsweise definiert werden, in welchen Channel welche App automatisiert Infos absetzt, wenn bestimmte Aktionen durchgeführt wurden. 
+Durch personalisierte Konfigurationsmöglichkeiten der jeweiligen Apps können die Funktionen weiter auf die Bedürfnisse zugeschnitten werden. So kann beispielsweise definiert werden, in welchen Channel welche App automatisiert Infos absetzt, wenn bestimmte Aktionen durchgeführt wurden. 
 Für das Projekt 1 wurden die nachfolgenden Channels eröffnet um die Diskussionen zu kanalisieren und strukturieren zu können:
 
 ![Channels in Slack](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Slack_Channels.png) 
 
-Der _General_-Channel ist für allgemeine Diskussionen und wichtige Anmerkungen zu dem Projekt eröffnet wurden. Hier wurden zum Beispiel die nächsten Treffen ausgemacht, oder auch via der App-Integration [Appear](appear.in) ein Chat-Raum eröffnet:
+Der _General_-Channel ist für allgemeine Diskussionen und wichtige Anmerkungen zu dem Projekt eröffnet worden. Hier wurden zum Beispiel die nächsten Treffen ausgemacht, oder auch via der App-Integration [Appear](appear.in) ein Chat-Raum eröffnet:
  ![Appear in Slack](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/AppearinSlack.PNG)
 
 Im Channel _Brainstorming_ wurden neue Ideen im Bezug auf das Projekt besprochen und diskutiert.
