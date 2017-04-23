@@ -6,6 +6,7 @@ Betrachtet man die Aufgeführten Fragen, kann man diese in 3 Verschiedene Katego
 * Info Online nur allgemein/nicht genau genug
 * Info Online nicht vorhanden
 
+
 # Ursachen:
 Hier werden mögliche Ursachen für das enstehen der E-Mail Anfragen dargestellt. 
 ### Info Online vorhanden
@@ -17,5 +18,7 @@ Hier ist die Information zwar vorhanden, aber nicht in dem Umfang/Genauigkeit be
 ### Info Online nicht vorhanden 
 Diese Fragen sind entweder sehr speziell und müssen pers. per Mail geklärt werden oder die Informationen sind nicht vorhanden. 
 
+
 # Warum Mails?
-Der Vorteil einer E-Mail an einen Professor oder den Studiendekan gegenüber anderen Informationsquellen, ist die Erreichbarkeit und 
+Der Vorteil einer E-Mail an einen Professor oder den Studiendekan gegenüber anderen Informationsquellen, ist die Gewissheit das die Aussage richtig ist, sowie die Verfügbarkeit (Es müssen nicht erst FAQ PDFs durchgelesen werden ohne zu Wissen ob die Antwort darin enthalten ist).
+Ein weiterer Vorteil von Mails ist, dass man bei kritischen Themen im Gegensatz zum z.B. mündlichen Gespräch Nachweise für die besprochenen Themen hat.   
