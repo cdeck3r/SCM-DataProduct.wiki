@@ -1,0 +1,1 @@
+In dem Wiki Artikel [Fragen an Studiendekan](https://github.com/cdeck3r/SCM-DataProduct/wiki/fragen_an_studiendekan) werden die häufigsten Fragen aufgeführt. 
