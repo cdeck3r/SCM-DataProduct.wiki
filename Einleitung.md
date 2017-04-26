@@ -28,5 +28,12 @@ Aus den Vorgaben des Projektes durch Hr. Decker hat das Projektteam dann einen P
 
 [Projektsteckbrief](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Projektsteckbrief.pdf)
 
+## Projektpräsentation
+
+Die erste Phase der Projektarbeit wurde am 24.04.2017 an der HHZ vorgestellt und abgeschlossen.
+Zur Projektpräsentation gelangen Sie hier:
+
+[Projektpräsentation](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Pr%C3%A4sentation_Teilprojekt_1.pdf)
+
 -----------------------------------------
 [Zurück zu Home](Home)
