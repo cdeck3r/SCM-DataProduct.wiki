@@ -6,11 +6,13 @@ In diesem Wiki-Kapitel finden Sie die grundlegenden Vorabinfos rund um das Proje
 
 Das Projektteam besteht aus 3 Studenten und Herrn Decker. Die Projektteilnehmer sind im nachfolgenden abgebildet:
 
-   **HIER MUSS NOCH DAS BILD VON UNS STUDENTEN REIN**
-![](http://www.hauptsache-bildung.de/wp-content/uploads/2013/10/wg_informatik.jpg)
+![](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Teambild.jpg)
 
-**HIER MUSS NOCH DAS BILD VON Hr. DECKER REIN**
-![](https://avatars1.githubusercontent.com/u/16493339?v=3&s=400)
+Janic Wyslich (links), M. Soleyman Fazeli (mitte), Sascha Jörg (rechts)
+
+![](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Christian%20Decker.JPG)
+
+Prof. Dr. Christian Decker
 
 ## Projektvorgaben
 
