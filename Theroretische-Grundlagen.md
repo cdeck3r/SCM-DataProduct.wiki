@@ -16,7 +16,7 @@ Ein zentraler Punkt des Projekts ist es, den Weg des Kunden (im Falle des HHZ si
 Eine Online Umfrage soll die Berührungspunkte der HHZ Studenten validieren. Für die erstellte Umfrage an die HHZ-Studenten werden 2 Tools für die Erstellung und Auswertung von [Online-Umfragen vorgestellt](Tools-für-Umfragen). 
 
 ### Vorstellung Chatbot-Technologien
-Zu guter Letzt haben wir im Projekt 1 aktuelle technologische Innovationen im Bezug auf [Chatbots](Chatbot-Technologien) erläutert. Dies dient als Vorgriff und Basis für das Projekt 2, dass sich um die Entwicklung und Gestaltung des Data Products SCM dreht.
+Zu guter Letzt haben wir im Projekt 1 aktuelle technologische Innovationen im Bezug auf [Chatbots](Chatbot-Technologien) erläutert. Dies dient als Vorgriff und Basis für das Projekt 2, das sich um die Entwicklung und Gestaltung des konkreten Data Products SCM dreht.
 
 ------------
 [Zurück zu Home](Home)
