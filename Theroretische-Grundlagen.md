@@ -9,7 +9,7 @@ Als Basis für die Analyse und Umsetzung ist es wichtig, eine gemeinsame [Defini
 Im weiteren Schritt werden die aktuell im Einsatz befindlichen Instrumente, wie Homepage und Hochschul-Portale vorgestellt. Die Vorstellungen finden sie [hier](Vorstellung-aktueller-Instrumente).
 
 ### Vorstellung Customer Journey
-Ein zentraler Punkt für das Projekt ist es, den Weg des Kunden (im Falle des HHZ der Studenten und Interessenten), sowie seine Berührungspunkte mit dem Service nachvollziehen zu können. Dafür haben wir die Methodik Customer Journey ausgewählt und werden ihre Kernaspekte in dem Kapitel [Vorstellung Customer Journey](Customer-Journey) erläutern.
+Ein zentraler Punkt für das Projekt ist es, den Weg des Kunden (im Falle des HHZ sind das Studenten und Interessenten), sowie seine Berührungspunkte mit dem Service nachvollziehen zu können. Dafür haben wir die Methodik Customer Journey ausgewählt und werden ihre Kernaspekte in dem Kapitel [Vorstellung Customer Journey](Customer-Journey) erläutern.
 
 
 ### Vorstellung Tools für Online-Umfragen
