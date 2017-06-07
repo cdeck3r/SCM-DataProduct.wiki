@@ -1,6 +1,6 @@
 # Häufige Fragen an den SCM Studiendekan
 
-Kandidaten und SCM Studierende kontaktieren den Studiendekan mit verschiedenen Fragen zu Bewerbungs-, Studien- und Prüfungsprozessen. Die folgende Liste ist eine Zusammenfassung wiederkehrender Fragen. Darüberhinaus [informiert der Studiendekan / Prüfungsbeauftragte](wichtige-informationen-des-studiendekans) die Studierenden über verschiedene Termine und Veranstaltungen.
+Kandidaten und SCM Studierende kontaktieren den Studiendekan mit verschiedenen Fragen zu Bewerbungs-, Studien- und Prüfungsprozessen. Die folgende Liste ist eine Zusammenfassung wiederkehrender Fragen. Darüberhinaus [informiert der Studiendekan / Prüfungsbeauftragte](#wichtige-informationen-des-studiendekans) die Studierenden über verschiedene Termine und Veranstaltungen.
 
 ## Quelle: Kandidaten / Bewerber
 
