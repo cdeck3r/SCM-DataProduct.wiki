@@ -28,7 +28,7 @@ Link: https://blogs.msdn.microsoft.com/shishirs/2016/12/17/convert-an-faq-to-a-c
 Link: https://qnamaker.ai/
 
 
-#Chatbot Frameworks
+# Chatbot Frameworks
 
 Anbieter/Chatbot | Link | Beschreibung | GithubRepo | Programmiersprachen und Plattformen | Unterstützte Dienste
 --- | --- | --- | --- | --- | ---
