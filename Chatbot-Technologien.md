@@ -28,11 +28,18 @@ Link: https://blogs.msdn.microsoft.com/shishirs/2016/12/17/convert-an-faq-to-a-c
 Link: https://qnamaker.ai/
 
 
+#Chatbot Frameworks
 
-
-Chatbot | Link | Beschreibung
---- | --- | ---
-*Still* | `renders` | **nicely**
-1 | 2 | 3
+Anbieter/Chatbot | Link | Beschreibung | GithubRepo | Programmiersprachen und Plattformen | Unterstützte Dienste
+--- | --- | --- | --- | --- | ---
+Amazon Web Services/Amazon Lex | https://aws.amazon.com/de/lex | Integration von Spracherkennung und Sprachverständnis in Bots und andere Applikationen
+Botmaster| 2 | 3
+Botstack| 2 | 3
+BottrCo| 2 | 3
+Broid| 2 | 3
+Facebook/Wit.ai| 2 | 3
+Google /Api.ai| 2 | 3
+Microsoft/Bot Framework| 2 | 3
+Motion AI/motion.ai| 2 | 3
 --------------
 [Zurück zu Home](Home) oder [Zurück zu theoretische Grundlagen](Theroretische-Grundlagen)
