@@ -10,6 +10,11 @@ Das Ergebnis der CJ für Studierende veranschaulicht welche Berührungspunkte zw
 
 * Während der Serviceperiode haben die Studierende Berührungspunkte mit einer Vielzahl an unterschiedlichen (Kommunikations-)Medien, wie den Portalen (u.a. Relax, Hip, WebUntis), der Homepage, den Email-Verkehr zwischen der HS Reutlingen und den Studenten, sowie dem HHZ und den Studenten. Der Informationsfluss ist geprägt durch Passivität und "Old-Paper-Style"
 
+* Informationen können über multiple Medien eingeholt werden. Dies erschwert das Steuern und Monitoring des Informationsflusses. Studierende greifen auch aus diesem Grund häufig zu einer schriftlichen Mail. Der Aufwand auf seiten der Studenten bewegt sich dabei in einem akzeptablen Rahmen.
+
+* Die Erfahrung zeigt, dass die Vielzahl an Informationsmedien die Studierenden verunsichert. Das Verlangen nach einem aktiven Informationsfluss ist starkt ausgeprägt. Aus diesem Grund kommt es zu einer weiteren Vielzahl von Mails an die Dozenten oder den Studiendekan. Hier, so zeigt die Erfahrung, erhält man aktive, zielgerichtete Informationen zu den jeweiligen Fragen.
+
+* Die Post-Service Periode ist nicht unmittelbar an der Service-Nutzung gekoppelt. Dieser starke Verzug erschwert den Feedback-Prozess enorm, was sich bei den Studierenden, als auch bei den Dozenten negativ äußert.
 
 
 --------------
