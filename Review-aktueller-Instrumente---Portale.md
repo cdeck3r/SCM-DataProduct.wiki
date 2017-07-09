@@ -21,6 +21,16 @@ Das HIP als zentrales Portal für die Studienverwaltung ist minimalistisch gehal
 
 ## Relax
 
+Das Portal Relax bietet den Studenten die Möglichkeit in einer Art interaktive, digitalen Kursräumen teilzunehmen. 
+![Relax](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Relax.PNG)
+
+Sobald sich die Studenten in einem Kurs (i.d.R. eine Vorlesung) im Portal angemeldet haben, besitzen Sie Zugriff auf die Liste der Kursteilnehmer, mögliche Ankündigungen, sowie können sich in einem Kurs-Forum mit anderen Kommilitonen kurzschließen. Sofern der Dozent des Kurses Materialen wie Vorlesungsunterlagen oder Übungen auf Relax hinterlegt hat, können auch diese von den Teilnehmern runtergeladen werden.
+
+Weitere Möglichkeiten sind das Hochladen von eigenen Dateien in den Kurs, sowie der Zugriff auf studierenPLUS - einem Programm um  überfachliche Kompetenzen erwerben zu können.
+
+### Fazit/Review:
+Das Konzept hinter dem Portal Relax, eine Art digitalen Kursraum zu entwickeln, in dem u.a. die themen- und kursspezifischen Diskussionen stattfinden und geleitet werden, ist aus Sicht des Autors gescheitert. Diskussionen finden heutzutage außerhalb von Relax in bekannten Messenger oder im direkten Kontakt statt. Auch ist Relax sehr unübersichtlich gehalten und wird zumindest in dem Ausmaß nicht im HHZ genutzt. Es dient vor Allem dazu, Unterrichtsmaterialien hochzuladen und ab und an über Terminverschiebungen zu informieren, wobei dies meist per Mail außerhalb von Relax stattfindet. Für Dozenten ist Relax attraktiver, können so doch sehr effizient kursspezifische Informationen an die Studenten weitergegeben werden (bspw. der Hinweis auf Abgabetermine oder Prüfungen). Ein zentraler Anlaufpunkt ist Relax für beide Parteien aber nicht mehr.
+
 ## Webuntis
 
 
