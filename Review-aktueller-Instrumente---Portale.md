@@ -33,10 +33,11 @@ Das Konzept hinter dem Portal Relax, eine Art digitalen Kursraum zu entwickeln, 
 
 ## Webuntis
 
+Das Systemportal WebUntis für Vorlesungstermine und Belegung der Räume wird seit April 2017 nicht mehr vom HHZ genutzt. 
 
+![WebUntis](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/WebUntis.PNG)
 
-
-
+Gründe hierfür sind vor Allem die mangelnde Integration in bestehende Kalenderlösungen sowie die schlechte Usability der Webseite/App. Seit Mai 2017 bietet das HHZ einen Google-Kalender an, in dem sämtliche Termine erfasst und gepflegt werden. Jeder Interessent kann sich diesen Kalender abonnieren und in bestehende Kalenderlösungen integrieren. Der Terminkalender wird auf der HHZ-Homepage zur Ansicht und zum Abonnieren hinterlegt. 
 
 
 
