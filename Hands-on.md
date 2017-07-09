@@ -17,6 +17,7 @@ Nach diversen Einstellungen (u.a. Namen, Beschreibung, Sprache...) ist der ferti
 Über curl und der Chat-ID des Chats ist es nun möglich, mit dem User zu chatten. Telegramm wird hierbei als Schnittstelle genutzt. Die API von Telegramm können Sie [hier](https://core.telegram.org/bots/api) nachlesen.
 
 ### Ergebnis
+
 Der Telegram-Bot lässt sich schnell und komfortabel via Chat anlegen. Doch um eine gewisse Funktionalität im Bot integrieren zu können, ist viel Aufwand notwendig. Telegramm stellt lediglich eine API zur Verfügung, die grundlegende Themen, wie das Versenden und Empfangen von Text, Ton und Bildmaterial erlaubt. Auch sind andere Funktionen die Telegram anbietet in der API hinterlegt. Doch eigentliche Funktionalitäten eines Bots, wie der Interpretation von Nachrichten, einer KI-Funktionalität, Wartungsschnittstellen und Monitoringverfahren sind nicht vorhanden. Diese Themen müssten nativ und aufwändig entwickelt werden. Aus diesen Gründen ist der Autor dazu übergegangen, einen weiteren Chatbot zu prüfen.
 ------------
 [Zurück zu Home](Home)
