@@ -16,11 +16,16 @@ Nach mehrtägiger Suche hat sich das Team für Straßburg als Zieldestination en
 Um optimale Voraussetzungen für das Erreichen der Ziele zu schaffen, haben wir ein Apartment ausgewählt, das sowohl ein großzügiges Arbeitszimmer, als auch ein größeres Wohnzimmer zur Verfügung hat. 
 
 Der Eingangsbereich:
+![](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Image%20uploaded%20from%20iOS.jpg)
 
-
+Das Arbeitszimmer:
 
 Blick aus dem Arbeitszimmer ins Wohnzimmer
 ![](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Image%20uploaded%20from%20iOS%20(10).jpg)
+
+
+Das Maskottchen :)
+
 
 ### Die Agenda / Vorbereitungen
 Für die 3-Day Challenge haben wir folgende Agenda aufgestellt:
