@@ -47,6 +47,6 @@ Kundensegment / Zielgruppen des Data Products sind SCM Kandidaten, SCM Studenten
       * [Portale](Review-aktueller-Instrumente---Portale)
       * [Dokumente](Review-aktueller-Instrumente)
    4. [Ergebnisse der Umfrage an den HHZ-Studenten](Umfrage)
-5. [3-Day Challenge](3-Day Challenge)
+5. [3-Day Challenge](3-Day-Challenge)
 6. [Prototyping](Prototyping)
    1. [Hands-on mit diversen Chatbots](Hands-on)
