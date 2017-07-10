@@ -74,29 +74,25 @@ Nach dem erfolgreichem Arbeiten wurde noch zusammen gekocht und gegessen:
 
 Der Tag 2 war ein sehr intensiver Arbeitstag, an dem vor Allem das eigentliche Prototyping im Fokus stand. Aus den am Vortag im Brainstorming erarbeitet Bot-Frameworks, sowie die Funktionen und Kriterien, galt es nun diese im eigentlichen Hands-On auf "Herz und Nieren" zu prüfen.
 
-Die jeweiligen Ergebnisse dieses Tages finden sich in dem Wiki-Kapitel [Hands-On](Hands-On) wieder.
+Die jeweiligen Ergebnisse dieses Tages finden sich in dem eigenständigen Wiki-Kapitel [Hands-On](Hands-On) wieder.
 
+Gegen Nachmittag/Abend stand Sightseeing auf dem Programm:
+
+![](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Image%20uploaded%20from%20iOS%20(12).jpg)
 
 ### Tag 3
-### Ergebnisse
 
-Die Ergebnisse der 3-Day Challenge können Sie in den Kapitel [Hands-On](Hands-On) sowie in dem Protokoll der Bot-Vorstellung am HHZ vom 20.06.17 nachlesen.
+Am Abreisetag stand laut Agenda das Thema Dokumentation und die Planung der Folgeaktivitäten auf dem Programm. 
+Die meiste Zeit verbrachte das Projektteam aber weiterhin an den Prototypen und der Erkundung weitere Bot-Frameworks:
 
+![](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/IMG_20170611_150629.jpg)
 
+Die Zeit konnte vom Team auch deshalb so genutzt werden, da die Dokumentationen kontinuierlich während der Challenge durchgeführt wurden. Die Planung für die Folgeaktivität war der letzt Programmpunkt. Es wurde besprochen, dass die erzeugten Ergebnisse Herrn Decker so schnell wie möglich dargestellt werden sollen, so dass der weitere Verlauf des Projektes besprochen und abgestimmt werden kann.
 
-
-
-
-
-
-
-
-
-
-
-
+### Folgeaktivität
+Die Vorstellung der Bots wurde am HHZ am 20.06.17 durchgeführt. Das zugehörige Protokoll (hier noch hinterlegen) ist im Wiki hinterlegt.
 
 
 
 --------------
-[Zurück zu Home](Home)
+[Zurück zu Home](Home) oder weiter zu [Hands-On](Hands-On) 
