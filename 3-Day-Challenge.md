@@ -20,6 +20,8 @@ Der Eingangsbereich:
 
 Das Arbeitszimmer:
 
+![](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Image%20uploaded%20from%20iOS%20(11).jpg)
+
 Blick aus dem Arbeitszimmer ins Wohnzimmer
 ![](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Image%20uploaded%20from%20iOS%20(10).jpg)
 
