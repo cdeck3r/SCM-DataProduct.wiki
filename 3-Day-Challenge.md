@@ -37,16 +37,19 @@ Für die 3-Day Challenge haben wir folgende Agenda aufgestellt:
 
 ![Agenda](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Image%20uploaded%20from%20iOS%20(3).jpg)
 
-Die einzelnen Tage werde in den folgenden Unterkapitel im Detail dargestellt.
+Die einzelnen Tage werden in den folgenden Unterkapitel im Detail dargestellt.
 
 
 ### Tag 1
 
 Am Anreisetag wurde die Zeit genutzt, um eine Bestandsaufnahme des aktuellen Projekts durchzuführen, sowie Verbesserungspotentiale gemeinsam festzustellen und diese zu besprechen. Der eigentliche Start der Challenge erfolgte danach mit einem gemeinsamen Kick-Off und dem Brainstorming, welche Themen in der Challenge bearbeitet werden sollten. 
 
-Aus diesen genannten Aktionen sind folgende Mindmaps entstanden:
+Zu Beginn wurden mögliche Bots in einem gemeinsamen Brainstorming katalogisiert und aufgeschrieben.
+Bei der Recherche der Bots kamen u.a. diverse Literaturen (u.a. com!, iX & heise), als auch diverse Internetseiten zum Einsatz:
 
-Mögliche Bots, die per Literaturrecherche (Zeitungen u.a. com!, iX & heise, sowie diverse Internetseiten) gefunden werden konnten:
+![](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Image%20uploaded%20from%20iOS%20(4).jpg)
+
+Aus diesem Brainstorming sind folgende Mindmaps entstanden:
 
 ![](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Image%20uploaded%20from%20iOS%20(5).jpg)
 
@@ -68,6 +71,11 @@ Nach dem erfolgreichem Arbeiten wurde noch zusammen gekocht und gegessen:
 
 
 ### Tag 2
+
+Der Tag 2 war ein sehr intensiver Arbeitstag, an dem vor Allem das eigentliche Prototyping im Fokus stand. Aus den am Vortag im Brainstorming erarbeitet Bot-Frameworks, sowie die Funktionen und Kriterien, galt es nun diese im eigentlichen Hands-On auf "Herz und Nieren" zu prüfen.
+
+Die jeweiligen Ergebnisse dieses Tages finden sich in dem Wiki-Kapitel [Hands-On](Hands-On) wieder.
+
 
 ### Tag 3
 ### Ergebnisse
