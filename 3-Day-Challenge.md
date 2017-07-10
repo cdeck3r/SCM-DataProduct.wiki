@@ -28,6 +28,8 @@ Blick aus dem Arbeitszimmer ins Wohnzimmer
 
 Das Maskottchen :)
 
+![](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Image%20uploaded%20from%20iOS%20(1).jpg)
+
 
 ### Die Agenda / Vorbereitungen
 Für die 3-Day Challenge haben wir folgende Agenda aufgestellt:
