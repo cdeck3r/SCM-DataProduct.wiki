@@ -4,11 +4,11 @@ In diesem Kapitel werden die Ergebnisse der Customer Journey (CJ) für Studieren
 
 ### Ergebnis
 
-Das Ergebnis der CJ für Studierende veranschaulicht, welche Berührungspunkte zwischen den Studierenden und dem HHZ während dem Service (Masterstudium) existieren. Gleichzeitig zeigt es auf, welche Optimierungspotential existieren. Diese Ergebnisse werden im folgenden aufgelistet.
+Das Ergebnis der CJ für Studierende veranschaulicht, welche Berührungspunkte zwischen den Studierenden und dem HHZ während dem Service (Masterstudium) existieren. Gleichzeitig zeigt es auf, welche Optimierungspotentiale existieren. Diese Ergebnisse werden im folgenden aufgelistet.
 
-* Studierenden haben die Erwartungen in einem modernen und digitalen Studiengang wie dem SCM, schnelle und zielgerichtete Informationen zu erhalten. Die Kommunikation sollte hierbei über aktive Informationsmedien geschehen.
+* Studierenden haben die Erwartungen in einem modernen und digitalen Studiengang wie dem SCM, schnelle und zielgerichtete Informationen zu erhalten. Die Kommunikation sollte hierbei über aktiv und angepasst auf die individuelle Situation der Studierenden geschehen.
 
-* Während der Serviceperiode haben die Studierende Berührungspunkte mit einer Vielzahl an unterschiedlichen (Kommunikations-)Medien, wie den Portalen (u.a. Relax, HIP, WebUntis), der Homepage, den Email-Verkehr zwischen der HS Reutlingen und den Studenten, sowie dem HHZ und den Studenten. Der Informationsfluss ist geprägt durch Passivität und "Old-Paper-Style".
+* Während der Serviceperiode haben die Studierende Berührungspunkte mit einer Vielzahl an unterschiedlichen (Kommunikations-)Medien, wie den Portalen (u.a. Relax, HIP, WebUntis), der Homepage, den Email-Verkehr zwischen der HS Reutlingen und den Studenten, sowie dem HHZ und den Studenten. Der Informationsfluss ist geprägt durch Passivität, d.h. Push-Semantik wie Email, und "Old-Paper-Style", d.h. eigene zeit-intensive Abfrage und Recherche.
 
 * Informationen können über multiple Medien eingeholt werden. Dies erschwert das Steuern und Monitoring des Informationsflusses. Studierende greifen auch aus diesem Grund häufig zu einer schriftlichen Mail. Direkte Ansprache und die Verwendung von Smartphones bedeuten für Studenten einen geringen Aufwand, zielgerichtete Informationen zu erhalten.
 
