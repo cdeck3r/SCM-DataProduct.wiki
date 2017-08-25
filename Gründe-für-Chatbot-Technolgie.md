@@ -1,12 +1,10 @@
-# Weshalb benötigt man ein Chatbot?
+# Was ist ein Chatbot?
 
-Ein Chatbot ist ein Roboter für Kommunikationsaufgaben. Roboter schrauben nicht nur in der Fabrikhalle, mähen den Rasen oder saugen das Wohnzimmer. Es gibt auch Roboter oder kurz Bots, die mit uns Menschen kommunizieren.
+Ein Chatbot ist ein von Menschen programmierter Kommunikationsdienst, der mit einem interagieren kann. Der Chatbot kann bspw. für einen Online-Shop oder als Support-Funktion für Fragen bereitgestellt werden. 
 
-Diese Kommunikationsroboter oder Chatbots sind keine Maschinen aus Metall, sondern eine Software oder ein Dienst aus der Cloud. Man kann auf Chatbots zum Beispiel treffen, wenn man in einem Online-Shop oder Support-Forum Fragen stellen will.
+Es gibt bereits verschiedene Websites die neben der klassischen FAQ-Liste ein Dialogfenster für Fragen bereitstellen. Die Antworten erhält der Nutzer/Kunde von einem Chatbot, der auf eine Wissensdatenbank zugreift, um die passenden Antworten dem Nutzer wiederzugeben. Chatbots dienen heute bereits schon, als virtuelle Online-Assistenten bzw. -Berater.
 
-Verschiedene Websites bieten neben der klassischen FAQ-Liste ein Dialogfenster, in das man seine Fragen eingeben kann. Die Antworten kommen dann nicht von Mitarbeitern aus einem Call Center oder aus dem Help Desk, sondern werden von dem virtuellen Kommunikationsroboter, dem Chatbot, gegeben.
-
-Verschiedene Chatbots erarbeiten sich Nutzerprofile, wie man sie aus dem Bereich Web Analytics kennt, um die Antworten zu personalisieren. Zusätzlich sind gute Chatbots lernfähig und stellen eine Form von Künstlicher Intelligenz (Artificial Intelligence) dar. Dank Maschinellem Lernen (ML) werden die Antworten immer besser, es wird zunehmend schwierig zu erkennen, dass es sich bei dem Kommunikationspartner um keinen Menschen handelt. Chatbots werden so zu virtuellen Online-Assistenten und -Beratern.
+Viele dieser Chatbots sind lernfähig und stellen eine Form von Künstlicher Intelligenz (Artificial Intelligence) dar. Anhand von Nutzerprofilen, ist es möglich die Antworten zu personalisieren. In Zukunft werden die Antworten, dank Maschinellem Lernen (ML) immer besser und es wird zunehmend schwieriger zu erkennen, dass am anderen Ende der Plattform kein Mensch der Kommunikationspartner ist.
 
 Beispiele für Chatbots sind: botframework, chatfuel, pandorabots ...
 
