@@ -1,5 +1,7 @@
 # Was ist ein Chatbot?
 
+![Chatbot](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/chatbot.jpg)
+
 Ein Chatbot ist ein von Menschen programmierter Kommunikationsdienst, der mit einem interagieren kann. Der Chatbot kann bspw. für einen Online-Shop oder als Support-Funktion für Fragen bereitgestellt werden. 
 
 Es gibt bereits verschiedene Websites die neben der klassischen FAQ-Liste ein Dialogfenster für Fragen bereitstellen. Die Antworten erhält der Nutzer/Kunde von einem Chatbot, der auf eine Wissensdatenbank zugreift, um die passenden Antworten dem Nutzer wiederzugeben. Chatbots dienen heute bereits schon, als virtuelle Online-Assistenten bzw. -Berater.
