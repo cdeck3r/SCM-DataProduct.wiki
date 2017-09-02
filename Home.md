@@ -50,6 +50,8 @@ Kundensegment / Zielgruppen des Data Products sind SCM Kandidaten, SCM Studenten
 5. [3-Day Challenge](3-Day-Challenge)
 6. [Prototyping](Prototyping)
    1. [Hands-on mit diversen Chatbots](Hands-on)
+   2. [Prototyp Chatfuel](Chatfuel)
+   3. [Prototyp Motion.ai](Motion.ai)
 7. [Go-Live](Go-Live)
    1. [Chatbot: Wissensdatenbank](https://github.com/cdeck3r/SCM-DataProduct/wiki/Chatbot:-Wissensdatenbank)
    2. [Chatbot: Die Namenssuche](https://github.com/cdeck3r/SCM-DataProduct/wiki/Chatbot:-Die-Namenssuche)
