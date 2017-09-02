@@ -39,6 +39,12 @@ Die Protokolle sind hier abgelegt: [Protokolle](https://github.com/cdeck3r/SCM-D
 
 * 03.05.2017, [Kick-Off Projekt 2](https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes/Protokoll03.05.2017.pdf)
 
+* 20.06.2017, [Kick-Off am HHZ](https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes/Protokoll_20.06.2017.pdf)
+
+* 06.08.2017, [Workshop Treffen](https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes/Protokoll%2006.08.2017.pdf)
+
+* 19.08.2017, [Appear.in Meeting](https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes/Protokoll%2019.08.17.pdf)
+
 Für die Erstellung der Protokolle wurde eine eigens hierfür designtes Google-Docs Template erstellt.
 Das Template ist stark an dem Design des Online-Tools [Minutes.io](https://minutes.io) angelehnt.
 
