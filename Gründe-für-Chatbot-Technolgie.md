@@ -39,5 +39,3 @@ Es gibt natürlich auch viele weitere Chatbots, die auf unterschiedlichen Weisen
 >**Technische Integration:** Chatbots müssen in andere Software-Systeme des Marketing integriert sein, beispielsweise in Next-Best-Action-Systeme oder in Lösungen für das Decisioning.
 
 >**Mehrwert statt Technologie:** Im Vordergrund bei allen Überlegungen zum Thema Chatbot muss der Mehrwert stehen, den ein Unternehmen damit erzielen kann; es darf nicht darum gehen, einfach eine neue Technologie zu installieren; der Mehrwert stellt sich allerdings nur ein, wenn das "Gesamtpaket" stimmt.
-
-Quelle: https://www.marketing-boerse.de/Fachartikel/details/1733-Zehn-Dinge-auf-die-Sie-beim-Chatbot-Einsatz-achten-muessen/140371
