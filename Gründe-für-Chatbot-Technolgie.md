@@ -24,8 +24,6 @@ Es gibt natürlich auch viele weitere Chatbots, die auf unterschiedlichen Weisen
 
 # Worauf muss man achten, bei der Wahl eines Chatbots?
 
->**Positionierung:** Für den Chatbot müssen klar umrissene Aufgaben definiert werden. Grundsätzlich sind Chatbots am effektivsten, wenn sie ein begrenztes Themenfeld adressieren, auf das das umfangreiche Training eines Chatbots ausgerichtet werden kann. 
-
 >**Transparenz:** Die Kunden beziehungsweise Nutzer müssen wissen, wann sie sich mit einer Maschine und wann mit einem Menschen unterhalten, verdeckte Chatbots sind kontraproduktiv. 
 
 >**Nutzen:** Die Nutzer müssen einen Vorteil darin sehen, mit einem Bot zu kommunizieren; zum Beispiel bessere Erreichbarkeit oder Kommunikation rund um die Uhr.
@@ -34,8 +32,4 @@ Es gibt natürlich auch viele weitere Chatbots, die auf unterschiedlichen Weisen
 
 >**Unterstützung:** Sollte der Mensch die Kommunikation übernehmen, kann die KI, die der Chatbot nutzt, den realen Kundenbetreuer weiter unterstützen.
 
->**Transparenz nach innen:** Es muss für ein Unternehmen immer nachvollziehbar sein, wann ein Bot welche Entscheidungen trifft; dabei sind eventuelle Rückkopplungen und ein "Frühwarnsystem" für Fehlentwicklungen von Interaktionen einzubauen. 
-
->**Technische Integration:** Chatbots müssen in andere Software-Systeme des Marketing integriert sein, beispielsweise in Next-Best-Action-Systeme oder in Lösungen für das Decisioning.
-
->**Mehrwert statt Technologie:** Im Vordergrund bei allen Überlegungen zum Thema Chatbot muss der Mehrwert stehen, den ein Unternehmen damit erzielen kann; es darf nicht darum gehen, einfach eine neue Technologie zu installieren; der Mehrwert stellt sich allerdings nur ein, wenn das "Gesamtpaket" stimmt.
+>**Technische Integration:** Chatbots sollten in allen möglichen Betriebssystemen erreichbar sein und mit unterschiedlichen Kommunikationsplattformen kompatibel sein.
