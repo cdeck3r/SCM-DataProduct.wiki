@@ -6,7 +6,10 @@ In den folgenden Unterkapiteln werde ich einmal auf die Architektur des Prototyp
 
 ### Prototyp-Architektur
 
+Für den Prototypen wurde nachfolgende Architektur ausgewählt und umgesetzt:
+![Architektur Chatfuel Prototyp](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/ArchitekturChatfuel.PNG)
 
+Die Bot-Plattform Chatfuel ist als zentrale Bot-Technologie gesetzt und empfängt, interpretiert und antwortet auf alle Eingaben des Users.
 
 
 
