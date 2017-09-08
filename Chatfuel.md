@@ -61,6 +61,24 @@ Der Facebook-Messenger dokumentiert standardmäßig alle empfangenen und gesende
 
 _Integration_:
 
+Chatfuel bietet eine Vielzahl an Integrationsmöglichkeiten mit anderen Plattformen oder Produkten an:
+
+![Integration Chatfuel](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Integration.PNG)
+
+Des Weiteren bietet Chatfuel mit dem JSON API-Plugin eine Schnittstelle an, um weitere Services anzusprechen. So wurde u.a. auch die Kommunikation mit Glitch hergestellt.
+
+Insgesamt wurden im Prototypen bisher die Dienste:
+* Trello
+* Twitter
+* GoogleDocs
+* Google Suche
+* Google Calendar 
+* Zapier
+* Glitch 
+* QnA-Maker 
+integriert.
+
+### Ausblick
 
 --------------
 [Zurück zu Home](Home) oder weiter zu [Prototyping](Prototyping) 
