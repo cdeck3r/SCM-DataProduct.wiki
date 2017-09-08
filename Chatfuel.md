@@ -9,8 +9,29 @@ In den folgenden Unterkapiteln werde ich einmal auf die Architektur des Prototyp
 Für den Prototypen wurde nachfolgende Architektur ausgewählt und umgesetzt:
 ![Architektur Chatfuel Prototyp](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/ArchitekturChatfuel2.PNG)
 
-Die Bot-Plattform Chatfuel ist als zentrale Bot-Technologie gesetzt und empfängt, interpretiert und antwortet auf alle Eingaben des Users.
+Die Bot-Plattform Chatfuel ist als zentrale Bot-Technologie gesetzt. Sie empfängt, interpretiert und antwortet auf alle Eingaben des Users. Die User-Schnittstelle ist dabei der Messenger von Facebook.
+Die Plattformen [Zapier](https://zapier.com/), sowie [Glitch](https://glitch.com/) wurden zur Integration weitere Features eingesetzt und werden via [Chatfuel JSON API](https://blog.chatfuel.com/help/facebook-messenger/plugins/json-plugin/) angesprochen. In Zapier sind die Integration von Trello, Twitter, GoogleDocs und Google Kalender gebündelt. In Glitch wurde die Integration mit dem [QnA-Maker](https://qnamaker.ai/) von Microsoft programmatisch abgebildet. Zudem entscheidet Glitch, ob bei einer Eingabe des Users die Google Suche bemüht wird.
 
+Auf Basis der Eingabe interpretiert Chatfuel via definiertem Workflow, welche Aktionen durchzuführen sind. 
+Folgende Vorgaben / Ziele wurden im Prototypen umgesetzt:
+* Ziel ist es, auf alle Eingaben zu reagieren -> **immer antworten**
+* Ziel ist es, auf Eingaben unterschiedlich zu reagieren -> **Alternativen bieten**
+* Ziel ist es, auf unterschiedlich gestellte Fragen zu agieren -> **Natural Language Processing**
+* Ziel ist es, eine ständige Verbesserung im Antwortverhalten zu erzielen -> **Evolution** 
+* Ziel ist es, den Bot als zentrale Schnittstelle zum HHZ zu etablieren -> **Integration**
+
+Wie wurden die Vorgaben im Bot umgesetzt? Dies wird im nachfolgenden Features Kapitel dargestellt:
+
+### Features
+
+_Immer Antworten_
+Alle Eingaben des Users werden prozessiert. Dies ist sichergestellt, da es eine definierte "Default Answer" gibt, die immer dann zum Einsatz kommt, wenn kein anderer Workflow angesprochen wurde.
+
+_Alternativen bieten_
+Die Eingaben des User werden unterschiedlich prozessiert. Abgebildet werden folgende Themen:
+* Small Talk via [AI Rules](http://docs.chatfuel.com/ai/ai-documentation/ai-setup) in Chatfuel 
+* Komplexe Fragen abbilden via [Knowledge-Base](https://github.com/cdeck3r/SCM-DataProduct/wiki/Chatbot:-Wissensdatenbank) im QnA-Maker sowie [Google-Suche](http://docs.chatfuel.com/plugins/plugin-documentation/google-search) via Chatfuel
+* Support anbieten via [Live Chat](http://docs.chatfuel.com/plugins/plugin-documentation/live-chat) sowie [Mail](http://docs.chatfuel.com/tips-and-tricks/integrations/sending-user-feedback-to-your-email) in Chatfuel
 
 
 
