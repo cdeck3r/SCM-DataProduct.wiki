@@ -2,7 +2,7 @@
 
 In diesem Kapitel wird der [Prototyp Chatfuel](https://chatfuel.com/bot/HHZ-SCM-als-Data-Product-403363433393802) vorgestellt, der als einer von zwei Prototypen während dem Modul 2 in einen Go-Live ging. Der Prototyp wurde mittels des Bot-Builders [Chatfuel](https://chatfuel.com/) erstellt. Dieser ist eng mit Facebook verzahnt, weswegen der Facebook Messenger als Plattform für die Interaktion ausgewählt wurde.
 
-In den folgenden Unterkapiteln werde ich einmal auf die [Architektur des Prototypen](https://github.com/cdeck3r/SCM-DataProduct/wiki/Chatfuel/#prototyp-architektur), sowie auf die vorhandenen Features eingehen. Zudem wird am Ende dieser Wiki-Seite ein Ausblick auf weitere Möglichkeiten im Einsatz mit Chatfuel gegeben.
+In den folgenden Unterkapiteln werde ich einmal auf die [Architektur des Prototypen](https://github.com/cdeck3r/SCM-DataProduct/wiki/Chatfuel/#prototyp-architektur), sowie auf die vorhandenen [Features](https://github.com/cdeck3r/SCM-DataProduct/wiki/Chatfuel/#features) eingehen. Zudem wird am Ende dieser Wiki-Seite ein [Ausblick](https://github.com/cdeck3r/SCM-DataProduct/wiki/Chatfuel/#ausblick) auf weitere Möglichkeiten im Einsatz mit Chatfuel gegeben.
 
 ### Prototyp-Architektur
 
@@ -28,18 +28,18 @@ Wie wurden die Vorgaben im Bot umgesetzt? Dies wird im nachfolgenden Features Ka
 
 Alle Eingaben des Users werden prozessiert. Dies ist sichergestellt, da es eine definierte "Default Answer" gibt, die immer dann zum Einsatz kommt, wenn kein anderer Workflow angesprochen wurde.
 
-_Alternativen bieten_:
+**_Alternativen bieten_:**
 
 Die Eingaben des User werden unterschiedlich prozessiert. Abgebildet werden folgende Themen:
 * Small Talk via [AI Rules](http://docs.chatfuel.com/ai/ai-documentation/ai-setup) in Chatfuel 
 * Komplexe Fragen via [Knowledge-Base](https://github.com/cdeck3r/SCM-DataProduct/wiki/Chatbot:-Wissensdatenbank) im QnA-Maker sowie [Google-Suche](http://docs.chatfuel.com/plugins/plugin-documentation/google-search) via Chatfuel
 * Support anbieten via [Live Chat](http://docs.chatfuel.com/plugins/plugin-documentation/live-chat) sowie [Mail](http://docs.chatfuel.com/tips-and-tricks/integrations/sending-user-feedback-to-your-email) in Chatfuel
 
-_Natural Language Processing_:
+**_Natural Language Processing_:**
 
 Das Thema NLP wurde via QnA-Maker von Microsoft umgesetzt, da dieses Bot-Framework ein NLP standardmäßig unterstützt. Die Integration mit Chatfuel erfolgte via JSON API. Als Middleware zwischen den beiden Bot-Frameworks agiert Glitch (Cloud-Infrasturktur mit NodeJS-Engine). Hier läuft eine programmierte [NodeJS App](https://glitch.com/edit/#!/hhzbot).
 
-_Evolution_:
+**_Evolution_:**
 
 Damit der Bot ständig weiterentwickelt werden kann und sowohl gezielter als auch besser auf Eingaben der User reagiert, werden die Analyse-Möglichkeiten von Chatfuel und dem Facebook-Messenger selber genutzt.
 
@@ -59,7 +59,7 @@ Zudem können Third-Party Analytics mit Chatfuel verbunden werden. Zur Verfügun
 
 Der Facebook-Messenger dokumentiert standardmäßig alle empfangenen und gesendete Nachrichten. Damit können alle Gespräche zwischen dem Bot und den Usern bei Bedarf verifiziert und qualitätsgesichert werden. 
 
-_Integration_:
+**_Integration_:**
 
 Chatfuel bietet eine Vielzahl an Integrationsmöglichkeiten mit anderen Plattformen oder Produkten an:
 
@@ -87,6 +87,7 @@ Die Integration des Bots ist dabei einfach und schnell umsetzbar. Über die Face
 ![Facebook](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Facebook.PNG)
 
 Des Weiteren bietet der Chatfuel eine [Landing-Page für den Bot](https://chatfuel.com/bot/HHZ-SCM-als-Data-Product-403363433393802) an sowie eine vorgefertigte Webseiten-Integration, sodass der Bot direkt in der HHZ-Homepage hinterlegt werden kann.
+
 
 --------------
 [Zurück zu Home](Home) oder weiter zu [Prototyping](Prototyping) 
