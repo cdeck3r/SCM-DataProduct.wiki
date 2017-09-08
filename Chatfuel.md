@@ -2,7 +2,7 @@
 
 In diesem Kapitel wird der [Prototyp Chatfuel](https://chatfuel.com/bot/HHZ-SCM-als-Data-Product-403363433393802) vorgestellt, der als einer von zwei Prototypen während dem Modul 2 in einen Go-Live ging. Der Prototyp wurde mittels des Bot-Builders [Chatfuel](https://chatfuel.com/) erstellt. Dieser ist eng mit Facebook verzahnt, weswegen der Facebook Messenger als Plattform für die Interaktion ausgewählt wurde.
 
-In den folgenden Unterkapiteln werde ich einmal auf die Architektur des Prototypen, sowie auf die vorhandenen Features eingehen. Zudem wird am Ende dieser Wiki-Seite ein Ausblick auf weitere Möglichkeiten im Einsatz mit Chatfuel gegeben.
+In den folgenden Unterkapiteln werde ich einmal auf die [Architektur des Prototypen](https://github.com/cdeck3r/SCM-DataProduct/wiki/Chatfuel/#prototyp-architektur), sowie auf die vorhandenen Features eingehen. Zudem wird am Ende dieser Wiki-Seite ein Ausblick auf weitere Möglichkeiten im Einsatz mit Chatfuel gegeben.
 
 ### Prototyp-Architektur
 
@@ -24,7 +24,7 @@ Wie wurden die Vorgaben im Bot umgesetzt? Dies wird im nachfolgenden Features Ka
 
 ### Features
 
-_Immer Antworten_:
+**_Immer Antworten_:**
 
 Alle Eingaben des Users werden prozessiert. Dies ist sichergestellt, da es eine definierte "Default Answer" gibt, die immer dann zum Einsatz kommt, wenn kein anderer Workflow angesprochen wurde.
 
