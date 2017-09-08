@@ -68,14 +68,14 @@ Chatfuel bietet eine Vielzahl an Integrationsmöglichkeiten mit anderen Plattfor
 Des Weiteren bietet Chatfuel mit dem JSON API-Plugin eine Schnittstelle an, um weitere Services anzusprechen. So wurde u.a. auch die Kommunikation mit Glitch hergestellt.
 
 Insgesamt wurden im Prototypen bisher die Dienste mit den Use-Cases 
-* Trello -> aktive Information bei neuen Themen für die Masterthesis
-* Twitter -> aktive Information bei neuen Tweets vom HHZ
-* GoogleDocs -> automatische Dokumentation von bspw. Ergebnissen, Umfragen aber auch Content-Pflege
-* Google Suche -> suche Ergebnisse auf hhz.de
-* Google Calendar -> Suche nach Terminen, Abonniere Erinnerungen an Vorlesungen (24h vor Beginn)
-* QnA-Maker -> suche nach Antworten in der FAQ
-* Zapier -> Plattform zur Integration
-* Glitch -> Middleware (NodeJS-Engine) zum Anbinden von weiteren Plattformen
+* **Trello** -> aktive Information bei neuen Themen für die Masterthesis
+* **Twitter** -> aktive Information bei neuen Tweets vom HHZ
+* **GoogleDocs** -> automatische Dokumentation von bspw. Ergebnissen, Umfragen aber auch Content-Pflege
+* **Google Suche** -> suche Ergebnisse auf hhz.de
+* **Google Calendar** -> Suche nach Terminen, Abonniere Erinnerungen an Vorlesungen (24h vor Beginn)
+* **QnA-Maker** -> suche nach Antworten in der FAQ
+* **Zapier** -> Plattform zur Integration
+* **Glitch** -> Middleware (NodeJS-Engine) zum Anbinden von weiteren Plattformen
 
 integriert. 
 
