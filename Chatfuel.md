@@ -67,18 +67,26 @@ Chatfuel bietet eine Vielzahl an Integrationsmöglichkeiten mit anderen Plattfor
 
 Des Weiteren bietet Chatfuel mit dem JSON API-Plugin eine Schnittstelle an, um weitere Services anzusprechen. So wurde u.a. auch die Kommunikation mit Glitch hergestellt.
 
-Insgesamt wurden im Prototypen bisher die Dienste:
-* Trello
-* Twitter
-* GoogleDocs
-* Google Suche
-* Google Calendar 
-* Zapier
-* Glitch 
-* QnA-Maker 
-integriert.
+Insgesamt wurden im Prototypen bisher die Dienste mit den Use-Cases 
+* Trello -> aktive Information bei neuen Themen für die Masterthesis
+* Twitter -> aktive Information bei neuen Tweets vom HHZ
+* GoogleDocs -> automatische Dokumentation von bspw. Ergebnissen, Umfragen aber auch Content-Pflege
+* Google Suche -> suche Ergebnisse auf hhz.de
+* Google Calendar -> Suche nach Terminen, Abonniere Erinnerungen an Vorlesungen (24h vor Beginn)
+* QnA-Maker -> suche nach Antworten in der FAQ
+* Zapier -> Plattform zur Integration
+* Glitch -> Middleware (NodeJS-Engine) zum Anbinden von weiteren Plattformen
+
+integriert. 
 
 ### Ausblick
+
+Der Bot kann als zentrale Anlaufstelle für das HHZ von den Studierenden und Interessenten genutzt werden. Die User haben das Gefühl permanent Teilhaber des Service SCM zu sein. Sie können bei Neuigkeiten informiert werden (u.a. Tweets, Masterthesis, sonstige Information via Broadcast), können direkt alle ihre Fragen stellen und erhalten eine sofortige Antwort. Sie werden an Vorlesungen erinnert, können den Studienkalender durchsuchen und in Kontakt mit den Dozenten treten (via Support).
+Die Integration des Bots ist dabei einfach und schnell umsetzbar. Über die Facebook-Seite des HHZ, kann der Bot direkt hinterlegt werden und ist so für Interessenten und Studierende nutzbar. Dies wurde auch im Projekt so durchgeführt:
+
+![Facebook](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Facebook.PNG)
+
+Des Weiteren bietet der Chatfuel eine [Landing-Page für den Bot](https://chatfuel.com/bot/HHZ-SCM-als-Data-Product-403363433393802) an sowie eine vorgefertigte Webseiten-Integration, sodass der Bot direkt in der HHZ-Homepage hinterlegt werden kann.
 
 --------------
 [Zurück zu Home](Home) oder weiter zu [Prototyping](Prototyping) 
