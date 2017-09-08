@@ -35,7 +35,7 @@ Die Protokolle sind hier abgelegt: [Protokolle](https://github.com/cdeck3r/SCM-D
 
 * 14.03.2017, [Meeting HHZ Böblingen](https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes/Protokoll_14.03.2017.pdf)
 
-* 09.04.2017, [Appear.in Meeting](https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes/Protokoll_09.04.17.pdf)
+* 09.04.2017, [Remote Meeting V](https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes/Protokoll_09.04.17.pdf)
 
 * 03.05.2017, [Kick-Off Projekt 2](https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes/Protokoll03.05.2017.pdf)
 
@@ -43,7 +43,9 @@ Die Protokolle sind hier abgelegt: [Protokolle](https://github.com/cdeck3r/SCM-D
 
 * 06.08.2017, [Workshop Treffen](https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes/Protokoll%2006.08.2017.pdf)
 
-* 19.08.2017, [Appear.in Meeting](https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes/Protokoll%2019.08.17.pdf)
+* 19.08.2017, [Remote Meeting VI](https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes/Protokoll%2019.08.17.pdf)
+
+* 02.09.2017, [Remote Meeting VII] (https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes/Protokoll%20vom%2002.09.2017.pdf)
 
 Für die Erstellung der Protokolle wurde eine eigens hierfür designtes Google-Docs Template erstellt.
 Das Template ist stark an dem Design des Online-Tools [Minutes.io](https://minutes.io) angelehnt.
