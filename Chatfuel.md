@@ -10,7 +10,7 @@ Für den Prototypen wurde nachfolgende Architektur ausgewählt und umgesetzt:
 ![Architektur Chatfuel Prototyp](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/ArchitekturChatfuel2.PNG)
 
 Die Bot-Plattform Chatfuel ist als zentrale Bot-Technologie gesetzt. Sie empfängt, interpretiert und antwortet auf alle Eingaben des Users. Die User-Schnittstelle ist dabei der Messenger von Facebook.
-Die Plattformen [Zapier](https://zapier.com/), sowie [Glitch](https://glitch.com/) wurden zur Integration weitere Features eingesetzt und werden via [Chatfuel JSON API](https://blog.chatfuel.com/help/facebook-messenger/plugins/json-plugin/) angesprochen. In Zapier sind die Integration von Trello, Twitter, GoogleDocs und Google Kalender gebündelt. In Glitch wurde die Integration mit dem [QnA-Maker](https://qnamaker.ai/) von Microsoft programmatisch abgebildet. Zudem entscheidet Glitch, ob bei einer Eingabe des Users die Google Suche bemüht wird.
+Die Plattformen [Zapier](https://zapier.com/), sowie [Glitch](https://glitch.com/) wurden zur Integration weitere Features eingesetzt und werden via [Chatfuel JSON API](https://blog.chatfuel.com/help/facebook-messenger/plugins/json-plugin/) angesprochen. In Zapier sind die Integration von Trello, Twitter, GoogleDocs und Google Kalender gebündelt. In Glitch wurde die Integration mit dem [QnA-Maker](https://qnamaker.ai/) von Microsoft abgebildet. Zudem entscheidet Glitch, ob bei einer Eingabe des Users die Google Suche bemüht wird. 
 
 Auf Basis der Eingabe interpretiert Chatfuel via definiertem Workflow, welche Aktionen durchzuführen sind. 
 Folgende Vorgaben / Ziele wurden im Prototypen umgesetzt:
@@ -24,15 +24,30 @@ Wie wurden die Vorgaben im Bot umgesetzt? Dies wird im nachfolgenden Features Ka
 
 ### Features
 
-_Immer Antworten_
+_Immer Antworten_:
+
 Alle Eingaben des Users werden prozessiert. Dies ist sichergestellt, da es eine definierte "Default Answer" gibt, die immer dann zum Einsatz kommt, wenn kein anderer Workflow angesprochen wurde.
 
-_Alternativen bieten_
+_Alternativen bieten_:
+
 Die Eingaben des User werden unterschiedlich prozessiert. Abgebildet werden folgende Themen:
 * Small Talk via [AI Rules](http://docs.chatfuel.com/ai/ai-documentation/ai-setup) in Chatfuel 
-* Komplexe Fragen abbilden via [Knowledge-Base](https://github.com/cdeck3r/SCM-DataProduct/wiki/Chatbot:-Wissensdatenbank) im QnA-Maker sowie [Google-Suche](http://docs.chatfuel.com/plugins/plugin-documentation/google-search) via Chatfuel
+* Komplexe Fragen via [Knowledge-Base](https://github.com/cdeck3r/SCM-DataProduct/wiki/Chatbot:-Wissensdatenbank) im QnA-Maker sowie [Google-Suche](http://docs.chatfuel.com/plugins/plugin-documentation/google-search) via Chatfuel
 * Support anbieten via [Live Chat](http://docs.chatfuel.com/plugins/plugin-documentation/live-chat) sowie [Mail](http://docs.chatfuel.com/tips-and-tricks/integrations/sending-user-feedback-to-your-email) in Chatfuel
 
+_Natural Language Processing_:
+
+Das Thema NLP wurde via QnA-Maker von Microsoft umgesetzt, da dieses Bot-Framework ein NLP standardmäßig unterstützt. Die Integration mit Chatfuel erfolgte via JSON API. Als Middleware zwischen den beiden Bot-Frameworks agiert Glitch (Cloud-Infrasturktur mit NodeJS-Engine). Hier läuft eine programmierte [NodeJS App](https://glitch.com/edit/#!/hhzbot).
+
+_Evolution_:
+Damit der Bot ständig weiterentwickelt werden kann und sowohl gezielter als auch besser auf Eingaben der User reagiert, werden die Analyse-Möglichkeiten des Facebook-Messenger sowie von Chatfuel selber genutzt.
+
+Chatfuel bietet in seinem [Analyse-Bereich](http://docs.chatfuel.com/analytics/analytics-guides/tracking-performance) standardmäßig u.a. folgende Statistiken zur Verbesserung des Antwortverhaltens an:
+
+
+Zudem können Third-Party Analytics mit Chatfuel verbunden werden. Zur Verfügung stehen dashbot.io, YandesMetrica sowie botanalytics.
+
+_Integration_:
 
 
 --------------
