@@ -82,10 +82,12 @@ integriert.
 ### Ausblick
 
 **Allgemein**
+
 Der Bot kann als zentrale Anlaufstelle für das HHZ von den Studierenden und Interessenten genutzt werden. Die User haben das Gefühl permanent Teilhaber des Service SCM zu sein. Sie können bei Neuigkeiten informiert werden (u.a. Tweets, Masterthesis, sonstige Information via Broadcast), können direkt alle ihre Fragen stellen und erhalten eine sofortige Antwort. Sie werden an Vorlesungen erinnert, können den Studienkalender durchsuchen und in Kontakt mit den Dozenten treten (via Support).
 Für die Mitarbeiter des HHZ kann der Chatbot bei der Kommunikation und Verbreitung von Informationen unterstützen. Die Hoffnung ist, dass Studierende sowie Interessenten den Bot aktiv nutzen und bei Fragen rund um das Studium diesen befragen. Damit sollte der Aufwand für die Betreuung der Studierenden deutlich reduziert werden können. Die Reduzierung kann durch die Evolution des Bots weiter erhöht werden.
 
 **Bot veröffentlichen** 
+
 Die Integration des Bots ist dabei einfach und schnell umsetzbar. Über die Facebook-Seite des HHZ, kann der Bot direkt hinterlegt werden und ist so für Interessenten und Studierende nutzbar. Dies wurde auch im Projekt so durchgeführt:
 
 ![Facebook](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Facebook.PNG)
@@ -93,6 +95,7 @@ Die Integration des Bots ist dabei einfach und schnell umsetzbar. Über die Face
 Des Weiteren bietet der Chatfuel eine [Landing-Page für den Bot](https://chatfuel.com/bot/HHZ-SCM-als-Data-Product-403363433393802) an sowie eine vorgefertigte Webseiten-Integration, sodass der Bot direkt in der HHZ-Homepage hinterlegt werden kann.
 
 **Weitere Einsatzmöglichkeiten**
+
 Nachfolgend werden noch weitere Use-Cases in Verbindung mit dem Chatbot vorgestellt, die umgesetzt werden können:
 * Schnelle Umfragen erstellen zu Vorlesungseinheiten
 * Information verbreiten, dass Noten im HIP hinterlegt wurden
