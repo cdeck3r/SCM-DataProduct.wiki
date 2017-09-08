@@ -40,12 +40,24 @@ _Natural Language Processing_:
 Das Thema NLP wurde via QnA-Maker von Microsoft umgesetzt, da dieses Bot-Framework ein NLP standardmäßig unterstützt. Die Integration mit Chatfuel erfolgte via JSON API. Als Middleware zwischen den beiden Bot-Frameworks agiert Glitch (Cloud-Infrasturktur mit NodeJS-Engine). Hier läuft eine programmierte [NodeJS App](https://glitch.com/edit/#!/hhzbot).
 
 _Evolution_:
-Damit der Bot ständig weiterentwickelt werden kann und sowohl gezielter als auch besser auf Eingaben der User reagiert, werden die Analyse-Möglichkeiten des Facebook-Messenger sowie von Chatfuel selber genutzt.
+
+Damit der Bot ständig weiterentwickelt werden kann und sowohl gezielter als auch besser auf Eingaben der User reagiert, werden die Analyse-Möglichkeiten von Chatfuel und dem Facebook-Messenger selber genutzt.
 
 Chatfuel bietet in seinem [Analyse-Bereich](http://docs.chatfuel.com/analytics/analytics-guides/tracking-performance) standardmäßig u.a. folgende Statistiken zur Verbesserung des Antwortverhaltens an:
 
+![User Input](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/AnalyseUserInput.PNG)
 
-Zudem können Third-Party Analytics mit Chatfuel verbunden werden. Zur Verfügung stehen dashbot.io, YandesMetrica sowie botanalytics.
+Auflistung von User-Inputs, der nicht direkt von Chatfuel verarbeitet wurden. Diese wurden dann an die Knowledge-Base weitergegeben oder von Google beantwortet
+
+![Komplexe Eingaben](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/AnalysenKomplexeFragen.PNG)
+
+In dieser Auswertung wird dargestellt, wie die Steuerung der Nutzer erfolgt.
+
+![Steuerung der Nutzer](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/AnalyseBlocksButtons.PNG)
+
+Zudem können Third-Party Analytics mit Chatfuel verbunden werden. Zur Verfügung stehen [dashbot.io](https://www.dashbot.io/), [YandesMetrica](https://metrica.yandex.com/about?) sowie [botanalytics](https://botanalytics.co/).
+
+Der Facebook-Messenger dokumentiert standardmäßig alle empfangenen und gesendete Nachrichten. Damit können alle Gespräche zwischen dem Bot und den Usern bei Bedarf verifiziert und qualitätsgesichert werden. 
 
 _Integration_:
 
