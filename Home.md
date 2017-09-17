@@ -55,7 +55,7 @@ Kundensegment / Zielgruppen des Data Products sind SCM Kandidaten, SCM Studenten
    1. [Gründe für die ausgewählten Bot-Technologien](Gründe-für-Chatbot-Technolgie)
    2. [Prototyp Chatfuel](Chatfuel)
    3. [Prototyp Motion.ai](Motion.ai)
-   4. [Auswahl Prototyp für Go-Live](Auswahl Prototyp)
+   4. [Auswahl Prototyp für Go-Live](Auswahl-Prototyp)
 
 7. [Go-Live](Go-Live)
    1. [Chatbot: Wissensdatenbank](https://github.com/cdeck3r/SCM-DataProduct/wiki/Chatbot:-Wissensdatenbank)
@@ -65,7 +65,7 @@ Kundensegment / Zielgruppen des Data Products sind SCM Kandidaten, SCM Studenten
 8. [Ergebnisse und Roll-Out](Ergebnis)
    1. [Validierung der Ergebnisse](Validierung)
    2. [Dokumentation zur Bot-Interaktion](Interaktion)
-   3. [Vom Prototypen zum Chat Bot)(Vom Prototyp zum Chat Bot)
+   3. [Vom Prototypen zum Chat Bot](Vom-Prototyp-zum-Chat-Bot)
    4. [Roll-Out](Roll-Out)
 
 9. [Ausblick](Ausblick)
