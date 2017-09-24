@@ -10,5 +10,5 @@ Von rund geschätzt neun Chatbots, kamen letztendlich zwei in die engere Auswahl
 1. [Vorgehen](https://github.com/cdeck3r/SCM-DataProduct/wiki/Vorgehen) (Projektstart, Projekt-Setup)
 2. [Theroretische-Grundlagen](https://github.com/cdeck3r/SCM-DataProduct/wiki/Theroretische-Grundlagen) (Customer Journey, Grob- und Feinkonzept)
 3. [State-of-The-Art](https://github.com/cdeck3r/SCM-DataProduct/wiki/State-of-the-Art-Analyse) (Realisierung, Umsetzung)
-4. [Prototyping](https://github.com/cdeck3r/SCM-DataProduct/wiki/Prototyping) (Testbetrieb/Testbetrieb und Monitoring)
+4. [Prototyping](https://github.com/cdeck3r/SCM-DataProduct/wiki/Prototyping)
 5. [Go-Live](https://github.com/cdeck3r/SCM-DataProduct/wiki/Go-Live) (Inbetriebnahme, Echtbetrieb, Produktivsetzung)
