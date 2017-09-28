@@ -45,7 +45,11 @@ Die Protokolle sind hier abgelegt: [Protokolle](https://github.com/cdeck3r/SCM-D
 
 * 19.08.2017, [Remote Meeting VI](https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes/Protokoll%2019.08.17.pdf)
 
-* 02.09.2017, [Remote Meeting VII] (https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes/Protokoll%20vom%2002.09.2017.pdf)
+* 02.09.2017, [Remote Meeting VII](https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes/Protokoll%20vom%2002.09.2017.pdf)
+
+* 14.09.2017, [Remote Meeting VIII](https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes/Protokoll%20vom%2014.09.2017.pdf)
+
+
 
 Für die Erstellung der Protokolle wurde eine eigens hierfür designtes Google-Docs Template erstellt.
 Das Template ist stark an dem Design des Online-Tools [Minutes.io](https://minutes.io) angelehnt.
