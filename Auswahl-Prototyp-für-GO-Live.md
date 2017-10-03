@@ -1,0 +1,1 @@
+In diesem Abschnitt wird die Entscheidung zur Auswahl zwischen dem Motion.ai und Chatfuel Prototypen zum GO-Live beschrieben.
