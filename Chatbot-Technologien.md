@@ -24,13 +24,14 @@ Chatfuel stellt eine weitere mögliche Technologie zur Erstellung von Chatbots b
 
 # QnAMaker: Convert an FAQ to a Chatbot
 
-Microsoft QnA Maker ist eine mächtige Knowledgebase zur Erstellung einer FAQ mit NLP (Natural Language Processing) Erkennung.
+Link: https://qnamaker.ai/
 
-Der Service speichert Fragen und Antworten in einer Tabelle und kann über eine Api Schnittstelle mit verschiedenen Botframeworks verbunden werden.
+Microsoft QnA Maker ist eine mächtige Knowledgebase zur Erstellung einer FAQ mit NLP (Natural Language Processing) Erkennung.
+Der Service speichert Fragen und Antworten in einer Tabelle und kann über eine Api Schnittstelle mit verschiedenen Botframeworks verbunden werden. So können die Chatbots eine Fragean den QnA Maker senden, dessen NLP Engine sucht die passende Antwort und gibt diese zusammen mit einem Scoring der Antwort zurück an den Chatbot. Das Scoring zeigt dabei an, wie genau die Antwort auf die gestellte Frage passt.
 
 ![](https://raw.githubusercontent.com/cdeck3r/SCM-DataProduct/7f2e6fc9ca5a847664153606a8bccaed6fadf85b/QnAMaker.png)
 
-Link: https://qnamaker.ai/
+
 
 
 
