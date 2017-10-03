@@ -12,6 +12,7 @@ Folgende Dokumentationen mit den jeweiligen Themenschwerpunkte existieren:
 * [**Übersicht - Allgemeine Funktionen von Scotty**](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Funktionen%20des%20Bots.pdf)
 * [**Darstellung der Kalenderfunktionen von Scotty**](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Kalenderinteraktion%20des%20Bots.pdf) 
 * [**Darstellung der möglichen Userinteraktionen mit Scotty**](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Userinteraktion%20des%20Bots.pdf)
+* [**Vorgehen bei der Versorgung der Knowledge Base**](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Vorgehen%20bei%20der%20Versorgung%20der%20Knowledge-Base.pdf)
 
 
 
