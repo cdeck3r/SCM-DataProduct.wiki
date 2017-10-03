@@ -50,4 +50,6 @@ Aus diesem Grund wird in Projekt 2 die Realisierung eines neuen Touchpoints umge
 Dieser Touchpoint löst aus Sicht der Projektteilnehmer die Probleme mit den bestehenden Touchpoints & Services. 
 Im Detail kann der Zusammenhang zwischen den Erkenntnissen aus Modul 1 und dem Chatbot aus Modul 2 in der Gegenüberstellung in Kapitel [Gründe-für-Chatbot-Technolgie](Gründe-für-Chatbot-Technolgie) sowie der Mapping-Tabelle aus dem Kapitel [Validierung der Ergebnisse](Validierung) nachvollzogen werden.
 
+--------------
+[Zurück zu Home](Home)
 
