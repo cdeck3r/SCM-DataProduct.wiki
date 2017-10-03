@@ -24,22 +24,25 @@ _Zielgruppe:_
 _SCM Kandidaten, SCM Studenten_
 
 
-### Umfrage unter den Studierenden zu den Touchpoints:
+### Umfrage:
+
 Die in Projekt 1 durchgeführte Umfrage unter den Studierenden ergab folgende Erkenntnisse: 
 
 * Infos von der Wesbite werden von Studierenden kaum genutzt.
 * Verteilte Hochschulservices, wie z.B. WebUntis sind teilweise unbekannt.
 
-### Folgeaktionen
+### Folgeaktionen und Ziel des Data Products:
 
+Aus den gewonnenen Erkenntnissen ergaben sich folgende Aktionen: 
+* Da die Website als Touchpoint von den Studirenden wenig genutzt wird, werden Wiederholt Fragen aus FAQ per Mail an Studiendekan gestellt.
 
-Infos von der Webseite kaum genutzt.
-Wiederholt Fragen aus FAQ per Mail an Studiendekan
-Verteilte Hochschulservices, z.B. WebUntis, teilweise unbekannt.
-Terminplanung wurde von WebUntis auf Google Calendar umgestellt.
+* Die Terminplanung für den Studiengang SCM wurde von WebUntis auf Google Calendar umgestellt.
+
+*
 Direkte Kommunikation zwischen Studierenden kompensiert geringe Akzeptanz der Website und Services.
 
 Ziel: Das Data Product ist Wissensexperte und ständig in Kontakt mit den
 Studierenden. Dadurch entsteht der Eindruck, dass man ständig In-Service ist. 
 
-Realisierung durch neuen Touchpoint: Chatbot
+### Realisierung durch neuen Touchpoint: Chatbot
+Um das definierte Data Product Ziel entsprechend Umzusetzen, wurde in Projekt 2 die 
