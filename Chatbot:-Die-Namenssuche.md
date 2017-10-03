@@ -4,7 +4,17 @@
 
 Nachdem der Chat-Bot gestalt angenommen hat und die funktionalen Anforderungen entschieden wurden, haben wir uns auf die Suche nach einem passenden Namen für den Chat-Bot gemacht. Hierbei haben wir eine [Liste](https://docs.google.com/spreadsheets/d/171LcXy0iKMiYabRbLcVInexetkHvkx4IktU4ucp5cc0/edit?usp=sharing) erstellt auf Google Docs, dass es jedem Projektmitglied erlaubt zu jedem Zeitpunkt und an jedem Ort einen Namen einzutragen, um schlussendlich gemeinsam darüber zu entscheiden, welcher Name am besten für den Chat-Bot geeignet ist.
 
-_Eine Möglichkeit nach einem geeigneten Namen zu Suchen, kann bspw. durch die unten aufgeführten 10 Schritte erfolgen._
+
+# Doodle Umfrage
+
+Als die [Namenssuche](https://github.com/cdeck3r/SCM-DataProduct/wiki/Chatbot:-Die-Namenssuche) erfolgte, haben wir uns beschlossen eine [Doodle Umfrage](https://beta.doodle.com/poll/raqug7sqt82w88uu#table) für die Studierenden des SCM Studiengangs anzufertigen, sodass wir mit der Umfrage den passenden Namen für den Chatbot erhalten.
+
+Wie auf dem unteren Bild zu sehen ist, wurden 16 Namen für die Studierenden zur Umfrage bereitgestellt. 
+
+Das Ergebnis der Umfrage ergab das Scotty (S.C.O.T.T.Y) der am geeignetsten Name für den Chatbot ist. 
+
+![Doodle_Umfrage](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Doodle_Umfrage_Name.png)
+
 
 # 10 Schritte für die Suche, nach einem geeigneten Namen:
 
