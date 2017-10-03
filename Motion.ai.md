@@ -13,4 +13,9 @@ motion.ai bietet durch die verschiedenen Module und den Flow Aufbau einige Mögl
 ![](https://github.com/cdeck3r/SCM-DataProduct/blob/master/motion%20ai%20flow.png)
 
 ### Integration
+
+Integration des QnA Makers über node.js Modul.
+
+
 ### Gründe gegen die weitere Verwendung von motion.ai
+Keine installation weitere js Bibliotheken möglich. 
