@@ -24,10 +24,13 @@ Die Tests wurden stufenweise geplant und durchgeführt. Folgende Stufen wurden b
 Im Nachfolgenden werden die einzelnen Tests im Detail dargestellt:
 
 ### Entwicklertests
-Die Entwicklertests wurden durch den Entwickler immer im Anschluss an einer Weiterentwicklung durchgeführt. Hierbei bietet Chatfuel die Möglichkeit, direkt die Änderung über die Seite www.messenger.com durchzuführen. Hierauf gelangt man via Button in Chatfuel:
+Die Entwicklertests wurden durch den Entwickler immer im Anschluss an einer Weiterentwicklung durchgeführt. Hierbei bietet Chatfuel die Möglichkeit, direkt die Änderung über die Seite www.messenger.com durchzuführen. Hierauf gelangt man via Button "Test this Chatbot" in Chatfuel:
 
 ![Test Chatbot](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/TestChatbot.PNG)
 
+Die Darstellung ist identisch zum Standard Facebook-Messenger. Getestet wird über den Facebook-Account, dem der Bot zugeteilt ist:
+
+![Darstellung FM](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/DarstellungFM.PNG)
 
 ---------------
 [Zurück zu Home](Home)
