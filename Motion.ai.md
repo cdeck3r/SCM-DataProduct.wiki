@@ -5,9 +5,9 @@ In diesem Kapitel wird der Chatbot Prototyp mit motion.ai vorgestellt, der als e
 ### Features
 motion.ai bietet durch die verschiedenen Module und den Flow Aufbau differenzierte Möglichkeiten zur Erstellung eines Chatbots. Die [Module](https://docs.motion.ai/v1.0/docs/what-are-modules) bieten u.a. folgenden Funktionien:
 
-* Bot Statement: 
-* Multiple Choice:
-* Phone Number collection:
+* Bot Statement: Funktioniert ähnlich einem "Free Form" Textfeld.
+* Multiple Choice: ErIntended for situations where a number of defined options or answers exist to a given question.
+* Phone Number collection: Extracts and validates telephone numbers based on selected country codes.
 * Node.js:
 
 
