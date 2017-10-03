@@ -96,7 +96,9 @@ Folgende Bots wurden vorgestellt:
 
 * Chatbot via Telegram
 * Chatbot via Chatfuel
-
+* Pandorabot
+* Motion.ai
+* QnA-Maker
 
 --------------
 [Zurück zu Home](Home) oder weiter zu [Hands-On](Hands-On) 
