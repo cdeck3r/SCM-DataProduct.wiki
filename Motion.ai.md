@@ -5,6 +5,8 @@ In diesem Kapitel wird der Chatbot Prototyp mit motion.ai vorgestellt, der als e
 ![Module](https://github.com/cdeck3r/SCM-DataProduct/blob/master/motionai_modules.png)
 
 ### Features
+motion.ai bietet durch die verschiedenen Module und den Flow Aufbau einige Möglichkeiten zur Erstellung des Chatbots. 
+
 
 
 ### Prototyp Architektur
