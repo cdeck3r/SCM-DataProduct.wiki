@@ -12,12 +12,21 @@ Für nachfolgende Services wurde ein eigenständiges, HHZ-spezifisches Konto ers
 * Google-Konto für Google-Docs und Google-Kalender
 * Twitter-Konto für die Darstellung der Tweets
 * Microsoft-Konto für die Nutzung des QnA-Makers
-* Github-Konto für die Nutzung des NodeJS-Plattformanbieters Glitch
+* Github-Konto für die Nutzung des NodeJS-Plattformanbieters Glitch 
 * Trello-Konto für die Nutzung des Masterthesen-Boards
 
-Für Zapier wurde die Mailadresse getauscht und die jeweiligen Zaps (Applikationen innerhalb von Zapier) auf die HHZ-spezifischen Konten umgestellt. Bei Chatfuel selbst, konnte der entwickelte Bot geklont werden und steht demzufolge dem HHZ eigenständig zur Verfügung.
+Für **Zapier** wurde die Mailadresse getauscht und die jeweiligen Zaps (Applikationen innerhalb von Zapier) auf die HHZ-spezifischen Konten umgestellt. Bei **Chatfuel** selbst, konnte der entwickelte Bot geklont werden und steht demzufolge dem HHZ eigenständig zur Verfügung. Auch hier wurden die Konten, die innerhalb von Chatfuel adressiert wurden (bspw. Mailadresse), umgestellt.
 
 ## Kostenbetrachtung
+
+Bei der Überführung des Bots ans HHZ wurde eine Kostenbetrachtung durchgeführt, indem sämtliche Services im Hinblick auf ihre Kosten untersucht wurden. Diese Untersuchung wird im Folgenden dargestellt:
+
+**Chatfuel:**
+- bietet eine kostenpflichtige Version an, damit die Info "Create a bot on chatfuel" im Menü entfernt wird:
+![Persistent Menu](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/PersistenMenu.png)
+Die Kosten belaufen sich auf 30 $ pro Monat.
+
+
 
 
 ## Content-Management über Google-Docs
