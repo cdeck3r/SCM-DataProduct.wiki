@@ -22,9 +22,32 @@ Für **Zapier** wurde die Mailadresse getauscht und die jeweiligen Zaps (Applika
 Bei der Überführung des Bots ans HHZ wurde eine Kostenbetrachtung durchgeführt, indem sämtliche Services im Hinblick auf ihre Kosten untersucht wurden. Diese Untersuchung wird im Folgenden dargestellt:
 
 **Chatfuel:**
-- bietet eine kostenpflichtige Version an, damit die Info "Create a bot on chatfuel" im Menü entfernt wird:
+Chatfuel bietet eine kostenpflichtige Version an, damit die Info "Create a bot on chatfuel" im Menü entfernt wird:
+
 ![Persistent Menu](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/PersistenMenu.png)
-Die Kosten belaufen sich auf 30 $ pro Monat.
+
+Die Kosten belaufen sich auf 30 $ pro Monat. Dies ist für einen Einsatz am HHZ aber nicht notwendig.
+
+**QnA-Maker**
+Der QnA-Maker, indem die Knowledge-Base verwaltet wird, ist **aktuell** kostenlos. Nichtsdestotrotz ist in der FAQ des Services beschrieben, dass die [Aufrufe pro User dokumentiert](https://docs.microsoft.com/en-us/azure/cognitive-services/qnamaker/faqs) werden.
+
+**Glitch**
+Der Anbieter Glitch ist vollkommen kostenlos und kann daher uneingeschränkt genutzt werden.
+
+**Zapier**
+Zapier selbst bietet ein kostenloses, stark eingeschränkte Abonnement an, sowie weitere kostenpflichtige Alternativen.
+Diese können unter nachfolgenden Link angesehen werden: [Abonnements Zapier](https://zapier.com/app/billing/plans).
+
+Für den Einsatz am HHZ würde das kostenlose Abonnement nicht ausreichen, da hier nur 5 Anwendungen parallel laufen können, sowie maximal 100 Task pro Monat. Im Vergleich: Aktuell hat Scotty bereits 10 parallele Anwendungen in Zapier laufen.
+Es existiert für Hochschulen und Universitäten aber ein kostenlose Abonnement für 6 Monate, das die gleiche Funktionalität wie eine kostenpflichtigen Alternative aufweist. Dies wurde hinterlegt. Demzufolge kann die Funktionalität für die nächsten 6 Monate kostenfrei genutzt werden. Ab dann muss entschieden werden, ob der Einsatz von **Scotty** dem HHZ ein Mehrwert bietet und wenn ja, welches Abonnement für den Einsatz ausreichend ist. Selbstverständlich können die einzelnen Anwendung auch außerhalb von Zapier neuimplementiert werden.
+
+**Alle weiteren Services können kostenlos genutzt werden**
+
+
+
+
+
+
 
 
 
