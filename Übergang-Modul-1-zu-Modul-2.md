@@ -1,5 +1,5 @@
 # Projekt 1 wird zu Projekt 2
-In diesem Kapitel werden die Ergebnisse aus Projekt 1 zusammengefasst und beschrieben, wie daraus in Projekt 2 die Entwicklung eines Chatbots entstand. Dabei wird auf die  Definition und Ziel des Data Prodoucts, die Ergebnisse der Customer Journey sowie die Umfrage, eingegangen.    
+In diesem Kapitel werden die Ergebnisse aus Projekt 1 zusammengefasst und beschrieben, wie daraus in Projekt 2 die Entwicklung eines Chatbots entstand. Dabei wird auf die  Definition und Ziel des Data Products, die Ergebnisse der Customer Journey sowie die Umfrage, eingegangen.    
 
 ### Data Product:
 
@@ -31,15 +31,20 @@ Die in Projekt 1 durchgeführte Umfrage unter den Studierenden ergab folgende Er
 * Infos von der Wesbite werden von Studierenden kaum genutzt.
 * Verteilte Hochschulservices, wie z.B. WebUntis sind teilweise unbekannt.
 
-### Erkenntnisse und Folgeaktionen :
+## Erkenntnisse und Folgeaktionen:
  
-* Da die Website als Touchpoint von den Studirenden wenig genutzt wird, werden Wiederholt Fragen aus FAQ per Mail an Studiendekan gestellt.
+* Da die Website als Touchpoint von den Studierenden wenig genutzt wird, werden wiederholt Fragen aus der FAQ per Mail an Studiendekan gestellt. Dies geschieht, da die Studierenden die vorhandenen Infos auf der Homepage nicht prüfen.
 
-* Die Terminplanung für den Studiengang SCM wurde von WebUntis auf Google Calendar umgestellt.
+* Die Terminplanung für den Studiengang SCM wurde von WebUntis auf Google Calendar umgestellt. Dies wurde vom HHZ durchgeführt.
 
-* Direkte Kommunikation zwischen Studierenden kompensiert geringe Akzeptanz der Website und Services.
+* Direkte Kommunikation zwischen Studierenden (bspw. über WhatsApp) kompensiert geringe Akzeptanz der Website und Services.
 
 Das Ziel des Data Products ist es, ein Wissensexperte und ständig in Kontakt mit den
-Studierenden zu sein. Dadurch entsteht der Eindruck, dass man ständig In-Service ist. 
-Dies wird in Projekt 2 durch die Realisierung eines neuen Touchpoints umgesetzt: 
+Studierenden zu sein. Dadurch entsteht der Eindruck, dass man ständig innerhalb des Service ist. 
+**Dies ist aus Projektsicht das Ergebnis aus dem Zusammenhang zwischen der Customer Journey und dem definierten Data Product. **
+
+Aus diesem Grund wird in Projekt 2 die Realisierung eines neuen Touchpoints umgesetzt: 
 **Chatbot**
+
+
+
