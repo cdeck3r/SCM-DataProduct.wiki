@@ -23,7 +23,12 @@ Link: https://chatfuel.com/
 Chatfuel stellt eine weitere mögliche Technologie zur Erstellung von Chatbots bereit. Das 2015 gegründete Startup fokussierte sich hauptsächlich auf Chatbots für den Messenger Telegram. Heutzutage ist der Fokus auf der einfachen Erstellung von Chatbots für den Facebook Messenger.    
 
 # QnAMaker: Convert an FAQ to a Chatbot
-Link: https://blogs.msdn.microsoft.com/shishirs/2016/12/17/convert-an-faq-to-a-chatbot/
+
+Microsoft QnA Maker ist eine mächtige Knowledgebase zur Erstellung einer FAQ mit NLP (Natural Language Processing) Erkennung.
+
+Der Service speichert Fragen und Antworten in einer Tabelle und kann über API mit allen mögliche Botframeworks verbunden werden.
+
+![](https://raw.githubusercontent.com/cdeck3r/SCM-DataProduct/7f2e6fc9ca5a847664153606a8bccaed6fadf85b/QnAMaker.png)
 
 Link: https://qnamaker.ai/
 
