@@ -24,7 +24,9 @@ Die Tests wurden stufenweise geplant und durchgeführt. Folgende Stufen wurden b
 Im Nachfolgenden werden die einzelnen Tests im Detail dargestellt:
 
 ### Entwicklertests
+Die Entwicklertests wurden durch den Entwickler immer im Anschluss an einer Weiterentwicklung durchgeführt. Hierbei bietet Chatfuel die Möglichkeit, direkt die Änderung über die Seite www.messenger.com durchzuführen. Hierauf gelangt man via Button in Chatfuel:
 
+![Test Chatbot](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/TestChatbot.PNG)
 
 
 ---------------
