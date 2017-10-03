@@ -45,7 +45,8 @@ Die Ankündigung erfolgte in der SCM-WhatsApp-Gruppe:
 
 Die Dokumentation der Testergebnisse erfolgte automatisiert via Google-Docs. Mit dem Stichwort **Umfrage** wurden den Usern eine Reihe von Fragen gestellt, die dann gespeichert wurden. Das Dokument ist unter per [Link aufrufbar](https://docs.google.com/spreadsheets/d/1crqtFHUMu3o6u-XQRHWYSHnjrsYkk0gAkAMnLXg4LpY/edit?usp=sharing)
 
-
+### Test durch die SCM-Studenten
+Die Informationen an alle SCM-Studenten erfolgte zeitlich versetzt, nachdem wenige Kommilitonen tatsächlich den Chatbot getestet haben (auf Basis der Information in der WhatsApp-Gruppe). Die Info erfolgte daraufhin per Mail über den SCM-INF-Verteiler:
 
 
 
