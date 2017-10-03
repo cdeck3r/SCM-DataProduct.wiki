@@ -10,7 +10,7 @@ Stattdessen wurde zu jeden einzelnen Themenschwerpunkte ein eigenes Dokument ers
 Folgende Dokumentationen mit den jeweiligen Themenschwerpunkte existieren:
 * [**Anleitung - Scotty nutzen ohne Facebook-Account**](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Facebook%20Messenger%20ohne%20Account.pdf)
 * [**Übersicht - Allgemeine Funktionen von Scotty**](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Funktionen%20des%20Bots.pdf)
-* [**Übersicht - Kalenderfunktion von Scotty**](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Kalenderinteraktion%20des%20Bots.pdf) 
+* [**Darstellung der Kalenderfunktionen von Scotty**](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Kalenderinteraktion%20des%20Bots.pdf) 
 * [**Darstellung der möglichen Userinteraktionen mit Scotty**](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Userinteraktion%20des%20Bots.pdf)
 
 
