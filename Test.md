@@ -35,6 +35,14 @@ Die Darstellung ist identisch zum Standard Facebook-Messenger. Getestet wird üb
 ### Test durch Projektmitglieder
 Der Test durch die Projektmitglieder wurde deutlich geringer durchgeführt als der Entwicklertests. Die Ankündigung zum Testen erfolgte durch den Entwickler meist im Slack. Die Ergebnisse der Test und mögliche Verbesserungen oder Bugs wurden ebenfalls wieder über [Slack](Tools-für-die-Kollaboration) gemeldet und dann eingebunden. Für die Organisation der Tests wurde ein eigener Prototyp-Channel im Slack aufgemacht.
 
+### Test durch Kommilitonen
+Nachdem der Chatbot eine gewisse Stabilität und Funktionsvielfalt zu bieten hatte, wurden die Kommilitonen aus dem gleichen Jahrgangssemester eingeladen, den Bot zu testen. Dies war der erste Zeitpunkt, an dem der Chatbot einer Benutzergruppe vorgestellt wurde, die zuvor nicht Teil des Projektes waren. 
+Die Ankündigung erfolgte in der SCM-WhatsApp-Gruppe:
+
+![WhatsApp1](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Chatverlauf_via_Whatsapp_1.PNG)
+
+![WhatsApp2](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Chatverlauf_via_Whatsapp_2.PNG)
+
 
 
 ---------------
