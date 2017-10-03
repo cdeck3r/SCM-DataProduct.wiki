@@ -1,4 +1,4 @@
-# Entwicklung der Prototpyen
+# Entwicklung der Prototypen
 
 In diesem Kapitel wird beschrieben, wie bei der Entwicklung der Prototypen vorgegangen und warum welcher Prototyp für den Go-Live ausgewählt wurde. 
 
