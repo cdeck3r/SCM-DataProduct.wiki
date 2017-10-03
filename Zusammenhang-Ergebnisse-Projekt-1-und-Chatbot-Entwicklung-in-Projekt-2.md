@@ -1,8 +1,8 @@
 # Projekt 1 wird zu Projekt 2
 In diesem Kapitel werden die Ergebnisse aus Projekt 1 beschrieben und wie daraus in Projekt 2 die Entwicklung eines Chatbots entstand. Dabei wird auf die erstellte Customer Journey eingegangen, die Definition und Ziel des Data Products sowie die Ergebnisse der Umfrage.    
 
-### Customer Journey Ergebnisse:
-Die Analyse der In Folgende Ergebnisse ergab die Analyse aus Projekt 1:
+### Customer Journey:
+Die Erstellung und Analyse der Customer Journey der Studierenden und Bewerber in Projekt 1 ergab folgende Erkenntnisse:
 
 * SCM als Data Product hat das Ziel in einer Customer Journey die Post-Service Periode in die Service Journey zu integrieren.
 
@@ -10,23 +10,28 @@ Die Analyse der In Folgende Ergebnisse ergab die Analyse aus Projekt 1:
 
 * So soll dem Service-Nutzer der Eindruck vermittelt werden, dass er kontinuierlich mit dem Service verbunden ist.
 
-### Data Product Ergebnisse:
+### Data Product:
 
-#SCM as a Data-Product hat das Ziel die Prozesse rund um das SCM mit mehr Datenintelligenz zu füllen, um passgenaue und wertvolle Informationen schneller und präziser den Zielgruppen zur Verfügung zu stellen.
+In Projekt 1 wurde das Data Product wie folgt definiert:
 
-Produktdetails: Entscheidungsunterstützung für Interessenten des Studiengangs
-Support: Direkte und schnelle Antworten auf organisatorische Fragen
-Feedback: Datenbasiertes Feedback und engere Bindung zwischen Nutzern (Studenten) und Hersteller (Professoren) für kontinuierliche Weiterentwicklung
+_#SCM as a Data-Product hat das Ziel die Prozesse rund um das SCM mit mehr Datenintelligenz zu füllen, um passgenaue und wertvolle Informationen schneller und präziser den Zielgruppen zur Verfügung zu stellen._
 
-Zielgruppe:
-SCM Kandidaten, SCM Studenten
+_Produktdetails: Entscheidungsunterstützung für Interessenten des Studiengangs_
+_Support: Direkte und schnelle Antworten auf organisatorische Fragen_
+_Feedback: Datenbasiertes Feedback und engere Bindung zwischen Nutzern (Studenten) und Hersteller (Professoren) für kontinuierliche Weiterentwicklung_
+
+_Zielgruppe:_
+_SCM Kandidaten, SCM Studenten_
 
 
-### Umfrage zu Touchpoints Ergebnisse:
+### Umfrage unter den Studierenden zu den Touchpoints:
+Die in Projekt 1 durchgeführte Umfrage unter den Studierenden ergab folgende Erkenntnisse: 
+
 * Infos von der Wesbite werden von Studierenden kaum genutzt.
 * Verteilte Hochschulservices, wie z.B. WebUntis sind teilweise unbekannt.
 
-### Folgealktionen
+### Folgeaktionen
+
 
 Infos von der Webseite kaum genutzt.
 Wiederholt Fragen aus FAQ per Mail an Studiendekan
