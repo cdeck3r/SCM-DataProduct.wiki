@@ -1,14 +1,5 @@
 # Projekt 1 wird zu Projekt 2
-In diesem Kapitel werden die Ergebnisse aus Projekt 1 zusammengefasst und beschrieben, wie daraus in Projekt 2 die Entwicklung eines Chatbots entstand. Dabei wird auf die Ergebnisse Customer Journey eingegangen, die Definition und Ziel des Data Products sowie die Ergebnisse der Umfrage.    
-
-### Customer Journey:
-Die Erstellung und Analyse der Customer Journey der Studierenden und Bewerber in Projekt 1 ergab folgende Erkenntnisse:
-
-* SCM als Data Product hat das Ziel in einer Customer Journey die Post-Service Periode in die Service Journey zu integrieren.
-
-* Die Pre-Service Periode soll soweit modifiziert werden, so dass sie lediglich Zugangspunkt zur Service – Journey fungiert. (bspw. über die Homepage)
-
-* So soll dem Service-Nutzer der Eindruck vermittelt werden, dass er kontinuierlich mit dem Service verbunden ist.
+In diesem Kapitel werden die Ergebnisse aus Projekt 1 zusammengefasst und beschrieben, wie daraus in Projekt 2 die Entwicklung eines Chatbots entstand. Dabei wird auf die  Definition und Ziel des Data Prodoucts eingegangen, die Ergebnisse der Customer Journey sowie die Erkenntnisse aus der Umfrage.    
 
 ### Data Product:
 
@@ -22,6 +13,15 @@ _Feedback: Datenbasiertes Feedback und engere Bindung zwischen Nutzern (Studente
 
 _Zielgruppe:_
 _SCM Kandidaten, SCM Studenten_
+
+### Customer Journey:
+Die Erstellung und Analyse der Customer Journey der Studierenden und Bewerber in Projekt 1 ergab folgende Erkenntnisse:
+
+* SCM als Data Product hat das Ziel in einer Customer Journey die Post-Service Periode in die Service Journey zu integrieren.
+
+* Die Pre-Service Periode soll soweit modifiziert werden, so dass sie lediglich Zugangspunkt zur Service – Journey fungiert. (bspw. über die Homepage)
+
+* So soll dem Service-Nutzer der Eindruck vermittelt werden, dass er kontinuierlich mit dem Service verbunden ist.
 
 
 ### Umfrage:
