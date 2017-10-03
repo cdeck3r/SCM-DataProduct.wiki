@@ -1,5 +1,5 @@
 # Projekt 1 wird zu Projekt 2
-In diesem Kapitel werden die Ergebnisse aus Projekt 1 zusammengefasst und beschrieben, wie daraus in Projekt 2 die Entwicklung eines Chatbots entstand. Dabei wird auf die  Definition und Ziel des Data Prodoucts eingegangen, die Ergebnisse der Customer Journey sowie die Erkenntnisse aus der Umfrage.    
+In diesem Kapitel werden die Ergebnisse aus Projekt 1 zusammengefasst und beschrieben, wie daraus in Projekt 2 die Entwicklung eines Chatbots entstand. Dabei wird auf die  Definition und Ziel des Data Prodoucts, die Ergebnisse der Customer Journey sowie die Umfrage, eingegangen.    
 
 ### Data Product:
 
