@@ -1,4 +1,3 @@
-# Ausblick
 
 ![Ausblick](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Ausblick.jpg)
 
