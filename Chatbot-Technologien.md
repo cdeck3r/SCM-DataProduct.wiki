@@ -26,7 +26,7 @@ Chatfuel stellt eine weitere mögliche Technologie zur Erstellung von Chatbots b
 
 Microsoft QnA Maker ist eine mächtige Knowledgebase zur Erstellung einer FAQ mit NLP (Natural Language Processing) Erkennung.
 
-Der Service speichert Fragen und Antworten in einer Tabelle und kann über API mit allen mögliche Botframeworks verbunden werden.
+Der Service speichert Fragen und Antworten in einer Tabelle und kann über eine Api Schnittstelle mit verschiedenen Botframeworks verbunden werden.
 
 ![](https://raw.githubusercontent.com/cdeck3r/SCM-DataProduct/7f2e6fc9ca5a847664153606a8bccaed6fadf85b/QnAMaker.png)
 
