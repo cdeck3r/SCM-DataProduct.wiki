@@ -4,7 +4,7 @@ In diesem Kapitel wird beschrieben, wie bei der Entwicklung der Prototypen vorge
 
 Um dieses Ziel zu erreichen  wird zu Beginn des Kapitels nochmal detailliert, in Form einer Gegenüberstellung (Data-Product und Chatbot-Technologie), auf die [Gründe für die Entwicklung eines Chatbots](Gründe-für-Chatbot-Technolgie) eingegangen.
 
-Die Prototypen selber wurden an der [3-Day-Challenge](3-Day-Challenge) bereits gesichtet, im Detail in diesem Kapitel aber dargestellt.
+Die Prototypen selber wurden an der [3-Day-Challenge](3-Day-Challenge) gesichtet. 
 
 Das Projektteam hat sich hierbei auf die Prototypen [Chatfuel](Chatfuel) und [Motion.ai](Motion.ai) konzentriert.  
 
