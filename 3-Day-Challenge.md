@@ -101,4 +101,4 @@ Folgende Bots wurden vorgestellt:
 * QnA-Maker
 
 --------------
-[Zurück zu Home](Home) oder weiter zu [Hands-On](Hands-On) 
+[Zurück zu Home](Home)
