@@ -13,7 +13,7 @@ Folgende Ergebnisse ergab die Analyse aus Projekt 1:
 * Infos von der Wesbite werden von Studierenden kaum genutzt.
 * Verteilte Hochschulservices, wie z.B. WebUntis sind teilweise unbekannt.
 
-
+### Folgealktionen
 
 Infos von der Webseite kaum genutzt.
 Wiederholt Fragen aus FAQ per Mail an Studiendekan
