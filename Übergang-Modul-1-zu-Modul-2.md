@@ -41,7 +41,8 @@ Die in Projekt 1 durchgeführte Umfrage unter den Studierenden ergab folgende Er
 
 Das Ziel des Data Products ist es, ein Wissensexperte und ständig in Kontakt mit den
 Studierenden zu sein. Dadurch entsteht der Eindruck, dass man ständig innerhalb des Service ist. 
-**Dies ist aus Projektsicht das Ergebnis aus dem Zusammenhang zwischen der Customer Journey und dem definierten Data Product. **
+
+**Dies ist aus Projektsicht das Ergebnis aus dem Zusammenhang zwischen der Customer Journey und dem definierten Data Product.**
 
 Aus diesem Grund wird in Projekt 2 die Realisierung eines neuen Touchpoints umgesetzt: 
 **Chatbot**
