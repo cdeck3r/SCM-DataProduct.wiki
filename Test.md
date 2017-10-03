@@ -32,5 +32,10 @@ Die Darstellung ist identisch zum Standard Facebook-Messenger. Getestet wird üb
 
 ![Darstellung FM](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/DarstellungFM.PNG)
 
+### Test durch Projektmitglieder
+Der Test durch die Projektmitglieder wurde deutlich geringer durchgeführt als der Entwicklertests. Die Ankündigung zum Testen erfolgte durch den Entwickler meist im Slack. Die Ergebnisse der Test und mögliche Verbesserungen oder Bugs wurden ebenfalls wieder über [Slack](Tools-für-die-Kollaboration) gemeldet und dann eingebunden. Für die Organisation der Tests wurde ein eigener Prototyp-Channel im Slack aufgemacht.
+
+
+
 ---------------
 [Zurück zu Home](Home)
