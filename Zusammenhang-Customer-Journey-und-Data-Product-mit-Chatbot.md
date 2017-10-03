@@ -1,12 +1,13 @@
-# Ergebnisse aus Projekt 1:
+# Projekt 1 wird zu Projekt 2
 
 ## Customer Journey und Data Product
-Folgende 
-*SCM als Data Product hat das Ziel in einer Customer Journey die Post-Service Periode in die Service Journey zu integrieren.
+Folgende Ergebnisse ergab die Analyse aus Projekt 1:
 
-*Die Pre-Service Periode soll soweit modifiziert werden, so dass sie lediglich Zugangspunkt zur Service – Journey fungiert. (bspw. über die Homepage)
+* SCM als Data Product hat das Ziel in einer Customer Journey die Post-Service Periode in die Service Journey zu integrieren.
 
-*So soll dem Service-Nutzer der Eindruck vermittelt werden, dass er kontinuierlich mit dem Service verbunden ist.
+* Die Pre-Service Periode soll soweit modifiziert werden, so dass sie lediglich Zugangspunkt zur Service – Journey fungiert. (bspw. über die Homepage)
+
+* So soll dem Service-Nutzer der Eindruck vermittelt werden, dass er kontinuierlich mit dem Service verbunden ist.
 
 ## Umfrage
 ## 
