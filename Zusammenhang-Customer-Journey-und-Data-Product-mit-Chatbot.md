@@ -1,7 +1,8 @@
 # Projekt 1 wird zu Projekt 2
+In diesem Kapitel werden die Ergebnisse aus Projekt 1 beschrieben und wie daraus in Projekt 2 die Entwicklung eines Chatbots entstand.
 
 ### Customer Journey und Data Product Ergebnisse:
-Folgende Ergebnisse ergab die Analyse aus Projekt 1:
+In Folgende Ergebnisse ergab die Analyse aus Projekt 1:
 
 * SCM als Data Product hat das Ziel in einer Customer Journey die Post-Service Periode in die Service Journey zu integrieren.
 
