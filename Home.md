@@ -66,7 +66,6 @@ Kundensegment / Zielgruppen des Data Products sind SCM Kandidaten, SCM Studenten
    1. [Validierung der Ergebnisse](Validierung)
    2. [Dokumentation zur Bot-Interaktion](Interaktion)
    3. [Vom Prototypen zum Chatbot](Vom-Prototyp-zum-Chat-Bot)
-   4. [Chatbot Name](Namensfindung-per-Doodle-Umfrage)
    5. [Roll-Out](Roll-Out)
 
 9. [Ausblick](Ausblick)
