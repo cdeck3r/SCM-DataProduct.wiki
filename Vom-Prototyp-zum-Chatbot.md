@@ -50,7 +50,10 @@ Selbstverständlich können die einzelnen Anwendung auch außerhalb von Zapier n
 
 ## Content-Management über Google-Docs
 
-Anbei noch ein Ausblick/Idee, wenn Scotty weiter professionalisiert werden soll. Aktuell wird GoogleDocs als Dokumentation von bspw. Umfragen, Feedback oder Gewinnspielen verwendet. Via Zapier kann GoogleDocs aber auch als eine Art Content-Management genutzt werden. So kann bspw. das Menü des Bots auch außerhalb vom Chatfuel-Dashboard gesteuert und aktualisiert werden.
+Anbei noch ein Ausblick/Idee, wie Scotty weiter professionalisiert werden soll:
+
+Aktuell wird GoogleDocs als Dokumentation von bspw. Umfragen, Feedback oder Gewinnspielen verwendet. Via Zapier kann GoogleDocs aber auch als eine Art Content-Management genutzt werden. So kann bspw. das Menü des Bots außerhalb vom Chatfuel-Dashboard gesteuert und aktualisiert werden. Dazu werden die Inhalte in einem Google-Docs Dokument gepflegt und bei einer Änderung wird das Bot-Menü aktualisiert.
+
 Anbei ein [Video-Tutorial](http://www.craftain.com/project/create-a-facebook-messenger-bot-without-coding/lecture/adding-content-using-google-spreadsheets), wie dies durchgeführt werden kann. 
 
 
