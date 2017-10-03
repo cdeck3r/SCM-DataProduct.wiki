@@ -18,4 +18,4 @@ Integration des QnA Makers über node.js Modul.
 
 
 ### Gründe gegen die weitere Verwendung von motion.ai
-Keine installation weitere js Bibliotheken möglich. 
+Einer der Hauptgründe zur Verwendung von motion.ai waren die node.js Module, die es ermöglichen über Node.js viele verschiedene Funktionen einzubauen. Leider waren diese auch mit ein Grund gegen die Verwendung von motion.ai, da die Node.js Module kein nachträgliches installieren von JS Bibliotheken über npm Install zulassen und nur mit den bereits installierten [Bibliotheken](https://github.com/MotionAI/nodejs-samples) gearbeitet werden kann.
