@@ -19,5 +19,5 @@ Die Umsetzung der Go-Live Phase wurde wie folgt ausgeführt:
 
 * Erstellung des Chatbots durch [Chatfuel](https://github.com/cdeck3r/SCM-DataProduct/wiki/Chatfuel).
 * Integration des Chatbots auf einer [Facebook](https://www.facebook.com/HHZ-SCM-als-Data-Product-403363433393802) Seite, für die Inbetriebnahme des Bots.
-* Erste Erkenntnisse durch Echtbetrieb per [Facebook Messenger](https://chatfuel.com/bot/HHZ-SCM-als-Data-Product-403363433393802) durch Anwender erhalten.
+* Erste Erkenntnisse durch Echtbetrieb der Landing Page per [Facebook Messenger](https://chatfuel.com/bot/HHZ-SCM-als-Data-Product-403363433393802) durch Anwender erhalten.
 * Die Produktivsetzung der Tests wurden im Kapitel [Durchführung der Tests](https://github.com/cdeck3r/SCM-DataProduct/wiki/Test) beschrieben.
