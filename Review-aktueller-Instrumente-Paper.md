@@ -8,4 +8,4 @@ Vorlesungen im Studiengang SCM finden am Standort des HHZ oder an der Uni Stuttg
 Jedes Semester finden am HHZ die Vorstellungen der aktuellen Jahresprojekte statt. Dabei werden die Projekte aus Modul 1 und 2 von den Projektgruppen interessierten Zuhörern vorgetragen. Im Anschluss an die Vorstellung der laufenden Projekte werden neue Projektthemen vergeben. 
 
 ## Konferenzen
-Das HHZ ist jedes Jahr der Austragungsort zweier wissenschaftlicher Konferenzen, der Next CC und der DEC. Diese bieten den Studierenden Einblick in den Ablauf wissenschaftlicher Konferenzen, sowie die Möglichkeit, eigene Themen einzureichen und Vorzutragen.
+Das HHZ ist jedes Jahr der Austragungsort zweier wissenschaftlicher Konferenzen, der Next CC und der DEC. Diese bieten den Studierenden Einblick in den Ablauf wissenschaftlicher Konferenzen, sowie die Möglichkeit, eigene Paper einzureichen und Vorzutragen.
