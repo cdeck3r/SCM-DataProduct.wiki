@@ -12,7 +12,7 @@ Die Erstellung und Analyse der Customer Journey der Studierenden und Bewerber in
 
 ### Data Product:
 
-In Projekt 1 wurde das Data Product wie folgt definiert:
+Definition des Data Products:
 
 _#SCM as a Data-Product hat das Ziel die Prozesse rund um das SCM mit mehr Datenintelligenz zu füllen, um passgenaue und wertvolle Informationen schneller und präziser den Zielgruppen zur Verfügung zu stellen._
 
@@ -31,18 +31,15 @@ Die in Projekt 1 durchgeführte Umfrage unter den Studierenden ergab folgende Er
 * Infos von der Wesbite werden von Studierenden kaum genutzt.
 * Verteilte Hochschulservices, wie z.B. WebUntis sind teilweise unbekannt.
 
-### Folgeaktionen und Ziel des Data Products:
-
-Aus den gewonnenen Erkenntnissen ergaben sich folgende Aktionen: 
+### Erkenntnisse und Folgeaktionen :
+ 
 * Da die Website als Touchpoint von den Studirenden wenig genutzt wird, werden Wiederholt Fragen aus FAQ per Mail an Studiendekan gestellt.
 
 * Die Terminplanung für den Studiengang SCM wurde von WebUntis auf Google Calendar umgestellt.
 
-*
-Direkte Kommunikation zwischen Studierenden kompensiert geringe Akzeptanz der Website und Services.
+* Direkte Kommunikation zwischen Studierenden kompensiert geringe Akzeptanz der Website und Services.
 
-Ziel: Das Data Product ist Wissensexperte und ständig in Kontakt mit den
-Studierenden. Dadurch entsteht der Eindruck, dass man ständig In-Service ist. 
-
-### Realisierung durch neuen Touchpoint: Chatbot
-Um das definierte Data Product Ziel entsprechend Umzusetzen, wurde in Projekt 2 die 
+Das Ziel des Data Products ist es ein Wissensexperte und ständig in Kontakt mit den
+Studierenden zu sein. Dadurch entsteht der Eindruck, dass man ständig In-Service ist. 
+Dies soll in Projekt 2 durch die Realisierung eines neuen Touchpoints umgesetzt werden: 
+Chatbot
