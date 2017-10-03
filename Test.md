@@ -43,12 +43,14 @@ Die Ankündigung erfolgte in der SCM-WhatsApp-Gruppe:
 
 ![WA2](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Chatverlauf_via_Whatsapp_2.PNG)
 
-Die Dokumentation der Testergebnisse erfolgte automatisiert via Google-Docs. Mit dem Stichwort **Umfrage** wurden den Usern eine Reihe von Fragen gestellt, die dann gespeichert wurden. Das Dokument ist unter per [Link aufrufbar](https://docs.google.com/spreadsheets/d/1crqtFHUMu3o6u-XQRHWYSHnjrsYkk0gAkAMnLXg4LpY/edit?usp=sharing)
+Die Dokumentation der Testergebnisse erfolgte automatisiert via Google-Docs. Mit dem Stichwort **Umfrage** wurden den Usern eine Reihe von Fragen gestellt, die dann gespeichert wurden. Das Dokument ist per [Link aufrufbar](https://docs.google.com/spreadsheets/d/1crqtFHUMu3o6u-XQRHWYSHnjrsYkk0gAkAMnLXg4LpY/edit?usp=sharing)
 
 ### Test durch die SCM-Studenten
-Die Informationen an alle SCM-Studenten erfolgte zeitlich versetzt, nachdem wenige Kommilitonen tatsächlich den Chatbot getestet haben (auf Basis der Information in der WhatsApp-Gruppe). Die Info erfolgte daraufhin per Mail über den SCM-INF-Verteiler:
+Die Informationen an alle SCM-Studenten erfolgte zeitlich versetzt, nachdem wenige Kommilitonen auf die Information in WhatsApp reagierten. Auch eine erneute Erinnerung hat kein Erfolg gezeigt. Daraufhin wurde die Info per Mail über den SCM-INF-Verteiler an alle SCM-Studierenden verteilt:
 
+![Mail](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Chatbot.png)
 
+Leider hat sich auch hier gezeigt, dass wenige bereit waren, den Chatbot auf Basis der Mail zu testen. Daher setzen wir als Projektteam unserer Hoffnung in die Präsentation unserer Chatbots am 06.10 und dem Roll-Out am HHZ-Projekttag (09.10).
 
 ---------------
 [Zurück zu Home](Home)
