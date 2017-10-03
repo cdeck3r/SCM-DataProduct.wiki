@@ -14,7 +14,7 @@ Dabei wurde auf folgende Punkte eingegangen:
 ### Entscheidung
 
 Die Entscheidung des Go-Live fiel zugunsten des Botframeworks Chatfuel aus, da es durch eine Vielzahl von Integrationen
-und Features überzeugen konnte. Motion.ai hingegen ermöglicht die selben Integrationen, hat aber bei den Features bzw. Komplexität etwas das Nachsehen. Aufgrund der Komplexität und damit einhergehenden "Time-to-Market" Faktor, wurde für den Chatfuel Prototyp entschieden. Dies lässt sich im [Protokoll](https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes/Protokoll%20vom%2014.09.2017.pdf) vom 14.09.2017 nachvollziehen.     
+und Features überzeugen konnte. Motion.ai hingegen ermöglicht die selben Integrationen, hat aber bei den Features bzw. Komplexität das Nachsehen. Aufgrund der Komplexität und den damit einhergehenden "Time-to-Market" Faktor, wurde sich gemeinschaftlich für den Chatfuel Prototyp entschieden. Dies lässt sich im [Protokoll](https://github.com/cdeck3r/SCM-DataProduct/blob/master/MeetingNotes/Protokoll%20vom%2014.09.2017.pdf) vom 14.09.2017 nachvollziehen.     
 
 
 --------------
