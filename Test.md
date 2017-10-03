@@ -43,6 +43,10 @@ Die Ankündigung erfolgte in der SCM-WhatsApp-Gruppe:
 
 ![WhatsApp2](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Chatverlauf_via_Whatsapp_2.PNG)
 
+Die Dokumentation der Testergebnisse erfolgte automatisiert via Google-Docs. Mit dem Stichwort **Umfrage** wurden den Usern eine Reihe von Fragen gestellt, die dann gespeichert wurden. Das Dokument ist unter per [Link aufrufbar](https://docs.google.com/spreadsheets/d/1crqtFHUMu3o6u-XQRHWYSHnjrsYkk0gAkAMnLXg4LpY/edit?usp=sharing)
+
+
+
 
 
 ---------------
