@@ -39,18 +39,11 @@ Zapier selbst bietet ein kostenloses, stark eingeschränkte Abonnement an, sowie
 Diese können unter nachfolgenden Link angesehen werden: [Abonnements Zapier](https://zapier.com/app/billing/plans).
 
 Für den Einsatz am HHZ würde das kostenlose Abonnement nicht ausreichen, da hier nur 5 Anwendungen parallel laufen können, sowie maximal 100 Task pro Monat. Im Vergleich: Aktuell hat Scotty bereits 10 parallele Anwendungen in Zapier laufen.
-Es existiert für Hochschulen und Universitäten aber ein kostenlose Abonnement für 6 Monate, das die gleiche Funktionalität wie eine kostenpflichtigen Alternative aufweist. Dies wurde hinterlegt. Demzufolge kann die Funktionalität für die nächsten 6 Monate kostenfrei genutzt werden. Ab dann muss entschieden werden, ob der Einsatz von **Scotty** dem HHZ ein Mehrwert bietet und wenn ja, welches Abonnement für den Einsatz ausreichend ist. Selbstverständlich können die einzelnen Anwendung auch außerhalb von Zapier neuimplementiert werden.
+
+Es existiert für Hochschulen und Universitäten aber ein kostenlose Abonnement für 6 Monate, das die gleiche Funktionalität wie eine kostenpflichtigen Alternative aufweist. Dies wurde hinterlegt. Demzufolge kann die Funktionalität für die nächsten 6 Monate kostenfrei genutzt werden. Ab dann muss entschieden werden, ob der Einsatz von **Scotty** dem HHZ ein Mehrwert bietet und wenn ja, welches Abonnement für den Einsatz ausreichend ist.
+Selbstverständlich können die einzelnen Anwendung auch außerhalb von Zapier neuimplementiert werden.
 
 **Alle weiteren Services können kostenlos genutzt werden**
-
-
-
-
-
-
-
-
-
 
 ## Content-Management über Google-Docs
 
