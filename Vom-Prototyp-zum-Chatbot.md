@@ -29,12 +29,15 @@ Chatfuel bietet eine kostenpflichtige Version an, damit die Info "Create a bot o
 Die Kosten belaufen sich auf 30 $ pro Monat. Dies ist für einen Einsatz am HHZ aber nicht notwendig.
 
 **QnA-Maker**
+
 Der QnA-Maker, indem die Knowledge-Base verwaltet wird, ist **aktuell** kostenlos. Nichtsdestotrotz ist in der FAQ des Services beschrieben, dass die [Aufrufe pro User dokumentiert](https://docs.microsoft.com/en-us/azure/cognitive-services/qnamaker/faqs) werden.
 
 **Glitch**
+
 Der Anbieter Glitch ist vollkommen kostenlos und kann daher uneingeschränkt genutzt werden.
 
 **Zapier**
+
 Zapier selbst bietet ein kostenloses, stark eingeschränkte Abonnement an, sowie weitere kostenpflichtige Alternativen.
 Diese können unter nachfolgenden Link angesehen werden: [Abonnements Zapier](https://zapier.com/app/billing/plans).
 
@@ -47,7 +50,9 @@ Selbstverständlich können die einzelnen Anwendung auch außerhalb von Zapier n
 
 ## Content-Management über Google-Docs
 
-Link zu dem Menü via Google-Docs
+Anbei noch ein Ausblick/Idee, wenn Scotty weiter professionalisiert werden soll. Aktuell wird GoogleDocs als Dokumentation von bspw. Umfragen, Feedback oder Gewinnspielen verwendet. Via Zapier kann GoogleDocs aber auch als eine Art Content-Management genutzt werden. So kann bspw. das Menü des Bots auch außerhalb vom Chatfuel-Dashboard gesteuert und aktualisiert werden.
+Anbei ein [Video-Tutorial](http://www.craftain.com/project/create-a-facebook-messenger-bot-without-coding/lecture/adding-content-using-google-spreadsheets), wie dies durchgeführt werden kann. 
+
 
 
 ---------------
