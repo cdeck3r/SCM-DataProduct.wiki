@@ -1,6 +1,6 @@
 # Projekt 1 wird zu Projekt 2
 
-## Customer Journey und Data Product
+## Customer Journey und Data Product Ergebnisse:
 Folgende Ergebnisse ergab die Analyse aus Projekt 1:
 
 * SCM als Data Product hat das Ziel in einer Customer Journey die Post-Service Periode in die Service Journey zu integrieren.
@@ -9,11 +9,11 @@ Folgende Ergebnisse ergab die Analyse aus Projekt 1:
 
 * So soll dem Service-Nutzer der Eindruck vermittelt werden, dass er kontinuierlich mit dem Service verbunden ist.
 
-## Umfrage
-## 
-Ergebnis Umfrage zu Touchpoints:
+## Umfrage zu Touchpoints Ergebnisse:
+* Infos von der Wesbite werden von Studierenden kaum genutzt.
+* Verteilte Hochschulservices, wie z.B. WebUntis sind teilweise unbekannt.
 Infos von der Webseite kaum genutzt.
-Wiederhalt Fragen aus FAQ per Mail an Studiendekan
+Wiederholt Fragen aus FAQ per Mail an Studiendekan
 Verteilte Hochschulservices, z.B. WebUntis, teilweise unbekannt.
 Terminplanung wurde von WebUntis auf Google Calendar umgestellt.
 Direkte Kommunikation zwischen Studierenden kompensiert geringe Akzeptanz der Website und Services.
