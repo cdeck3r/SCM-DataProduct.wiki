@@ -49,7 +49,8 @@ Kundensegment / Zielgruppen des Data Products sind SCM Kandidaten, SCM Studenten
       * [Dokumente](Review-aktueller-Instrumente)
    4. [Ergebnisse der Umfrage an den HHZ-Studenten](Umfrage)
 
-5. [Zusammenhang Ergebnisse Projekt 1 und Chatbot Entwicklung in Projekt 2](Zusammenhang-Ergebnisse-Projekt-1-und-Chatbot-Entwicklung-in-Projekt-2)
+5. [Übergang Modul 1 zu Modul 2](Zusammenhang-Ergebnisse-Projekt-1-und-Chatbot-Entwicklung-in-Projekt-2)
+
 5. [3-Day Challenge](3-Day-Challenge)
 
 6. [Entwicklung der Prototypen](Prototyping)
