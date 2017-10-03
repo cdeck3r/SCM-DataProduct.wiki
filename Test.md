@@ -7,19 +7,19 @@ In diesem Kapitel wird die Durchführung der Tests im Zuge der Entwicklung und B
 Als Methode wurde die testgetriebene Entwicklung (test-driven development) gewählt, da hier die Vorteile der Bot-Entwicklung mit Chatfuel voll zum Tragen kamen.
 
 Die Vorteile sind:
-* Hot-Deployment -> Änderungen können im laufenden Betrieb durchgeführt werden
-* elegantes & einfaches Testen -> Der Bot konnte direkt über den Facebook-Messenger vom Entwickler getestet werden
-* schnelle Fehleridentifikation & Fehlerbehebung -> durch granulares Hinzufügen von Funktionen
-* laufende Weiterentwicklung -> Auf Basis der Test & Analysen konnten weitere Use-Cases gefunden und hinzugefügt werden
+* **Hot-Deployment** -> Änderungen können im laufenden Betrieb durchgeführt werden
+* **elegantes & einfaches Testen** -> Der Bot konnte direkt über den Facebook-Messenger vom Entwickler getestet werden
+* **schnelle Fehleridentifikation & Fehlerbehebung** -> durch granulares Hinzufügen von Funktionen
+* **laufende Weiterentwicklung** -> Auf Basis der Test & Analysen konnten weitere Use-Cases gefunden und hinzugefügt werden
 
 ## Planung und Durchführung der Tests
 
 Die Tests wurden stufenweise geplant und durchgeführt. Folgende Stufen wurden bei der Entwicklung berücksichtigt:
 
-1. Entwicklertest -> durchgeführt durch den (einen) Entwickler
-2. Test durch Projektmitglieder -> ein Paket an neuen Funktionen wurde zum Testen an die Projektteilnehmer weitergeben
-3. Test durch die Kommilitonen -> Der Zugang zu dem Chatbot wurde dem eigenen Jahrgangssemester mitgeteilt
-4. Test durch die SCM-Studenten -> Der Zugang zu dem Chatbot wurde allen SCM-Studenten bereitgestellt.
+1. **Entwicklertest** -> durchgeführt durch den (einen) Entwickler
+2. **Test durch Projektmitglieder** -> ein Paket an neuen Funktionen wurde zum Testen an die Projektteilnehmer weitergeben
+3. **Test durch die Kommilitonen** -> Der Zugang zu dem Chatbot wurde dem eigenen Jahrgangssemester mitgeteilt
+4. **Test durch die SCM-Studenten** -> Der Zugang zu dem Chatbot wurde allen SCM-Studenten bereitgestellt.
 
 Im Nachfolgenden werden die einzelnen Tests im Detail dargestellt:
 
@@ -39,9 +39,9 @@ Der Test durch die Projektmitglieder wurde deutlich geringer durchgeführt als d
 Nachdem der Chatbot eine gewisse Stabilität und Funktionsvielfalt zu bieten hatte, wurden die Kommilitonen aus dem gleichen Jahrgangssemester eingeladen, den Bot zu testen. Dies war der erste Zeitpunkt, an dem der Chatbot einer Benutzergruppe vorgestellt wurde, die zuvor nicht Teil des Projektes waren. 
 Die Ankündigung erfolgte in der SCM-WhatsApp-Gruppe:
 
-![WhatsApp1](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Chatverlauf_via_Whatsapp_1.PNG)
+![WA1](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Chatverlauf_via_Whatsapp_1.PNG)
 
-![WhatsApp2](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Chatverlauf_via_Whatsapp_2.PNG)
+![WA2](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Chatverlauf_via_Whatsapp_2.PNG)
 
 Die Dokumentation der Testergebnisse erfolgte automatisiert via Google-Docs. Mit dem Stichwort **Umfrage** wurden den Usern eine Reihe von Fragen gestellt, die dann gespeichert wurden. Das Dokument ist unter per [Link aufrufbar](https://docs.google.com/spreadsheets/d/1crqtFHUMu3o6u-XQRHWYSHnjrsYkk0gAkAMnLXg4LpY/edit?usp=sharing)
 
