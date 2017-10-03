@@ -14,7 +14,7 @@ motion.ai bietet durch die verschiedenen Module und den Flow Aufbau differenzier
 
 
 ### Prototyp Architektur
-![](https://github.com/cdeck3r/SCM-DataProduct/blob/master/motion%20ai%20flow.png)
+![](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/motion%20ai%20flow.png)
 
 ### Integration
 
