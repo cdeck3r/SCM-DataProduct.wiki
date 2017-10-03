@@ -1,3 +1,7 @@
+# Ausblick
+
+![Ausblick](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Ausblick.jpg)
+
 Chatbots sind noch in der Aufbauphase der Entwicklung, aber gehören jetzt schon zum Alltagsbegleiter. 
 Wir sind ständig mit diesem Dienst verbunden, ob wir wollen oder nicht. Sobald wir eine Reise buchen oder Termine festlegen auf einer Internet-Seite, kann dies durch eine Handlung eines Chatbots erfolgen, hier spricht man von "Action Bots". Innerhalb von den sozialen Netzwerken, werden diese Bots "Social Bots" bezeichnet. Es werden immer häufiger Chatbots für die Kundenkommunikation im Unternehmen verwendet. Die beliebten Chat-Dienste wie Facebook Messenger und Whatsapp zählen natürlich zu den Favoriten Anwendungsfeldern für Chatbots. 
 
