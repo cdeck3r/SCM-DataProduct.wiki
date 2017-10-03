@@ -16,11 +16,11 @@ Es gibt natürlich auch viele weitere Chatbots, die auf unterschiedlichen Weisen
 
 # Weshalb haben wir uns für ein Chatbot entschieden?
 
-1. Mobiles Messaging wird zur wichtigsten Kommunikationsform
-2. Mit Chatbots immer für die Kunden erreichbar 24/7
-3. FAQ-Bots steigern das Ansehen der Hochschule
-4. Personalisierte News per Chatbot
-5. Gezielte suche nach Fragen
+Wir haben uns für ein Chatbot entschieden, weil es die Anforderungen im Kapitel _[Definition Data Product](https://github.com/cdeck3r/SCM-DataProduct/wiki/Definition-Data-Product)_ abdeckt. Dafür haben wir eine [Tabelle](https://docs.google.com/spreadsheets/d/1asv4WiMo35LlmpSZfAom7jOzQj2Xb9KxYUlJ4xQ-we8/edit#gid=0) erstellt, um die Eigenschaften des Data Products zum Chatbots gegenüberzustellen.
+
+![Anforderung](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Anforderung_Data_Product.png)
+
+Eine Detaillierte Mapping Tabelle für den Prototypen Chatfuel ist im Kapitel [Auswahl Prototyp](https://github.com/cdeck3r/SCM-DataProduct/wiki/Auswahl-Prototyp) zu finden.
 
 # Worauf muss man achten, bei der Wahl eines Chatbots?
 
