@@ -39,7 +39,7 @@ Die in Projekt 1 durchgeführte Umfrage unter den Studierenden ergab folgende Er
 
 * Direkte Kommunikation zwischen Studierenden kompensiert geringe Akzeptanz der Website und Services.
 
-Das Ziel des Data Products ist es ein Wissensexperte und ständig in Kontakt mit den
+Das Ziel des Data Products ist es, ein Wissensexperte und ständig in Kontakt mit den
 Studierenden zu sein. Dadurch entsteht der Eindruck, dass man ständig In-Service ist. 
-Dies soll in Projekt 2 durch die Realisierung eines neuen Touchpoints umgesetzt werden: 
-Chatbot
+Dies wird in Projekt 2 durch die Realisierung eines neuen Touchpoints umgesetzt: 
+**Chatbot**
