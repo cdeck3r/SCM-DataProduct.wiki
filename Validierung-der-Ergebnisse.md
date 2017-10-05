@@ -7,6 +7,16 @@ Für den schnellen Gesamtüberblick, wurde eine Mappingtabelle erstellt. In der 
 
 ![MappingTabelle](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Mapping.png)
 
+Die Tabelle gliedert sich in 4 Teilbereiche, die jeweils ein Konzept oder eine Erkenntnis aus dem Projekt darstellen.
+Die Themen sind:
+* Customer Journey - Touchpoints
+* Customer Journey - Ergebnisse
+* Umfrage - Ergebnisse
+* Kriterien für einen Chatbot
+
+
+
+
 [Die Tabelle ist online verfügbar](https://docs.google.com/spreadsheets/d/1w2dcQG3l5N6VUsh5jUZGs8k38zXJ7ZB4ZIEIjbLEbrc/edit?usp=sharing)
 
 
