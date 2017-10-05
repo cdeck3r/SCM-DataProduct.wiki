@@ -60,7 +60,7 @@ Kundensegment / Zielgruppen des Data Products sind SCM Kandidaten, SCM Studenten
    4. [Auswahl Prototyp für Go-Live](Auswahl-Prototyp)
 
 7. [Go-Live](Go-Live)
-   1. [Chatbot: Wissensdatenbank](https://github.com/cdeck3r/SCM-DataProduct/wiki/Chatbot:-Wissensdatenbank)
+   1. [Chatbot: Knowledge Base](https://github.com/cdeck3r/SCM-DataProduct/wiki/Chatbot:-Knowledge-Base)
    2. [Chatbot: Die Namenssuche](https://github.com/cdeck3r/SCM-DataProduct/wiki/Chatbot:-Die-Namenssuche)
    3. [Durchführung der Tests](Test)
 
