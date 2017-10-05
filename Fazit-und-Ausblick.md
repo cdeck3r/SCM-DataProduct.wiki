@@ -4,6 +4,15 @@
  
 Scotty kann als zentrale Anlaufstelle für das HHZ von den Studierenden und Interessenten genutzt werden. Die User haben das Gefühl permanent Teilhaber des Service SCM zu sein. Sie können bei Neuigkeiten informiert werden (u.a. Tweets, Masterthesis, sonstige Information via Broadcast), können direkt alle ihre Fragen stellen und erhalten eine sofortige Antwort. Sie werden an Vorlesungen erinnert, können den Studienkalender durchsuchen und in Kontakt mit den Dozenten treten (via Support).
 Für die Mitarbeiter des HHZ kann Scotty bei der Kommunikation und Verbreitung von Informationen unterstützen. Die Hoffnung ist, dass Studierende sowie Interessenten den Bot aktiv nutzen und bei Fragen rund um das Studium diesen befragen. Damit sollte der Aufwand für die Betreuung der Studierenden deutlich reduziert werden können. Die Reduzierung kann durch die Evolution des Bots weiter erhöht werden.
+Weitere Einsatzmöglichkeiten
+
+Nachfolgend werden noch weitere Use-Cases in Verbindung mit dem Chatbot vorgestellt, die umgesetzt werden können:
+
+* Schnelle Umfragen erstellen zu Vorlesungseinheiten
+* Information verbreiten, dass Noten im HIP hinterlegt wurden
+* Integration mit u.a. Instagram, LinkedIn oder Youtube analog Twitter
+* Integration mit Slack (bspw. Integration mit dem Dozenten-Slack zur Versorgung des Bots)
+* ...
 
 ## Ausblick
 
