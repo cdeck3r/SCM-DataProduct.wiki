@@ -19,10 +19,13 @@ Die jeweiligen Konzepte werden dann nochmal detaillierter beschrieben und der ko
 
 [Die Tabelle ist online verfügbar](https://docs.google.com/spreadsheets/d/1w2dcQG3l5N6VUsh5jUZGs8k38zXJ7ZB4ZIEIjbLEbrc/edit?usp=sharing)
 
-## Weitere Ergebenisse
+## Weitere Ergebnisse
 Während der Testphase, [Phase 3 und 4 im Testvorgehen](Test), wurde eine Umfrage im Chatfuel-Bot bereitgestellt.
 Diese wurde von einigen Usern durchgeführt. Die Ergebnisse dieser Umfrage können über [diesen Link](https://docs.google.com/spreadsheets/d/1crqtFHUMu3o6u-XQRHWYSHnjrsYkk0gAkAMnLXg4LpY/edit?usp=sharing) angesehen werden.
 
+Zusammenfassend kann man festhalten, dass die ersten Tests und Ergebnisse vielversprechend ausgefallen sind. Es gibt sehr viele Funktionen und Integrationsmöglichkeiten (u.a. Slack, Twitter und GoogleKalender), die den Usern im Alltag helfen können.
+
+Inwieweit Scotty auch in der Praxis angenommen wird, zeigt sich spätestens bei der Erstsemesterbegrüßung am 09.10. Hier wird der Bot den neuen Studenten am HHZ vorgestellt. Dies wird im Kapitel [Roll-Out](Roll-Out) näher dargestellt
 
 
 
