@@ -3,7 +3,7 @@
 In diesem Kapitel wird dargestellt, wie der Roll-Out für **Scotty** geplant und durchgeführt wurde.
 
 ## Vorgehen
-Basis für den Roll-Out bzw. der Übergabe an das HHZ waren die technischen Umstellung aus dem Kapitel [Vom-Prototyp-zum-Chatbot]. Nachdem diese durchgeführt wurden, stand die Implementierung von Scotty redundant zur Verfügung.
+Basis für den Roll-Out bzw. der Übergabe an das HHZ waren die technischen Umstellung aus dem Kapitel [Vom-Prototyp-zum-Chatbot](Vom-Prototyp-zum-Chatbot). Nachdem diese durchgeführt wurden, stand die Implementierung von Scotty redundant zur Verfügung.
 
 Um den Roll-Out durchzuführen und möglichst viele User anzusprechen, wurde folgender Plan entwickelt:
 
