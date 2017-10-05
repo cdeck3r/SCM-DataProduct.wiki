@@ -1,9 +1,7 @@
-
 ![Ausblick](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Ausblick.jpg)
 
-Chatbots sind noch in der Aufbauphase der Entwicklung, aber gehören jetzt schon zum Alltagsbegleiter. 
-Wir sind ständig mit diesem Dienst verbunden, ob wir wollen oder nicht. Sobald wir eine Reise buchen oder Termine festlegen auf einer Internet-Seite, kann dies durch eine Handlung eines Chatbots erfolgen, hier spricht man von "Action Bots". Innerhalb von den sozialen Netzwerken, werden diese Bots "Social Bots" bezeichnet. Es werden immer häufiger Chatbots für die Kundenkommunikation im Unternehmen verwendet. Die beliebten Chat-Dienste wie Facebook Messenger und Whatsapp zählen natürlich zu den Favoriten Anwendungsfeldern für Chatbots. 
+Wir kommen den automatisierten Kundendienst-Lösung durch Chatbots, immer ein Schritt näher. Universitäten und  Hochschulen könnten heute schon Chatbots in verschiedenen Kommunikationen Plattformen als FAQ und Knowledge Base einsetzen. Die Nutzer können Nachrichten mit Fragen oder Feedbacks an die Chatbots senden, die diese dann mit vordefinierten Lösungen beantworten könnten. Falls der Nutzer keine passende Antwort erhält, hat er die Möglichkeit sich mit einem qualifizierten Personal verbinden zu lassen. Dieser Mitarbeiter erhält eine Notification und kann sich mit dem Nutzer in Verbindung setzen.
 
-Selbst Zuhause interagieren wir mit Chatbot Technologien wie z.B. Smart-Home Lösungen durch Samsung oder Telekom. Wir sind ständig mit dem Dienst verbunden, ob per Spracherkennung oder Tasteneingabe. Diese Dienste erleichtern uns den Alltag und das ist erst der Anfang.
+Chatbots können darüber hinaus dafür eingesetzt werden, an Umfragen teilzunehmen oder Kundenfeedback in großem Maßstab einzuholen. So kann man neue Zielgruppen dazu bringen, spezifische Fragen zu ihren Erfahrungen mit der Hochschule zu beantworten - denn die Umfrage spielt sich ja in einer Messaging-Umgebung ab, mit der die Befragten vertraut sind und die sie regelmäßig für Interaktionen nutzen.
 
 Dennoch wird es noch einige Zeit dauern, bis die Bots so intelligent und nützlich sind, dass man ihnen die Kommunikation mit den Kunden gänzlich überlassen kann. Aus diesem Grund sollte es bei jedem Bot immer die Möglichkeit geben zu einem richtigen Mitarbeiter zu wechseln. 
