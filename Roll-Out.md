@@ -34,7 +34,10 @@ An der Begrüßung der neuen Erstsemester wird Scotty ebenfalls einem breiten Pu
 
 In dem Modul Wissenschaftliche Konferenz wird auf Basis des Jahresprojekts weiter gearbeitet. Auch hier bietet es sich an, Scotty den Kommilitonen und dem Professor vorstellen.
 
+## Wartung
+Für die Wartung des Bots ist kein großer Aufwand notwendig. Die Services laufen eigenständig und müssen nicht auf Verfügbarkeit geprüft werden. Lediglich die Hinweise zu den Kosten aus Kapitel [Vom Prototyp zum Chatbot](Vom-Prototyp-zum-Chatbot#kostenbetrachtung) müssen beachtet werden. Für die Weiterentwicklung von Scotty wurden Hr. Decker die Zugangsdaten zu den einzelnen Services mitgeteilt. 
 
+Damit der Bot im Alltag des HHZ akzeptiert wird und die Nutzer das bestmögliche Erlebnis erfahren, wird es gerade zu Beginn notwendig sein das Verhalten des Bots zu beobachten. Insbesondere die Aktualisierung der Knowledge-Base mit gestellten Fragen ist hier ein zentrales Thema. Beschrieben ist das Vorgehen in dem Dokument [Dokumentation-zur Bot Interaktion](Dokumentation-zur-Bot-Interaktion).
 
 ---------------
 [Zurück zu Home](Home)
