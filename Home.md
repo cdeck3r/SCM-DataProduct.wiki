@@ -33,10 +33,9 @@ Kundensegment / Zielgruppen des Data Products sind SCM Kandidaten, SCM Studenten
 
 3. [Theoretische Grundlagen](https://github.com/cdeck3r/SCM-DataProduct/wiki/Theroretische-Grundlagen)
    1. [Definition Data Product](Definition-Data-Product)
-   2. [Vorstellung aktueller Instrumente](https://github.com/cdeck3r/SCM-DataProduct/wiki/Vorstellung-aktueller-Instrumente)
-   3. [Vorstellung Customer Journey](Customer-Journey)
-   4. [Vorstellung Tools für Umfragen](Tools-für-Umfragen)
-   5. [Vorstellung Technologische Innovationen - Chatbots](Chatbot-Technologien)
+   2. [Vorstellung Customer Journey](Customer-Journey)
+   3. [Vorstellung Tools für Umfragen](Tools-für-Umfragen)
+   4. [Vorstellung Technologische Innovationen - Chatbots](Chatbot-Technologien)
 
 4. [State-of-the-Art Analyse](https://github.com/cdeck3r/SCM-DataProduct/wiki/State-of-the-Art-Analyse)
    1. [Sammlung der wiederkehrender Fragen an den Studiendekan](fragen_an_studiendekan) 
