@@ -70,5 +70,5 @@ Kundensegment / Zielgruppen des Data Products sind SCM Kandidaten, SCM Studenten
    3. [Vom Prototypen zum Chatbot](Vom-Prototyp-zum-Chatbot)
    5. [Roll-Out](Roll-Out)
 
-9. [Ausblick](Ausblick)
+9. [Fazit und Ausblick](Fazit-und-Ausblick)
  
