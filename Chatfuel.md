@@ -79,13 +79,6 @@ Insgesamt wurden im Prototypen bisher die Dienste mit den Use-Cases
 
 integriert. 
 
-**Weitere Einsatzmöglichkeiten**
 
-Nachfolgend werden noch weitere Use-Cases in Verbindung mit dem Chatbot vorgestellt, die umgesetzt werden können:
-* Schnelle Umfragen erstellen zu Vorlesungseinheiten
-* Information verbreiten, dass Noten im HIP hinterlegt wurden
-* Integration mit u.a. Instagram, LinkedIn oder Youtube analog Twitter
-* Integration mit Slack (bspw. Integration mit dem Dozenten-Slack zur Versorgung des Bots)
-* ...
 --------------
 [Zurück zu Home](Home) oder weiter zu [Prototyping](Prototyping) 
