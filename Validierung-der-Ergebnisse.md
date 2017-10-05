@@ -25,7 +25,7 @@ Diese wurde von einigen Usern durchgeführt. Die Ergebnisse dieser Umfrage könn
 
 Zusammenfassend kann man festhalten, dass die ersten Tests und Ergebnisse vielversprechend ausgefallen sind. Es gibt sehr viele Funktionen und Integrationsmöglichkeiten (u.a. Slack, Twitter und GoogleKalender), die den Usern im Alltag helfen können.
 
-Inwieweit Scotty auch in der Praxis angenommen wird, zeigt sich spätestens bei der Erstsemesterbegrüßung am 09.10. Hier wird der Bot den neuen Studenten am HHZ vorgestellt. Dies wird im Kapitel [Roll-Out](Roll-Out) näher dargestellt
+Inwieweit Scotty auch in der Praxis angenommen wird, zeigt sich spätestens bei der Erstsemesterbegrüßung am 09.10. Hier wird der Bot den neuen Studenten am HHZ vorgestellt. Dies wird im Kapitel [Vom Prototyp zum Chatbot](Vom-Prototyp-zum-Chatbot) und dem [Roll-Out](Roll-Out) näher dargestellt.
 
 
 
