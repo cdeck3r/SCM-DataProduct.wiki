@@ -19,6 +19,13 @@ Die jeweiligen Konzepte werden dann nochmal detaillierter beschrieben und der ko
 
 [Die Tabelle ist online verfügbar](https://docs.google.com/spreadsheets/d/1w2dcQG3l5N6VUsh5jUZGs8k38zXJ7ZB4ZIEIjbLEbrc/edit?usp=sharing)
 
+## Weitere Ergebenisse
+Während der Testphase, [Phase 3 und 4 im Testvorgehen](Test), wurde eine Umfrage im Chatfuel-Bot bereitgestellt.
+Diese wurde von einigen Usern durchgeführt. Die Ergebnisse dieser Umfrage können über [diesen Link](https://docs.google.com/spreadsheets/d/1crqtFHUMu3o6u-XQRHWYSHnjrsYkk0gAkAMnLXg4LpY/edit?usp=sharing) angesehen werden.
+
+
+
+
 
 ---------------
 [Zurück zu Home](Home)
