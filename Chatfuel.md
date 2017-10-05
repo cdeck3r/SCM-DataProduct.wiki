@@ -2,7 +2,7 @@
 
 In diesem Kapitel wird der [Prototyp Chatfuel](https://chatfuel.com/bot/HHZ-SCM-als-Data-Product-403363433393802) vorgestellt, der als einer von zwei Prototypen während dem Modul 2 in einen Go-Live ging. Der Prototyp wurde mittels des Bot-Builders [Chatfuel](https://chatfuel.com/) erstellt. Dieser ist eng mit Facebook verzahnt, weswegen der Facebook Messenger als Plattform für die Interaktion ausgewählt wurde.
 
-In den folgenden Unterkapiteln werde ich einmal auf die [Architektur des Prototypen](https://github.com/cdeck3r/SCM-DataProduct/wiki/Chatfuel/#prototyp-architektur), sowie auf die vorhandenen [Features](https://github.com/cdeck3r/SCM-DataProduct/wiki/Chatfuel/#features) eingehen. Zudem wird am Ende dieser Wiki-Seite ein [Ausblick](https://github.com/cdeck3r/SCM-DataProduct/wiki/Chatfuel/#ausblick) auf weitere Möglichkeiten im Einsatz mit Chatfuel gegeben.
+In den folgenden Unterkapiteln werde ich einmal auf die [Architektur des Prototypen](https://github.com/cdeck3r/SCM-DataProduct/wiki/Chatfuel/#prototyp-architektur), sowie auf die vorhandenen [Features](https://github.com/cdeck3r/SCM-DataProduct/wiki/Chatfuel/#features) eingehen. 
 
 ### Prototyp-Architektur
 
@@ -78,21 +78,6 @@ Insgesamt wurden im Prototypen bisher die Dienste mit den Use-Cases
 * **Glitch** -> Middleware (NodeJS-Engine) zum Anbinden von weiteren Plattformen
 
 integriert. 
-
-### Ausblick
-
-**Allgemein**
-
-Der Bot kann als zentrale Anlaufstelle für das HHZ von den Studierenden und Interessenten genutzt werden. Die User haben das Gefühl permanent Teilhaber des Service SCM zu sein. Sie können bei Neuigkeiten informiert werden (u.a. Tweets, Masterthesis, sonstige Information via Broadcast), können direkt alle ihre Fragen stellen und erhalten eine sofortige Antwort. Sie werden an Vorlesungen erinnert, können den Studienkalender durchsuchen und in Kontakt mit den Dozenten treten (via Support).
-Für die Mitarbeiter des HHZ kann der Chatbot bei der Kommunikation und Verbreitung von Informationen unterstützen. Die Hoffnung ist, dass Studierende sowie Interessenten den Bot aktiv nutzen und bei Fragen rund um das Studium diesen befragen. Damit sollte der Aufwand für die Betreuung der Studierenden deutlich reduziert werden können. Die Reduzierung kann durch die Evolution des Bots weiter erhöht werden.
-
-**Bot veröffentlichen** 
-
-Die Integration des Bots ist dabei einfach und schnell umsetzbar. Über die Facebook-Seite des HHZ, kann der Bot direkt hinterlegt werden und ist so für Interessenten und Studierende nutzbar. Dies wurde auch im Projekt so durchgeführt:
-
-![Facebook](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Facebook.PNG)
-
-Des Weiteren bietet der Chatfuel eine [Landing-Page für den Bot](https://chatfuel.com/bot/HHZ-SCM-als-Data-Product-403363433393802) an sowie eine vorgefertigte Webseiten-Integration, sodass der Bot direkt in der HHZ-Homepage hinterlegt werden kann.
 
 **Weitere Einsatzmöglichkeiten**
 
