@@ -1,5 +1,12 @@
 ![Ausblick](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Ausblick.jpg)
 
+## Fazit
+ 
+Scotty kann als zentrale Anlaufstelle für das HHZ von den Studierenden und Interessenten genutzt werden. Die User haben das Gefühl permanent Teilhaber des Service SCM zu sein. Sie können bei Neuigkeiten informiert werden (u.a. Tweets, Masterthesis, sonstige Information via Broadcast), können direkt alle ihre Fragen stellen und erhalten eine sofortige Antwort. Sie werden an Vorlesungen erinnert, können den Studienkalender durchsuchen und in Kontakt mit den Dozenten treten (via Support).
+Für die Mitarbeiter des HHZ kann Scotty bei der Kommunikation und Verbreitung von Informationen unterstützen. Die Hoffnung ist, dass Studierende sowie Interessenten den Bot aktiv nutzen und bei Fragen rund um das Studium diesen befragen. Damit sollte der Aufwand für die Betreuung der Studierenden deutlich reduziert werden können. Die Reduzierung kann durch die Evolution des Bots weiter erhöht werden.
+
+## Ausblick
+
 Wir kommen den automatisierten Kundendienst-Lösung durch Chatbots, immer ein Schritt näher. Universitäten und  Hochschulen können heute schon Chatbots in verschiedenen Kommunikationsplattformen als FAQ und Knowledge Base einsetzen. Die Nutzer können Nachrichten mit Fragen oder Feedbacks an die Chatbots senden, die diese dann mit vordefinierten Lösungen beantworten. Falls der Nutzer keine passende Antwort erhält, hat er die Möglichkeit sich mit einem qualifizierten Personal verbinden zu lassen. Dieser Mitarbeiter erhält eine Notification und können sich mit dem Nutzer in Verbindung setzen.
 
 Außerdem tragen Sie zur Entlastung von häufigen Fragen die via Mail an die Hochschulen gestellt werden bei. Sie können dazu beitragen, direkte und schnelle Antworten auf organisatorische Fragen zu geben. Und durch den Datenbasierten Feedback und engeren Kontakt mit dem Nutzer und Hersteller ist eine kontinuierliche Weiterentwicklung des Chatbots möglich.
