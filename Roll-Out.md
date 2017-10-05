@@ -32,7 +32,7 @@ An der Begrüßung der neuen Erstsemester wird Scotty ebenfalls einem breiten Pu
 
 **Modul Wissenschaftliche Konferenz**
 
-In dem Modul Wissenschaftliche Konferenz wird auf Basis des Jahresprojekts weiter gearbeitet. Auch hier bietet es sich an, Scotty den Kommilitonen und Professor vorstellen.
+In dem Modul Wissenschaftliche Konferenz wird auf Basis des Jahresprojekts weiter gearbeitet. Auch hier bietet es sich an, Scotty den Kommilitonen und dem Professor vorstellen.
 
 
 
