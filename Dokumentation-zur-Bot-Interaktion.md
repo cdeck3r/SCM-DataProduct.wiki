@@ -16,20 +16,20 @@ Folgende Dokumentationen mit den jeweiligen Themenschwerpunkte existieren:
 
 ## Cheat-Sheet
 Folgende Stichwörter können im Zusammenhang mit Scotty genutzt werden:
-* Feedback -> Frage wird gemeldet, damit sie der Knowledge Base hinzugefügt werden kann
-* Menü/Menu/Main -> Gelange zum Menü von Scotty
-* Kalender -> Gelange zu den Kalenderfunktionen von Scotty
-* Suche Termine -> Durchsuche den GoogleKalender nach Terminen
-* Umfrage -> Starte eine Umfrage mit Scotty
-* Gewinnspiel -> Starte ein Gewinnspiel mit Scotty
-* Hilfe -> gelange in den Supportbereich
-* Stop -> Stoppe die allgemeinen Broadcast-Informationen 
-* Stop Kalender Abo -> Stoppe das allgemeine Kalender Abo (Kalenderänderungen)
-* Stop Kalender Uni -> Stoppe das Kalender Abo für die Uni Stuttgart
-* Stop Kalender HHZ -> Stoppe das Kalender Abo für das HHZ
-* Beamen/beam me up/hochbeamen -> Easter Egg
-* Schöpfer/Creator/Macher -> Easter Egg
-* Warp Geschwindigkeit/Volle Kraft/Energie -> Easter Egg
+* **Feedback** -> Frage wird gemeldet, damit sie der Knowledge Base hinzugefügt werden kann
+* **Menü/Menu/Main** -> Gelange zum Menü von Scotty
+* **Kalender** -> Gelange zu den Kalenderfunktionen von Scotty
+* **Suche Termine** -> Durchsuche den GoogleKalender nach Terminen
+* **Umfrage** -> Starte eine Umfrage mit Scotty
+* **Gewinnspiel** -> Starte ein Gewinnspiel mit Scotty
+* **Hilfe** -> gelange in den Supportbereich
+* **Stop** -> Stoppe die allgemeinen Broadcast-Informationen 
+* **Stop Kalender Abo** -> Stoppe das allgemeine Kalender Abo (Kalenderänderungen)
+* **Stop Kalender Uni** -> Stoppe das Kalender Abo für die Uni Stuttgart
+* **Stop Kalender HHZ** -> Stoppe das Kalender Abo für das HHZ
+* **Beamen/beam me up/hochbeamen** -> Easter Egg
+* **Schöpfer/Creator/Macher** -> Easter Egg
+* **Warp Geschwindigkeit/Volle Kraft/Energie** -> Easter Egg
 
 
 
