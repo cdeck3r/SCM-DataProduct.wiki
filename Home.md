@@ -23,7 +23,8 @@ Kundensegment / Zielgruppen des Data Products sind SCM Kandidaten, SCM Studenten
    1. [Das Team](https://github.com/cdeck3r/SCM-DataProduct/wiki/Einleitung#das-team)
    2. [Projektvorgaben](https://github.com/cdeck3r/SCM-DataProduct/wiki/Einleitung#projektvorgaben)
    3. [Projektsteckbrief](https://github.com/cdeck3r/SCM-DataProduct/wiki/Einleitung#projektsteckbrief)
-   4. [Projektpräsentation](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Pr%C3%A4sentation_Teilprojekt_1.pdf)
+   4. [Projektpräsentation Teil 1](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Pr%C3%A4sentation_Teilprojekt_1.pdf)
+   5. [Projektpräsentation Teil 2](https://github.com/cdeck3r/SCM-DataProduct/blob/master/SCM%20Projekt%202%20-%20Chatbot.pdf) 
 
 2. [Vorgehen](Vorgehen)
    1. [Tools für die Projekt-Kollaboration](https://github.com/cdeck3r/SCM-DataProduct/wiki/Tools-f%C3%BCr-die-Kollaboration)
