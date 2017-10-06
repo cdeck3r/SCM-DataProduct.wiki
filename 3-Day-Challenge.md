@@ -74,8 +74,6 @@ Nach dem erfolgreichem Arbeiten wurde noch zusammen gekocht und gegessen:
 
 Der Tag 2 war ein sehr intensiver Arbeitstag, an dem vor Allem das eigentliche Prototyping im Fokus stand. Aus den am Vortag im Brainstorming erarbeitet Bot-Frameworks, sowie die Funktionen und Kriterien, galt es nun diese im eigentlichen Hands-On auf "Herz und Nieren" zu prüfen.
 
-Die jeweiligen Ergebnisse dieses Tages finden sich in dem eigenständigen Wiki-Kapitel [Hands-On](Hands-On) wieder.
-
 Gegen Nachmittag/Abend stand Sightseeing auf dem Programm:
 
 ![](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/Image%20uploaded%20from%20iOS%20(12).jpg)
@@ -83,7 +81,7 @@ Gegen Nachmittag/Abend stand Sightseeing auf dem Programm:
 ### Tag 3
 
 Am Abreisetag stand laut Agenda das Thema Dokumentation und die Planung der Folgeaktivitäten auf dem Programm. 
-Die meiste Zeit verbrachte das Projektteam aber weiterhin an den Prototypen und der Erkundung weitere Bot-Frameworks:
+Die meiste Zeit verbrachte das Projektteam aber weiterhin an den Prototypen und der Erkundung weiterer Bot-Frameworks:
 
 ![](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/IMG_20170611_150629.jpg)
 
