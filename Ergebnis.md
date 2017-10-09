@@ -6,6 +6,12 @@ Dabei werden die erreichten Ergebnisse in einem [Mapping](https://github.com/cde
 
 Wichtig bei der Validierung der Ergebnisse, war das alle gewonnenen Erkenntnisse aus Modul 1 in Modul 2 aufgefasst und mit in die Entwicklung des Chatbots eingeflossen sind.
 
+In [Bot-Interaktion](https://github.com/cdeck3r/SCM-DataProduct/wiki/Dokumentation-zur-Bot-Interaktion) dient als Anleitung zur Benutzung von **SCOTTY** und bietet ein Cheat-Sheet der wichtigsten SCOTTY Stichwörter.
+
+In [Protytpen zum fertigen Chatbot](https://github.com/cdeck3r/SCM-DataProduct/wiki/Vom-Prototyp-zum-Chatbot) wird defniert, welche Schritte zur Übergabe des Chatbots vom Projektteam an das HHZ nötig waren.
+
+In [Roll-Out](https://github.com/cdeck3r/SCM-DataProduct/wiki/Roll-Out) werden die geplanten Roll-Outs von **SCOTTY** beschrieben.
+
 
 --------------
 [Zurück zu Home](Home)
