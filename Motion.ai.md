@@ -26,7 +26,7 @@ Integration des QnA Makers über node.js Modul.
 
 
 
-exports.handler = (event, context, callback) => {
+`exports.handler = (event, context, callback) => {
 
     // VIEW DOCS HERE:  https://github.com/MotionAI/nodejs-samples
 
@@ -102,6 +102,7 @@ exports.handler = (event, context, callback) => {
           callback(null, responseJSON);
     });
 };
+`
 
 
 
