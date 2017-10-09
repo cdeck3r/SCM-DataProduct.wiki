@@ -104,5 +104,6 @@ exports.handler = (event, context, callback) => {
 
 
 
-### Gründe gegen die weitere Verwendung von motion.ai
-Einer der Hauptgründe zur Verwendung von motion.ai waren die node.js Module, die es ermöglichen über Node.js viele verschiedene Funktionen einzubauen. Leider waren diese auch mit ein Grund gegen die Verwendung von motion.ai, da die Node.js Module kein nachträgliches installieren von JS Bibliotheken über npm Install zulassen und nur mit den bereits installierten [Bibliotheken](https://github.com/MotionAI/nodejs-samples) gearbeitet werden kann.
+### Gründe gegen die weitere Verwendung von motion.ai als Prototyp
+Einer der Hauptgründe zur Verwendung von motion.ai waren die node.js Module, die es ermöglichen über node.js viele verschiedene Funktionen einzubauen. Leider waren diese auch mit ein Grund gegen die Verwendung von motion.ai, da die Module kein nachträgliches installieren von node.js Libraries zulassen und nur mit den bereits installierten [Libraries](https://github.com/MotionAI/nodejs-samples) gearbeitet werden konnte. Dies stellte vor allem bei bei der Message Codierung unnötige Hindernisse dar. 
+Mit ein Grund gegen die Verwendung von motion.ai war die unzureichende Integration von Services wie z.B. [Zapier](https://zapier.com/)
