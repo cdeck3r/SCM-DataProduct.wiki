@@ -3,6 +3,7 @@
 In diesem Kapitel wird der Chatbot Prototyp mit motion.ai vorgestellt, der als einer der zwei Prototypen während dem Modul 2 in den Go-Live ging. Der Prototyp wurde mit dem Botframework motion.ai erstellt. motion.ai bietet dem User ein Flow-gesteuertes Bot Interface, welches es ermöglicht durch das hinzufügen so genannter "Module" in einen Flow einen kompletten Chatbot zu erstellen.
 
 ### Features
+**Module**
 motion.ai bietet durch die verschiedenen Module und den Flow Aufbau differenzierte Möglichkeiten zur Erstellung eines Chatbots. Die [Module](https://docs.motion.ai/v1.0/docs/what-are-modules) bieten u.a. folgenden Funktionen:
 
 * **Bot Statement**: Funktioniert ähnlich einem "Free Form" Textfeld.
@@ -10,7 +11,10 @@ motion.ai bietet durch die verschiedenen Module und den Flow Aufbau differenzier
 * **Phone Number collection**: Extrahiert und Validiert Telefonnummern basierend auf dem ausgewählten Land.  
 * **Node.js**: Node.js Module sind der "Kern" von motion.ai. Sie bieten die Möglichkeit, direkt in motion.ai node.js Scripte auszuführen, ohne das extra node.js Server wie z.B. [Glitch](https://glitch.com/) benötigt werden. Dies ermöglicht eine sehr hohe Funktionsvielfalt. Einziger Nachteil dabei: Der node.js Code ist auf vorinstallierte [Libraries](https://github.com/MotionAI/nodejs-samples) beschränkt und ermöglicht kein zusätzliches Installieren von Custom Libraries. 
 
+**One Click Integration**
+motion.ai bietet bei der Erstellung eines Bots verschiedene "One Click" Integrationen an, wodurch der Bot einfach in einen Messenger integriert werden kann.
 
+![](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/motion_one_click_integrations.png) 
 
 
 ### Prototyp Architektur
