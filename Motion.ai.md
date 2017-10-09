@@ -25,8 +25,8 @@ Hauptbestandteil sind hier die beiden node.js Module, welche zur Integration von
 Integration des QnA Makers über node.js Modul.
 
 
-
-`exports.handler = (event, context, callback) => {
+```javascript
+exports.handler = (event, context, callback) => {
 
     // VIEW DOCS HERE:  https://github.com/MotionAI/nodejs-samples
 
@@ -49,7 +49,6 @@ Integration des QnA Makers über node.js Modul.
             "attachedMedia":"string" // for Messenger bots only - stringified object containing attachment data from the user
         }
     */
-
     // this is the object we will return to Motion AI in the callback
     var responseJSON = {
         "response": "", // what the bot will respond with
@@ -73,7 +72,6 @@ Integration des QnA Makers über node.js Modul.
     "question": umpf,
     "top": 1
     });
-
 //Der Request an QnA Maker
     request({
         uri:"https://westus.api.cognitive.microsoft.com/qnamaker/v2.0/knowledgebases/KNOWLEDGEBASE ID GOES HERE/generateAnswer",
@@ -102,9 +100,7 @@ Integration des QnA Makers über node.js Modul.
           callback(null, responseJSON);
     });
 };
-`
-
-
+```
 
 
 
