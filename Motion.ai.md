@@ -110,4 +110,5 @@ exports.handler = (event, context, callback) => {
 
 ### Gründe gegen die weitere Verwendung von motion.ai als Prototyp
 Einer der Hauptgründe zur Verwendung von motion.ai waren die node.js Module, die es ermöglichen über node.js viele verschiedene Funktionen einzubauen. Leider waren diese auch mit ein Grund gegen die Verwendung von motion.ai, da die Module kein nachträgliches installieren von node.js Libraries zulassen und nur mit den bereits installierten [Libraries](https://github.com/MotionAI/nodejs-samples) gearbeitet werden konnte. Dies stellte vor allem bei bei der Message Codierung unnötige Hindernisse dar. 
-Mit ein Grund gegen die Verwendung von motion.ai war die unzureichende Integration von Services wie z.B. [Zapier](https://zapier.com/) welche zwar über node.js eingebunden werden können, aber eben nicht mit der Leichtigkeit wie z.B. [Chatfuel](https://github.com/cdeck3r/SCM-DataProduct/wiki/Chatfuel) dies ermöglicht.
+
+Ein weiterer Grund gegen die Verwendung von motion.ai war die unzureichende Integration von Services wie z.B. [Zapier](https://zapier.com/), welche zwar über node.js eingebunden werden können, aber eben nicht mit der Leichtigkeit wie z.B. [Chatfuel](https://github.com/cdeck3r/SCM-DataProduct/wiki/Chatfuel) dies ermöglicht.
