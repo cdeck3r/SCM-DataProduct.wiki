@@ -8,14 +8,17 @@ motion.ai bietet durch die verschiedenen Module und den Flow Aufbau differenzier
 * Bot Statement: Funktioniert ähnlich einem "Free Form" Textfeld.
 * Multiple Choice: ErIntended for situations where a number of defined options or answers exist to a given question.
 * Phone Number collection: Extracts and validates telephone numbers based on selected country codes.
-* Node.js:
+* Node.js: Node.js sind der "Kern" von motion.ai. 
 
 
 
 
 ### Prototyp Architektur
+
+Die Prototyp Architektur sah wie folgt aus: 
 ![](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/motion%20ai%20flow.png)
 
+Dabei wird ein "Statement" Modul zur Begrüßung verwendet  
 ### Integration
 
 Integration des QnA Makers über node.js Modul.
