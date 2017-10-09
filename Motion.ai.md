@@ -5,10 +5,10 @@ In diesem Kapitel wird der Chatbot Prototyp mit motion.ai vorgestellt, der als e
 ### Features
 motion.ai bietet durch die verschiedenen Module und den Flow Aufbau differenzierte Möglichkeiten zur Erstellung eines Chatbots. Die [Module](https://docs.motion.ai/v1.0/docs/what-are-modules) bieten u.a. folgenden Funktionen:
 
-* Bot Statement: Funktioniert ähnlich einem "Free Form" Textfeld.
-* Multiple Choice: ErIntended for situations where a number of defined options or answers exist to a given question.
-* Phone Number collection: Extracts and validates telephone numbers based on selected country codes.
-* Node.js: Node.js sind der "Kern" von motion.ai. Sie bieten die Möglichkeit, direkt in motion.ai node.js Scripte auszuführen, ohne das extra node.js Server wie z.B. [Glitch](https://glitch.com/) benötigt werden. 
+* **Bot Statement**: Funktioniert ähnlich einem "Free Form" Textfeld.
+* **Multiple Choice**: Klassische Multiple Choice Frage mit vorgegebenen Antworten.
+* **Phone Number collection**: Extrahiert und Validiert Telefonnummern basierend auf dem ausgewählten Land.  
+* **Node.js**: Node.js Module sind der "Kern" von motion.ai. Sie bieten die Möglichkeit, direkt in motion.ai node.js Scripte auszuführen, ohne das extra node.js Server wie z.B. [Glitch](https://glitch.com/) benötigt werden. Dies ermöglicht eine sehr hohe Funktionsvielfalt. Einziger Nachteil dabei: Der node.js Code ist auf vorinstallierte [Libraries](https://github.com/MotionAI/nodejs-samples) beschränkt und ermöglicht kein zusätzliches Installieren von Custom Libraries. 
 
 
 
