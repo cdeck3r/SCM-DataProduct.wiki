@@ -60,7 +60,6 @@ exports.handler = (event, context, callback) => {
         "customVars": null, // OPTIONAL: an object or stringified object with key-value pairs to set custom variables eg: {"key":"value"} or '{"key":"value"}'
         "nextModule":1163681, // OPTIONAL: the ID of a module to follow this Node JS module
     }
-
     // Für den request an QnA Maker via motion.ai wird "request" verwendet https://github.com/request/request
     var request = require('request');
     //event.reply enthält die User - Antwort an den Chatbot, welche an QnA Maker übergeben werden sollen. 
@@ -74,8 +73,6 @@ exports.handler = (event, context, callback) => {
     "question": umpf,
     "top": 1
     });
-
-
 
 //Der Request an QnA Maker
     request({
