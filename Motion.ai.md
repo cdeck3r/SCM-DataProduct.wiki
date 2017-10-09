@@ -18,7 +18,8 @@ motion.ai bietet durch die verschiedenen Module und den Flow Aufbau differenzier
 Die Prototyp Architektur sah wie folgt aus: 
 ![](https://github.com/cdeck3r/SCM-DataProduct/blob/master/Bilder/motion%20ai%20flow.png)
 
-Dabei wird ein "Statement" Modul zur Begrüßung verwendet  
+Hauptbestandteil sind hier die beiden node.js Module, welche zur Integration von QnA Maker und externen Services genutzt werden.
+
 ### Integration
 
 Integration des QnA Makers über node.js Modul.
