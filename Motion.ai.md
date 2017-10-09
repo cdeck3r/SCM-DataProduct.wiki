@@ -61,13 +61,11 @@ exports.handler = (event, context, callback) => {
         "nextModule":1163681, // OPTIONAL: the ID of a module to follow this Node JS module
     }
 
-
     // Für den request an QnA Maker via motion.ai wird "request" verwendet https://github.com/request/request
     var request = require('request');
     //event.reply enthält die User - Antwort an den Chatbot, welche an QnA Maker übergeben werden sollen. 
     var umpf = event.reply;
    
-    
     //motion.ai übergibt die Antwort in event.reply in einem escaped string, daher muss vor der Übergabe an QnA Maker dieser mit unescape wieder umgewandelt werden. 
     umpf = unescape(umpf);
     
@@ -105,9 +103,7 @@ exports.handler = (event, context, callback) => {
           responseJSON.response = answr;
           
           callback(null, responseJSON);
-
     });
-
 };
 
 
