@@ -5,7 +5,7 @@ In diesem Kapitel werden die Ergebnisse aus Projekt 1 zusammengefasst und beschr
 
 Definition des Data Products:
 
-_#SCM as a Data-Product hat das Ziel die Prozesse rund um das SCM mit mehr Datenintelligenz zu füllen, um passgenaue und wertvolle Informationen schneller und präziser den Zielgruppen zur Verfügung zu stellen._
+_SCM-as-a-Data-Product hat das Ziel die Prozesse rund um das SCM mit mehr Datenintelligenz zu füllen, um passgenaue und wertvolle Informationen schneller und präziser den Zielgruppen zur Verfügung zu stellen._
 
 _Produktdetails: Entscheidungsunterstützung für Interessenten des Studiengangs_
 _Support: Direkte und schnelle Antworten auf organisatorische Fragen_
@@ -28,7 +28,7 @@ Die Erstellung und Analyse der Customer Journey der Studierenden und Bewerber in
 
 Die in Projekt 1 durchgeführte Umfrage unter den Studierenden ergab folgende Erkenntnisse: 
 
-* Infos von der Wesbite werden von Studierenden kaum genutzt.
+* Infos von der Website werden von Studierenden kaum genutzt.
 * Verteilte Hochschulservices, wie z.B. WebUntis sind teilweise unbekannt.
 
 ## Erkenntnisse und Folgeaktionen:
